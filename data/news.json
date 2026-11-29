@@ -1,42 +1,114 @@
 {
-  "generatedAt": "2026-11-29T07:37:33.777Z",
+  "generatedAt": "2026-11-29T17:56:10.628Z",
   "count": 15,
   "items": [
     {
-      "title": "Elecciones generales 29-N, en directo | Más de 38,6 millones de ciudadanos están llamados a las urnas este domingo",
-      "excerpt": "Más de 38,6 millones de ciudadanos están llamados a las urnas para participar en las elecciones generales de este domingo, marcadas por la decisión del…",
+      "title": "Elecciones generales 29N, en directo | La participación a las 18.00 se dispara al 68,1%, récord histórico y 15 puntos por encima de 2023",
+      "excerpt": "La participación en las elecciones generales de este domingo sigue batiendo récords. A las 18.00, había votado un 68,1% de los electores, 15 puntos más que en…",
       "source": "Cinco Días",
       "category": "Economía",
       "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
-      "date": "2026-11-29T07:33:01.000Z",
-      "image": "https://imagenes.elpais.com/resizer/v2/HFVV6F4MZBMQTGQA67VYXBG3F4.jpg?auth=212e056f2acfb3d67eb6994d5ba6a3d4a9d42daa76fbe38b82d6e8074e7350cd"
+      "date": "2026-11-29T17:50:08.000Z",
+      "image": "https://imagenes.elpais.com/resizer/v2/J3PAOZN3PZCX5JLSWCJTKZCHFY.jpg?auth=9abd6e5c9fd2a19377215e2e74c855e37bd6c02d0a45e145e2c59e158ae102f2"
     },
     {
-      "title": "He viajado a Toulouse para conocer un avión que quiere volar sin una gota de combustible: funciona con hidrógeno",
-      "excerpt": "Amanece en Toulouse. Sobre esta ciudad, el 9 de octubre de 1890 se elevó en el aire el primer prototipo de avión de la historia. Su creador, un ingeniero…",
+      "title": "El PSOE cree que la participación récord refleja que hay \"mucho interés\" en estas generales pero pide \"prudencia\"",
+      "excerpt": "El PSOE considera que el dato de participación récord en las elecciones generales de este domingo 29 de noviembre refleja que hay \"mucho interés\" de los…",
+      "source": "Europa Press Tecnología",
+      "category": "Tecnología",
+      "url": "https://www.europapress.es/nacional/noticia-psoe-cree-participacion-record-refleja-hay-mucho-interes-generales-pide-prudencia-20261129183652.html",
+      "date": "2026-11-29T17:36:52.000Z",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261129183652_120.jpg"
+    },
+    {
+      "title": "La IA necesita tanta electricidad que Noruega ha decidido ponerle freno: ni siquiera tener energía barata garantiza poder construir más centros de datos",
+      "excerpt": "Noruega genera casi toda su electricidad (99%) con fuentes bajas en carbono y es un exportador neto de energía. Y a pesar de eso, ha suspendido temporalmente…",
       "source": "Xataka",
       "category": "Tecnología",
-      "url": "https://www.xataka.com/energia/he-viajado-a-toulouse-para-conocer-avion-que-quiere-volar-gota-combustible-funciona-hidrogeno",
-      "date": "2026-11-29T07:00:23.000Z",
-      "image": "https://i.blogs.es/774f2b/bya_tarmac/1024_2000.png"
+      "url": "https://www.xataka.com/energia/ia-necesita-tanta-electricidad-que-noruega-ha-decidido-ponerle-freno-siquiera-tener-energia-barata-garantiza-poder-construir-centros-datos",
+      "date": "2026-11-29T17:30:27.000Z",
+      "image": "https://i.blogs.es/fedfe6/captura-de-pantalla-2026-11-27-a-las-15.00.02/1024_2000.png"
     },
     {
-      "title": "El MP3 estuvo a punto de morir dos veces antes de cambiar para siempre la música: lo salvaron la NHL y las descargas",
-      "excerpt": "Cada cierto tiempo aparece una tecnología que cambia el mundo para siempre, aunque a veces no nos damos cuenta de ello. Una de ellas fue el formato MP3, que…",
+      "title": "Cuando lo vi no podía creérmelo: ¿qué hace un logo de McDonald's en la parte trasera de un iPod?",
+      "excerpt": "Imagina mi sorpresa cuando me topé en X con una publicación de un iPod con el logo de McDonald's. ¿Qué clase de regalo de Happy Meal es este? Investigando, me…",
+      "source": "Applesfera",
+      "category": "Tecnología",
+      "url": "https://www.applesfera.com/ipod/cuando-vi-no-podia-creermelo-que-hace-logo-mcdonald-s-parte-trasera-ipod",
+      "date": "2026-11-29T17:00:26.000Z",
+      "image": "https://i.blogs.es/cca71c/ipod-mc-donals/1024_2000.jpeg"
+    },
+    {
+      "title": "China convierte la IA en material escolar: ya reparte tokens gratis en la universidad",
+      "excerpt": "Cuando pensamos en infraestructura universitaria, se nos vienen a la cabeza en tangibles como una buena biblioteca, salas de estudio o gimnasio, pero en…",
       "source": "Xataka",
       "category": "Tecnología",
-      "url": "https://www.xataka.com/historia-tecnologica/mp3-estuvo-a-punto-morir-dos-veces-antes-cambiar-para-siempre-musica-salvaron-nhl-descargas",
-      "date": "2026-11-29T06:00:29.000Z",
-      "image": "https://i.blogs.es/7a9271/mp3/1024_2000.jpeg"
+      "url": "https://www.xataka.com/robotica-e-ia/china-convierte-ia-material-escolar-reparte-tokens-gratis-universidad",
+      "date": "2026-11-29T17:00:25.000Z",
+      "image": "https://i.blogs.es/fd64c3/nguyen-dang-hoang-nhu-tymwzhqnflu-unsplash/1024_2000.jpeg"
     },
     {
-      "title": "España marca el inicio de un superciclo electoral en Europa",
-      "excerpt": "Ecos de Macbeth: parecerse a la cándida flor, pero ser la serpiente que hay debajo. La gran mayoría de las figuras de la extrema derecha mundial están limando…",
-      "source": "Cinco Días",
+      "title": "3 razones por las que deberías ver ‘Mosquito Bowl’ en Netflix",
+      "excerpt": "Mosquito Bowl: Un partido en plena guerra (2026) podría parecer un drama bélico al uso, a excepción de un motivo. La producción de Netflix está más interesada…",
+      "source": "Hipertextual",
+      "category": "Tecnología",
+      "url": "https://hipertextual.com/cine-television/3-razones-por-las-que-deberias-ver-mosquito-bowl-en-netflix/",
+      "date": "2026-11-29T17:00:00.000Z",
+      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/11/the-mosquito-bowl-cast.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
+    },
+    {
+      "title": "Hisense quiere llevar sus televisores RGB MiniLED más allá del RGB: \"En el futuro podríamos trabajar con cinco o seis colores\"",
+      "excerpt": "Si 2024 y 2025 fueron los años del gran despegue del MiniLED, 2026 y 2027 lo están siendo para su evolución de la mano de la tecnología RGB MiniLED. La…",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "url": "https://www.xataka.com/televisores/hisense-quiere-llevar-sus-televisores-rgb-miniled-alla-rgb-futuro-podriamos-trabajar-cinco-seis-colores",
+      "date": "2026-11-29T16:30:26.000Z",
+      "image": "https://i.blogs.es/7af86c/hisense_5/1024_2000.jpeg"
+    },
+    {
+      "title": "Graba hasta 4K a 60fps y tiene un preciazo: así es la GoPro reacondicionada que tiene control por voz",
+      "excerpt": "Las GoPro no suelen ser cámaras de acción especialmente baratas, por lo que muchas veces sale más a cuenta comprarlas reacondicionadas que nuevas. Y si llevas…",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "url": "https://www.xataka.com/seleccion/graba-4k-a-60fps-tiene-preciazo-asi-gopro-reacondicionada-que-tiene-control-voz",
+      "date": "2026-11-29T16:30:25.000Z",
+      "image": "https://i.blogs.es/a85b32/gopro-hero6/1024_2000.jpeg"
+    },
+    {
+      "title": "Apple TV cerrará el año con estos tres estrenos confirmados para diciembre",
+      "excerpt": "Vistos los anteriores meses, diciembre no será precisamente el mes más prolífico en cuanto a número de estrenos. Sin embargo, servirá para que regresen dos de…",
+      "source": "Applesfera",
+      "category": "Tecnología",
+      "url": "https://www.applesfera.com/apple-tv/apple-tv-cerrara-ano-estos-dos-estrenos-confirmados-para-diciembre",
+      "date": "2026-11-29T16:00:24.000Z",
+      "image": "https://i.blogs.es/0e17d5/apple-tv/1024_2000.jpeg"
+    },
+    {
+      "title": "Intervención pública o bajadas de impuestos: la vivienda, eje del choque entre izquierda y derecha este 29N",
+      "excerpt": "Los diferentes grupos políticos que se presentan a las elecciones generales de este domingo plantean sus recetas económicas ante los retos urgentes que…",
+      "source": "Europa Press",
       "category": "Economía",
-      "url": "https://elpais.com/internacional/2026-11-29/espana-marca-el-inicio-de-un-superciclo-electoral-en-europa.html",
-      "date": "2026-11-29T04:40:00.000Z",
-      "image": "https://imagenes.elpais.com/resizer/v2/F653UUHO5FL37EQBVAQHS7GU5A.jpg?auth=b68786cccbe559a1345b32ef4fd33ff60d47967d6b841fe15664a0860f54a26c"
+      "url": "https://www.europapress.es/economia/macroeconomia-00338/noticia-intervencion-publica-bajadas-impuestos-vivienda-eje-choque-izquierda-derecha-29n-20261129121749.html",
+      "date": "2026-11-29T11:17:49.000Z",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261129121749_120.jpg"
+    },
+    {
+      "title": "La gran purga de Putin: la ola de nacionalizaciones devora y reorganiza a los oligarcas rusos",
+      "excerpt": "Durante años, la economía rusa ha funcionado bajo una serie de normas particulares. Era vox populi comprender que cuanto más cerca estaban las élites…",
+      "source": "El Economista",
+      "category": "Economía",
+      "url": "https://www.eleconomista.es/economia/noticias/14032062/11/26/la-gran-purga-de-putin-la-ola-de-nacionalizaciones-devora-y-reorganiza-a-los-oligarcas-rusos.html",
+      "date": "2026-11-29T10:22:06.000Z",
+      "image": null
+    },
+    {
+      "title": "Doce chefs europeos con estrella Michelin aspiran a conquistar el título de Chef Balfegó 2026",
+      "excerpt": "Madrid vuelve a convertirse en punto de encuentro de la alta gastronomía internacional este lunes con la celebración de la final de Chef Balfegó 2026…",
+      "source": "Europa Press",
+      "category": "Economía",
+      "url": "https://www.europapress.es/economia/noticia-doce-chefs-europeos-estrella-michelin-aspiran-conquistar-titulo-chef-balfego-2026-20261129111049.html",
+      "date": "2026-11-29T10:10:49.000Z",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261129111049_120.jpg"
     },
     {
       "title": "España dirime las elecciones más trascendentales en décadas",
@@ -48,6 +120,15 @@
       "image": "https://imagenes.elpais.com/resizer/v2/OMH4Q7LLLNC3PA3OKZVDPX7XRY.jpg?auth=de6fc36519fb6db57089250281f42d941e11396934bf10bab4e39fc80e4e79d6"
     },
     {
+      "title": "Cómo ha votado España en todas las elecciones generales desde 1977, en mapas y gráficos",
+      "excerpt": "Este domingo España celebra sus elecciones generales número 17 desde 1977. Sondeos y analistas varios apuntan a que la participación puede alcanzar uno de los…",
+      "source": "Cinco Días",
+      "category": "Economía",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/como-ha-votado-espana-en-todas-las-elecciones-generales-desde-1977-en-mapas-y-graficos.html",
+      "date": "2026-11-29T04:30:00.000Z",
+      "image": null
+    },
+    {
       "title": "Los bonos de los gigantes tecnológicos, más rentabilidad y un riesgo que cala en todo el mercado",
       "excerpt": "Los gigantes tecnológicos reinan en el universo de la renta variable —y la hacen temblar cuando caen en Bolsa— y están dando un salto arrollador en la renta…",
       "source": "Cinco Días",
@@ -55,87 +136,6 @@
       "url": "https://cincodias.elpais.com/mercados-financieros/2026-11-29/los-bonos-de-los-gigantes-tecnologicos-mas-rentabilidad-y-un-riesgo-que-cala-en-todo-el-mercado.html",
       "date": "2026-11-29T04:30:00.000Z",
       "image": "https://imagenes.elpais.com/resizer/v2/5Z6IEEZSWJFR7CVUXIVCVOLAWU.jpg?auth=addc338536d4631edfe01873ddf4b7457e3221b90c598021dd9d13f995747920"
-    },
-    {
-      "title": "No es tu imaginación, las turbulencias en los aviones son cada día más habituales",
-      "excerpt": "Hace poco más de una semana, varias personas (incluida la tripulación) acabaron heridas en un vuelo entre Puerto Rico y Florida. En octubre, otro avión tuvo…",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "url": "https://www.xataka.com/movilidad/no-tu-imaginacion-turbulencias-aviones-cada-dia-habituales",
-      "date": "2026-11-28T20:00:23.000Z",
-      "image": "https://i.blogs.es/3142cc/claudio-schwarz-h9atja18vjw-unsplash/1024_2000.jpeg"
-    },
-    {
-      "title": "El misterio de los ríos de mercurio de la tumba del primer emperador de China empieza a tener mina",
-      "excerpt": "Pocas tumbas de gobernantes hay tan impactantes y misteriosas como la de Qin Shi Huang, el primer emperador de China. Así, se dice que por ella corrían ríos…",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "url": "https://www.xataka.com/magnet/misterio-rios-mercurio-tumba-primer-emperador-china-empieza-a-tener-mina",
-      "date": "2026-11-28T19:00:23.000Z",
-      "image": "https://i.blogs.es/7208af/51714-terracota-army/1024_2000.jpeg"
-    },
-    {
-      "title": "Las 10 estrellas de cine más grandes de todos los tiempos según ‘Variety’",
-      "excerpt": "Variety publicó una lista con las 100 estrellas de cine más grandes de todos los tiempos y de inmediato causó polémica. No solo porque la extensa selección…",
-      "source": "Hipertextual",
-      "category": "Tecnología",
-      "url": "https://hipertextual.com/cine-television/las-10-estrellas-de-cine-mas-grandes-de-todos-los-tiempos-segun-variety/",
-      "date": "2026-11-28T19:00:00.000Z",
-      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/11/Grandes-estrellas-de-cine.jpg?fit=1024%2C819&quality=70&strip=all&ssl=1"
-    },
-    {
-      "title": "La adictiva serie coreana que arrasa en Disney+ y nadie esperaba",
-      "excerpt": "El catálogo de Disney+ cuenta desde hace algunas semanas con uno de los éxitos más inesperados de este final de año en el streaming. La plataforma de La Casa…",
-      "source": "Hipertextual",
-      "category": "Tecnología",
-      "url": "https://hipertextual.com/cine-television/la-adictiva-serie-coreana-que-arrasa-en-disney-y-nadie-esperaba/",
-      "date": "2026-11-28T18:00:00.000Z",
-      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/11/luDxH9noOn8JPUmsyuLmjpkhVbd-scaled.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
-    },
-    {
-      "title": "Esta humilde placa del Mac iba a pasar desapercibida. Acabó multiplicando su valor casi por 40",
-      "excerpt": "El mundo de las subastas siempre me ha apasionado. En cierto modo, es entendible. No todo el mundo puede decir que tiene la chaqueta de Steve Jobs, uno de los…",
-      "source": "Applesfera",
-      "category": "Tecnología",
-      "url": "https://www.applesfera.com/curiosidades/esta-humilde-placa-mac-iba-a-pasar-desapercibida-acabo-multiplicando-su-valor-casi-40",
-      "date": "2026-11-28T17:00:26.000Z",
-      "image": "https://i.blogs.es/ea4bf7/macintosh-original/1024_2000.jpeg"
-    },
-    {
-      "title": "Todo lo que debes saber sobre ‘Los juicios de Karen Read’, el documental de Netflix que explora el caso más viral de los últimos meses",
-      "excerpt": "En apenas tres episodios, Los juicios de Karen Read (2026), el nuevo true crime de Netflix, explora un caso polémico que se volvió viral. Y lo hizo, al…",
-      "source": "Hipertextual",
-      "category": "Tecnología",
-      "url": "https://hipertextual.com/cine-television/todo-lo-que-debes-saber-sobre-los-juicios-de-karen-read-el-documental-de-netflix-que-explora-el-caso-mas-viral-de-los-ultimos-meses/",
-      "date": "2026-11-28T17:00:00.000Z",
-      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/11/Los-juicios-de-Karen-Read.jpg?fit=1024%2C683&quality=70&strip=all&ssl=1"
-    },
-    {
-      "title": "El Niño amenaza con disparar el hambre en Centroamérica: 9,2 millones de afectados en 2027",
-      "excerpt": "La sequía potenciada por el fenómeno de El Niño puede empujar a más de cuatro millones de personas a la inseguridad alimentaria y elevar así hasta los 9,2…",
-      "source": "El Economista",
-      "category": "Economía",
-      "url": "https://www.eleconomista.es/economia/noticias/14032023/11/26/el-nino-amenaza-con-disparar-el-hambre-en-centroamerica-92-millones-de-afectados-en-2027.html",
-      "date": "2026-11-28T14:49:33.000Z",
-      "image": null
-    },
-    {
-      "title": "La ingeniería fiscal de los multimillonarios para tributar solo un 0,12% de su riqueza",
-      "excerpt": "Los multimillonarios españoles solo pagaron en 2023 impuestos sobre la renta y el patrimonio equivalentes al 0,12% de su riqueza estimada por Forbes, mientras…",
-      "source": "El Economista",
-      "category": "Economía",
-      "url": "https://www.eleconomista.es/economia/noticias/14031980/11/26/la-ingenieria-fiscal-de-los-multimillonarios-para-tributar-solo-un-012-de-su-riqueza.html",
-      "date": "2026-11-28T08:42:47.000Z",
-      "image": null
-    },
-    {
-      "title": "Propuestas económicas 29N: qué propone cada partido sobre vivienda, impuestos, pensiones, empleo, energía y turismo",
-      "excerpt": "Los programas electorales de PSOE, PP, Vox y Frente Amplio para las elecciones generales del próximo 29 de noviembre plantean medidas distintas en vivienda…",
-      "source": "Europa Press",
-      "category": "Economía",
-      "url": "https://www.europapress.es/economia/macroeconomia-00338/noticia-propuestas-economicas-29n-propone-cada-partido-vivienda-impuestos-pensiones-empleo-energia-turismo-20261128085954.html",
-      "date": "2026-11-28T07:59:54.000Z",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261128085954_120.jpg"
     }
   ]
 }
