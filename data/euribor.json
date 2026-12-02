@@ -1,14 +1,14 @@
 {
   "serie": "Euribor 12 meses (media mensual)",
   "fuente": "Banco Central Europeo",
-  "consultado": "2026-12-01",
+  "consultado": "2026-12-02",
   "ultimo": {
+    "periodo": "2026-11",
+    "valor": 3.314
+  },
+  "anterior": {
     "periodo": "2026-10",
     "valor": 3.239
   },
-  "anterior": {
-    "periodo": "2026-09",
-    "valor": 3.247
-  },
-  "variacion": -0.008
+  "variacion": 0.075
 }
