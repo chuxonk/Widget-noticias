@@ -1,141 +1,141 @@
 {
-  "generatedAt": "2026-12-05T07:57:08.663Z",
+  "generatedAt": "2026-12-05T18:05:57.919Z",
   "count": 15,
   "items": [
     {
-      "title": "La Seguridad Social paga el 60% de la base reguladora desde el día 15 de baja y el 75% desde el día 21: cuánto cobra un trabajador en cada tramo",
-      "excerpt": "La empresa se hará cargo de los tramos comprendidos entre el cuarto y el día 15, salvo mejoras en el convenio o acuerdos con el trabajador. A partir del día…",
-      "source": "Expansión",
-      "category": "Economía",
-      "url": "https://www.expansion.com/economia/2026/12/05/seguridad-social-paga-60-base-reguladora-dia-15-baja-75-dia-21-cuanto-cobra-trabajador-tramo.html",
-      "date": "2026-12-05T07:15:19.000Z",
-      "image": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964549171374.jpg"
-    },
-    {
-      "title": "OpenAI va camino de gastar 45.000 millones de dólares este año, un 80 % más de lo previsto",
-      "excerpt": "Las cuentas de OpenAI siguen sin salir, y la empresa continúa quemando efectivo como si no hubiese un mañana. Va camino de los 45.000 millones de dólares solo…",
+      "title": "El cambio climático tiene un efecto silencioso en tu taza de café: está degradando su sabor",
+      "excerpt": "Cuando hablamos de cambio climático, nuestra mente se suele ir automáticamente a las variaciones en las temperaturas, los cambios estacionales o incluso en…",
       "source": "Xataka",
       "category": "Tecnología",
-      "url": "https://www.xataka.com/empresas-y-economia/openai-va-camino-gastar-45-000-millones-dolares-este-ano-80-previsto",
-      "date": "2026-12-05T07:00:25.000Z",
-      "image": "https://i.blogs.es/9a65d5/openai/1024_2000.png"
+      "url": "https://www.xataka.com/investigacion/cambio-climatico-tiene-efecto-silencioso-tu-taza-cafe-esta-degradando-su-sabor",
+      "date": "2026-12-05T18:00:21.000Z",
+      "image": "https://i.blogs.es/b70e37/cafe-grano/1024_2000.jpeg"
     },
     {
-      "title": "Nvidia retrasa la presentación de su informe trimestral al regulador por las relaciones de su CEO y amplía el escándalo",
-      "excerpt": "El escándalo en torno a Nvidia no deja de agravarse. La empresa ha confirmado esta madrugada que retrasará la presentación del informe trimestral 10-Q, un…",
+      "title": "En 1993, un científico de la NASA inventó un sensor para las cámaras espaciales, hoy en día todos lo llevamos en nuestros móviles",
+      "excerpt": "A veces, cuando escuchamos las ingentes cantidades de dinero que se invierten en el espacio, nos preguntamos para qué. ¿Para qué gastan millones y millones de…",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "url": "https://www.xataka.com/espacio/1993-cientifico-nasa-invento-sensor-para-camaras-espaciales-hoy-dia-todos-llevamos-nuestros-moviles",
+      "date": "2026-12-05T17:32:24.000Z",
+      "image": "https://i.blogs.es/f64fd7/camara-movil/1024_2000.jpeg"
+    },
+    {
+      "title": "La Navidad en la que Steve Jobs se \"vistió\" de Papá Noel haciendo de servicio técnico de Apple",
+      "excerpt": "Te compras cinco Mac, con el semejante desembolso que eso supone, y pasado un rato ves que alguno de ellos no arranca. Lo más normal es llamar a quién te los…",
+      "source": "Applesfera",
+      "category": "Tecnología",
+      "url": "https://www.applesfera.com/curiosidades/navidad-que-steve-jobs-se-vistio-papa-noel-haciendo-servicio-tecnico-apple-1",
+      "date": "2026-12-05T17:00:28.000Z",
+      "image": "https://i.blogs.es/2083e3/steve-jobs-navidad/1024_2000.jpeg"
+    },
+    {
+      "title": "El gran enemigo de Marvel y Star wars está claro: están obsesionadas con sus propios pasados",
+      "excerpt": "Disney ha presentado con apenas una semana de diferencia avances muy escalarecedores de lo que va a ser el futuro de sus dos franquicias más musculadas…",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "url": "https://www.xataka.com/opinion/gran-enemigo-marvel-star-wars-esta-claro-estan-obsesionadas-sus-propios-pasados",
+      "date": "2026-12-05T17:00:27.000Z",
+      "image": "https://i.blogs.es/4619c4/xataka-opinion-marvel-star-wars-espejo/1024_2000.jpeg"
+    },
+    {
+      "title": "‘El ser querido’ ya llegó a streaming y te decimos en qué plataforma la puedes ver ahora mismo",
+      "excerpt": "El ser querido de Rodrigo Sorogoyen se convirtió en uno de los grandes éxitos del cine español este año. Un punto importante en el año de La bola negra y…",
+      "source": "Hipertextual",
+      "category": "Tecnología",
+      "url": "https://hipertextual.com/cine-television/el-ser-querido-ya-llego-a-streaming-y-te-decimos-en-que-plataforma-la-puedes-ver-ahora-mismo/",
+      "date": "2026-12-05T17:00:00.000Z",
+      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/08/El-ser-querido-2-scaled.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
+    },
+    {
+      "title": "Un ex contratista de la NASA intentó vender en Facebook Marketplace una rueda del rover lunar VIPER por 2.000 dólares. Vale más de 40.000",
+      "excerpt": "La NASA debería tener cuidado con las personas a las que contrata o subcontrata. Si ya tuvieron que pasar por el trago de que unos estudiantes de prácticas…",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "url": "https://www.xataka.com/espacio/ex-contratista-nasa-intento-vender-facebook-marketplace-rueda-rover-lunar-viper-2-000-dolares-vale-40-000",
+      "date": "2026-12-05T16:30:22.000Z",
+      "image": "https://i.blogs.es/f1fc56/viper/1024_2000.jpeg"
+    },
+    {
+      "title": "Llevo tres meses usando Siri AI en Mac. Y sí, es una evolución enorme, pero con deberes por hacer",
+      "excerpt": "Sí, Siri AI existe. Tardó en llegar, pero este año por fin ha debutado. Sin embargo, en la Unión Europea solo está disponible en Mac con macOS Golden Gate…",
+      "source": "Applesfera",
+      "category": "Tecnología",
+      "url": "https://www.applesfera.com/os-x/llevo-tres-meses-usando-siri-ai-mac-evolucion-enorme-deberes-hacer",
+      "date": "2026-12-05T16:00:24.000Z",
+      "image": "https://i.blogs.es/375273/siri-ai-macbook/1024_2000.jpeg"
+    },
+    {
+      "title": "Esta rarísima película de acción con Hugh Jackman ya llegó a Movistar+ y te contamos por qué deberías verla",
+      "excerpt": "Este año, Hugh Jackman protagonizó una rarísima película de acción que pasó desapercibida entre los múltiples estrenos taquilleros. Pero que no solo es una de…",
+      "source": "Hipertextual",
+      "category": "Tecnología",
+      "url": "https://hipertextual.com/cine-television/esta-rarisima-pelicula-de-accion-con-hugh-jackman-ya-llego-a-movistar-y-te-contamos-por-que-deberias-verla/",
+      "date": "2026-12-05T15:00:00.000Z",
+      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/07/La-Muerte-de-Robin-Hood-2-scaled.jpg?fit=1024%2C683&quality=70&strip=all&ssl=1"
+    },
+    {
+      "title": "500 personas quieren este piso con balcón: “He visto cosas terroríficas por el mismo precio, sin ventanas, sin aire, sin calefacción”",
+      "excerpt": "Jesús mira el pisito que quiere alquilar sin mucho interés, en la habitación mide la resistencia del colchón por complacer a la casera, quien ha hecho el…",
+      "source": "Cinco Días",
+      "category": "Economía",
+      "url": "https://elpais.com/economia/2026-12-05/500-personas-quieren-este-piso-con-balcon-he-visto-cosas-terrorificas-por-el-mismo-precio-sin-ventanas-sin-aire-sin-calefaccion.html",
+      "date": "2026-12-05T14:54:39.000Z",
+      "image": "https://imagenes.elpais.com/resizer/v2/C3OWOTR4GBAFZL4G2IJW334ZKU.jpg?auth=8b8ef513c8ea84bafba50da6e2de26481b2d8c7a99de564c4c2a600eaca61577"
+    },
+    {
+      "title": "La CNMV simplifica la publicación de cuentas semestrales y la supervisión de las gestoras de fondos",
+      "excerpt": "El Boletín Oficial del Estado (BOE) ha publicado este sábado dos circulares de la Comisión Nacional del Mercado de Valores (CNMV). Una de ellas versa sobre…",
+      "source": "Cinco Días",
+      "category": "Economía",
+      "url": "https://cincodias.elpais.com/companias/2026-12-05/la-cnmv-simplifica-la-publicacion-de-cuentas-semestrales-y-la-supervision-de-las-gestoras-de-fondos.html",
+      "date": "2026-12-05T13:11:43.000Z",
+      "image": "https://imagenes.elpais.com/resizer/v2/IYXVA3PVDBELNAAEWFRD3MME7E.jpeg?auth=60980cdaba9fc0c4b04a515b1ab1f1ef0a0d3e9add7fee16e3e8597826330457"
+    },
+    {
+      "title": "El BOE publica circulares de CNMV para simplificar trámites a gestoras de fondos y sobre informes financieros",
+      "excerpt": "El Boletín Oficial del Estado (BOE) ha publicado este sábado dos circulares de la Comisión Nacional del Mercado de Valores (CNMV) para simplificar y reducir…",
+      "source": "Europa Press",
+      "category": "Economía",
+      "url": "https://www.europapress.es/economia/finanzas-00340/noticia-boe-publica-circulares-cnmv-simplificar-tramites-gestoras-fondos-informes-financieros-20261205123110.html",
+      "date": "2026-12-05T11:31:10.000Z",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261205123110_120.jpg"
+    },
+    {
+      "title": "Más de 11.800 hectáreas respaldan el proyecto estratégico de regadío en Tierra de Barros",
+      "excerpt": "Cerca de 11.840 hectáreas se han sumado al proyecto de regadío de Tierra de Barros, según ha informado la Consejería de Agricultura, Ganadería y Medio Natural…",
+      "source": "El Economista",
+      "category": "Economía",
+      "url": "https://www.eleconomista.es/economia/noticias/14034156/12/26/mas-de-11800-hectareas-respaldan-el-proyecto-estrategico-de-regadio-en-tierra-de-barros.html",
+      "date": "2026-12-05T11:09:31.000Z",
+      "image": null
+    },
+    {
+      "title": "Nvidia retrasa la presentación de su informe trimestral al regulador por las investigaciones sobre Jensen Huang",
+      "excerpt": "El escándalo en torno a Nvidia no deja de agravarse. La empresa ha confirmado esta madrugada que retrasará la presentación del informe financiero trimestral…",
       "source": "Cinco Días",
       "category": "Economía",
       "url": "https://elpais.com/economia/2026-12-05/nvidia-retrasa-la-presentacion-de-su-informe-trimestral-a-la-sec-por-las-relaciones-extramatrimoniales-de-su-ceo.html",
-      "date": "2026-12-05T05:32:36.000Z",
+      "date": "2026-12-05T11:00:18.000Z",
       "image": "https://imagenes.elpais.com/resizer/v2/ZBPTTF472VOXPDL27NPC32P6UI.jpg?auth=7e97b031b2cc0821fbd52cc71c1ae6609e44b2a0564eff516f389c02285c0992"
     },
     {
-      "title": "Blanca Sorigué: “La gran ventaja de la IA es que tienes más tiempo para innovar”",
-      "excerpt": "El negocio de una Zona Franca —un área delimitada donde se aplican ventajas aduaneras y fiscales para dinamizar la inversión y el comercio internacional…",
-      "source": "Cinco Días",
-      "category": "Economía",
-      "url": "https://cincodias.elpais.com/fortunas/2026-12-05/blanca-sorigue-la-gran-ventaja-de-la-ia-es-que-tienes-mas-tiempo-para-innovar.html",
-      "date": "2026-12-05T04:45:01.000Z",
-      "image": "https://imagenes.elpais.com/resizer/v2/V7WQMAJXKFHWJEQN5GVHTR33LE.jpg?auth=9d4282d1f2ebe4d327e52cd879b2214a4515cfe4d7cc2753df267927eb201da8"
-    },
-    {
-      "title": "La banca, urgida a desplegar un escudo cuántico para proteger las contraseñas de sus usuarios",
-      "excerpt": "La banca afronta con creciente urgencia el gran riesgo cibernético que se le avecina. La posibilidad de que los modelos más avanzados de inteligencia…",
-      "source": "Cinco Días",
-      "category": "Economía",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-05/la-banca-urgida-a-desplegar-un-escudo-cuantico-para-proteger-las-contrasenas-de-sus-usuarios.html",
-      "date": "2026-12-05T04:30:01.000Z",
-      "image": "https://imagenes.elpais.com/resizer/v2/2UFYIVAEQRMWHJMHOK3OFWOUCA.jpg?auth=bbe4f5e74aa71a8aa1db0f69460d0c5adcf8467a91e1747bb8d7ae966ab1f327"
-    },
-    {
-      "title": "La IA amenaza los cimientos de bitcoin y plantea un riesgo existencial para la criptomoneda",
-      "excerpt": "Existe un registro, llamado bitcoinsdead, que recopila todas las veces que algún medio, economista, multimillonario o banco central ha dado por muerto a…",
-      "source": "Cinco Días",
-      "category": "Economía",
-      "url": "https://cincodias.elpais.com/criptoactivos/2026-12-05/la-ia-amenaza-los-cimientos-de-bitcoin-y-plantea-un-riesgo-existencial-para-la-criptomoneda.html",
-      "date": "2026-12-05T04:30:01.000Z",
-      "image": "https://imagenes.elpais.com/resizer/v2/XCBXU7YHNNFLLBFC3DQYHWMU5M.jpg?auth=711cdb91e6a5e51a927fc9f298692d2f06e801e17835ee069bbf5ab4096738d9"
-    },
-    {
-      "title": "Hoy No Circula sabatino: qué autos pueden circular y cuáles descansan el 5 de diciembre",
-      "excerpt": "Este fin de semana se reactiva el dispositivo del Hoy No Circula sabatino, la política ambiental con la que la Secretaría de Medio Ambiente de la Ciudad de…",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "url": "https://www.xataka.com/mexico/hoy-no-circula-sabatino-que-autos-pueden-circular-cuales-descansan-5-diciembre",
-      "date": "2026-12-05T04:00:20.000Z",
-      "image": "https://i.blogs.es/cbf2f6/allen-boguslavsky-96qydqvlkfo-unsplash/1024_2000.jpeg"
-    },
-    {
-      "title": "Urgencias económicas para el futuro Gobierno",
-      "excerpt": "La OCDE reclama contener el gasto público, impulsar la productividad y más oferta de viviendas.",
-      "source": "Expansión",
-      "category": "Economía",
-      "url": "https://www.expansion.com/opinion/2026/12/04/urgencias-economicas-futuro-gobierno.html",
-      "date": "2026-12-04T21:56:14.000Z",
-      "image": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17964213632298.jpg"
-    },
-    {
-      "title": "Bruselas acusa a Meta de no proteger a los usuarios de Facebook e Instagram frente a los anuncios fraudulentos",
-      "excerpt": "No conozco a ningún usuario que esté encantado de ver anuncios mientras navega por sus redes en Instagram o Facebook. Sin embargo, la Comisión Europea va un…",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "url": "https://www.xataka.com/legislacion-y-derechos/bruselas-acusa-a-meta-no-proteger-a-usuarios-facebook-e-instagram-frente-a-anuncios-fraudulentos",
-      "date": "2026-12-04T20:37:04.000Z",
-      "image": "https://i.blogs.es/2112b2/meta-y-la-ue/1024_2000.jpeg"
-    },
-    {
-      "title": "Lo próximo de WhatsApp hará más difícil que extraños te contacten sin tu permiso",
-      "excerpt": "Este año, WhatsApp finalmente incorporó la función de nombres de usuario que permite contactarse con otras personas sin saber su número telefónico. Esta…",
-      "source": "Hipertextual",
-      "category": "Tecnología",
-      "url": "https://hipertextual.com/mobile/cambio-claves-nombres-de-usuario-whatsapp/",
-      "date": "2026-12-04T20:29:45.000Z",
-      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/05/whatsapp.jpg?fit=1024%2C684&quality=70&strip=all&ssl=1"
-    },
-    {
-      "title": "Ramon Tremosa: \"Todo lo bueno que le ha pasado a la economía catalana en 25 años es gracias al euro\"",
-      "excerpt": "Cuando Ramon Tremosa habla de Europa, no lo hace de oídas. El profesor de economía en la Universitat de Barcelona y exconseller de Empresa y Conocimiento…",
+      "title": "El 73% de las familias de América Latina sufre inseguridad alimentaria",
+      "excerpt": "El 73% de los hogares de seis países de América Latina y el Caribe ha experimentado dificultades para acceder a alimentos en los últimos seis meses, según un…",
       "source": "El Economista",
       "category": "Economía",
-      "url": "https://www.eleconomista.es/economia/noticias/14034126/12/26/ramon-tremosa-todo-lo-bueno-que-le-ha-pasado-a-la-economia-catalana-en-25-anos-es-gracias-al-euro.html",
-      "date": "2026-12-04T19:42:37.000Z",
+      "url": "https://www.eleconomista.es/economia/noticias/14034152/12/26/el-73-de-las-familias-de-america-latina-sufre-inseguridad-alimentaria.html",
+      "date": "2026-12-05T10:39:01.000Z",
       "image": null
     },
     {
-      "title": "DAZN no emite esta jornada de LaLiga, pero Movistar Plus sí: tienes el partido del FC Barcelona y, de paso, el estreno de 'El Ser Querido'",
-      "excerpt": "Como ya comentaba nuestra compañera Laura, la jornada de LaLiga de este fin de semana es exclusiva de Movistar. Eso quiere decir que no podrás ver fútbol si…",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "url": "https://www.xataka.com/seleccion/dazn-no-emite-esta-jornada-laliga-movistar-plus-tienes-partido-fc-barcelona-paso-estreno-ser-querido",
-      "date": "2026-12-04T19:16:21.000Z",
-      "image": "https://i.blogs.es/302f20/celta-movistar-plus-barcelona/1024_2000.jpeg"
-    },
-    {
-      "title": "Feijóo iniciará su mandato con caídas en el consumo y desaceleración en construcción",
-      "excerpt": "El panorama económico que se encontrará el líder popular, Alberto Núñez Feijóo, una vez aterrice en la Moncloa, como está previsto tras los resultados del…",
+      "title": "Mercosur cierra su cumbre sin consenso sobre los acuerdos individuales",
+      "excerpt": "La cumbre de Mercosur ha terminado este viernes sin llegar a una conclusión sobre el tema que ha dominado las reuniones, la posibilidad de que los miembros…",
       "source": "El Economista",
       "category": "Economía",
-      "url": "https://www.eleconomista.es/economia/noticias/14034120/12/26/feijoo-iniciara-su-mandato-con-caidas-en-el-consumo-y-desaceleracion-en-construccion.html",
-      "date": "2026-12-04T19:14:42.000Z",
+      "url": "https://www.eleconomista.es/economia/noticias/14034141/12/26/mercosur-cierra-su-cumbre-sin-consenso-sobre-los-acuerdos-individuales.html",
+      "date": "2026-12-05T08:02:11.000Z",
       "image": null
-    },
-    {
-      "title": "Un consejero del Tribunal de Cuentas rechaza el suspenso a Vox y cree que se le ha examinado más que al resto",
-      "excerpt": "Uno de los doce consejeros del Tribunal de Cuentas, Javier Morillas Gómez, ha rechazado la decisión del Pleno del organismo de no avalar las cuentas de Vox…",
-      "source": "Europa Press Tecnología",
-      "category": "Tecnología",
-      "url": "https://www.europapress.es/nacional/noticia-consejero-tribunal-cuentas-rechaza-suspenso-vox-cree-le-examinado-mas-resto-20261204192737.html",
-      "date": "2026-12-04T18:27:37.000Z",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261204192737_120.jpg"
-    },
-    {
-      "title": "Filtrados los precios de los Galaxy S27: esto pagarías por los próximos buques insignia de Samsung",
-      "excerpt": "Los Samsung Galaxy S27 serán de los móviles más buscados de 2027 y un nuevo reporte ha echado luz sobre sus supuestos precios. Una filtración divulgada por el…",
-      "source": "Hipertextual",
-      "category": "Tecnología",
-      "url": "https://hipertextual.com/mobile/samsung-galaxy-s27-precios-europa/",
-      "date": "2026-12-04T18:12:00.000Z",
-      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/S27-precio.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
     }
   ]
 }
