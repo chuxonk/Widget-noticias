@@ -1,7 +1,70 @@
 {
-  "generatedAt": "2026-12-04T22:33:16.626Z",
+  "generatedAt": "2026-12-05T07:57:08.663Z",
   "count": 15,
   "items": [
+    {
+      "title": "La Seguridad Social paga el 60% de la base reguladora desde el día 15 de baja y el 75% desde el día 21: cuánto cobra un trabajador en cada tramo",
+      "excerpt": "La empresa se hará cargo de los tramos comprendidos entre el cuarto y el día 15, salvo mejoras en el convenio o acuerdos con el trabajador. A partir del día…",
+      "source": "Expansión",
+      "category": "Economía",
+      "url": "https://www.expansion.com/economia/2026/12/05/seguridad-social-paga-60-base-reguladora-dia-15-baja-75-dia-21-cuanto-cobra-trabajador-tramo.html",
+      "date": "2026-12-05T07:15:19.000Z",
+      "image": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/05/17964549171374.jpg"
+    },
+    {
+      "title": "OpenAI va camino de gastar 45.000 millones de dólares este año, un 80 % más de lo previsto",
+      "excerpt": "Las cuentas de OpenAI siguen sin salir, y la empresa continúa quemando efectivo como si no hubiese un mañana. Va camino de los 45.000 millones de dólares solo…",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "url": "https://www.xataka.com/empresas-y-economia/openai-va-camino-gastar-45-000-millones-dolares-este-ano-80-previsto",
+      "date": "2026-12-05T07:00:25.000Z",
+      "image": "https://i.blogs.es/9a65d5/openai/1024_2000.png"
+    },
+    {
+      "title": "Nvidia retrasa la presentación de su informe trimestral al regulador por las relaciones de su CEO y amplía el escándalo",
+      "excerpt": "El escándalo en torno a Nvidia no deja de agravarse. La empresa ha confirmado esta madrugada que retrasará la presentación del informe trimestral 10-Q, un…",
+      "source": "Cinco Días",
+      "category": "Economía",
+      "url": "https://elpais.com/economia/2026-12-05/nvidia-retrasa-la-presentacion-de-su-informe-trimestral-a-la-sec-por-las-relaciones-extramatrimoniales-de-su-ceo.html",
+      "date": "2026-12-05T05:32:36.000Z",
+      "image": "https://imagenes.elpais.com/resizer/v2/ZBPTTF472VOXPDL27NPC32P6UI.jpg?auth=7e97b031b2cc0821fbd52cc71c1ae6609e44b2a0564eff516f389c02285c0992"
+    },
+    {
+      "title": "Blanca Sorigué: “La gran ventaja de la IA es que tienes más tiempo para innovar”",
+      "excerpt": "El negocio de una Zona Franca —un área delimitada donde se aplican ventajas aduaneras y fiscales para dinamizar la inversión y el comercio internacional…",
+      "source": "Cinco Días",
+      "category": "Economía",
+      "url": "https://cincodias.elpais.com/fortunas/2026-12-05/blanca-sorigue-la-gran-ventaja-de-la-ia-es-que-tienes-mas-tiempo-para-innovar.html",
+      "date": "2026-12-05T04:45:01.000Z",
+      "image": "https://imagenes.elpais.com/resizer/v2/V7WQMAJXKFHWJEQN5GVHTR33LE.jpg?auth=9d4282d1f2ebe4d327e52cd879b2214a4515cfe4d7cc2753df267927eb201da8"
+    },
+    {
+      "title": "La banca, urgida a desplegar un escudo cuántico para proteger las contraseñas de sus usuarios",
+      "excerpt": "La banca afronta con creciente urgencia el gran riesgo cibernético que se le avecina. La posibilidad de que los modelos más avanzados de inteligencia…",
+      "source": "Cinco Días",
+      "category": "Economía",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-05/la-banca-urgida-a-desplegar-un-escudo-cuantico-para-proteger-las-contrasenas-de-sus-usuarios.html",
+      "date": "2026-12-05T04:30:01.000Z",
+      "image": "https://imagenes.elpais.com/resizer/v2/2UFYIVAEQRMWHJMHOK3OFWOUCA.jpg?auth=bbe4f5e74aa71a8aa1db0f69460d0c5adcf8467a91e1747bb8d7ae966ab1f327"
+    },
+    {
+      "title": "La IA amenaza los cimientos de bitcoin y plantea un riesgo existencial para la criptomoneda",
+      "excerpt": "Existe un registro, llamado bitcoinsdead, que recopila todas las veces que algún medio, economista, multimillonario o banco central ha dado por muerto a…",
+      "source": "Cinco Días",
+      "category": "Economía",
+      "url": "https://cincodias.elpais.com/criptoactivos/2026-12-05/la-ia-amenaza-los-cimientos-de-bitcoin-y-plantea-un-riesgo-existencial-para-la-criptomoneda.html",
+      "date": "2026-12-05T04:30:01.000Z",
+      "image": "https://imagenes.elpais.com/resizer/v2/XCBXU7YHNNFLLBFC3DQYHWMU5M.jpg?auth=711cdb91e6a5e51a927fc9f298692d2f06e801e17835ee069bbf5ab4096738d9"
+    },
+    {
+      "title": "Hoy No Circula sabatino: qué autos pueden circular y cuáles descansan el 5 de diciembre",
+      "excerpt": "Este fin de semana se reactiva el dispositivo del Hoy No Circula sabatino, la política ambiental con la que la Secretaría de Medio Ambiente de la Ciudad de…",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "url": "https://www.xataka.com/mexico/hoy-no-circula-sabatino-que-autos-pueden-circular-cuales-descansan-5-diciembre",
+      "date": "2026-12-05T04:00:20.000Z",
+      "image": "https://i.blogs.es/cbf2f6/allen-boguslavsky-96qydqvlkfo-unsplash/1024_2000.jpeg"
+    },
     {
       "title": "Urgencias económicas para el futuro Gobierno",
       "excerpt": "La OCDE reclama contener el gasto público, impulsar la productividad y más oferta de viviendas.",
@@ -30,6 +93,15 @@
       "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/05/whatsapp.jpg?fit=1024%2C684&quality=70&strip=all&ssl=1"
     },
     {
+      "title": "Ramon Tremosa: \"Todo lo bueno que le ha pasado a la economía catalana en 25 años es gracias al euro\"",
+      "excerpt": "Cuando Ramon Tremosa habla de Europa, no lo hace de oídas. El profesor de economía en la Universitat de Barcelona y exconseller de Empresa y Conocimiento…",
+      "source": "El Economista",
+      "category": "Economía",
+      "url": "https://www.eleconomista.es/economia/noticias/14034126/12/26/ramon-tremosa-todo-lo-bueno-que-le-ha-pasado-a-la-economia-catalana-en-25-anos-es-gracias-al-euro.html",
+      "date": "2026-12-04T19:42:37.000Z",
+      "image": null
+    },
+    {
       "title": "DAZN no emite esta jornada de LaLiga, pero Movistar Plus sí: tienes el partido del FC Barcelona y, de paso, el estreno de 'El Ser Querido'",
       "excerpt": "Como ya comentaba nuestra compañera Laura, la jornada de LaLiga de este fin de semana es exclusiva de Movistar. Eso quiere decir que no podrás ver fútbol si…",
       "source": "Xataka",
@@ -39,13 +111,13 @@
       "image": "https://i.blogs.es/302f20/celta-movistar-plus-barcelona/1024_2000.jpeg"
     },
     {
-      "title": "La UE se prepara para vetar el gas ruso, pero antes ha disparado sus compras hasta los 10.200 millones",
-      "excerpt": "Desde la invasión de Ucrania en 2022, la Unión Europea intenta reducir su dependencia energética en general y de Rusia en particular. Pero no se le está dando…",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "url": "https://www.xataka.com/energia/ue-se-prepara-para-vetar-gas-ruso-antes-ha-disparado-sus-compras-10-200-millones",
-      "date": "2026-12-04T18:30:26.000Z",
-      "image": "https://i.blogs.es/7ed956/pexels-kuntum-kuro-701395675-18115096/1024_2000.jpeg"
+      "title": "Feijóo iniciará su mandato con caídas en el consumo y desaceleración en construcción",
+      "excerpt": "El panorama económico que se encontrará el líder popular, Alberto Núñez Feijóo, una vez aterrice en la Moncloa, como está previsto tras los resultados del…",
+      "source": "El Economista",
+      "category": "Economía",
+      "url": "https://www.eleconomista.es/economia/noticias/14034120/12/26/feijoo-iniciara-su-mandato-con-caidas-en-el-consumo-y-desaceleracion-en-construccion.html",
+      "date": "2026-12-04T19:14:42.000Z",
+      "image": null
     },
     {
       "title": "Un consejero del Tribunal de Cuentas rechaza el suspenso a Vox y cree que se le ha examinado más que al resto",
@@ -64,78 +136,6 @@
       "url": "https://hipertextual.com/mobile/samsung-galaxy-s27-precios-europa/",
       "date": "2026-12-04T18:12:00.000Z",
       "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/S27-precio.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
-    },
-    {
-      "title": "Cómo eliminar los Datos del sistema de iOS y recuperar decenas de GB en el iPhone",
-      "excerpt": "El almacenamiento siempre ha sido uno de los grandes problemas del iPhone. Los primeros se vendían con capacidades muy bajas, y recordemos que hubo un iPhone…",
-      "source": "Applesfera",
-      "category": "Tecnología",
-      "url": "https://www.applesfera.com/tutoriales/como-eliminar-datos-sistema-ios-recuperar-decenas-gb-iphone",
-      "date": "2026-12-04T18:02:20.000Z",
-      "image": "https://i.blogs.es/96bffa/almacenamiento-iphone/1024_2000.jpeg"
-    },
-    {
-      "title": "El Supremo abre la puerta a que los particulares alquilen por su cuenta sus apartamentos en complejos turísticos en Canarias",
-      "excerpt": "El Tribunal Supremo ha abierto la puerta a que los propietarios de apartamentos en complejos turísticos de Canarias los alquilen por su cuenta como vivienda…",
-      "source": "Cinco Días",
-      "category": "Economía",
-      "url": "https://elpais.com/economia/2026-12-04/el-supremo-abre-la-puerta-a-que-los-particulares-alquilen-por-su-cuenta-sus-apartamentos-en-complejos-turisticos-de-canarias.html",
-      "date": "2026-12-04T17:54:16.000Z",
-      "image": "https://imagenes.elpais.com/resizer/v2/C763VU6FXRDCRFP52DYMR64XSE.JPG?auth=612e2c7862ec6e48af8bc43508010103010f8577724e1d7118f831d278a3413f"
-    },
-    {
-      "title": "Han soltado nueve bisontes europeos en Guadalajara para combatir el cambio climático",
-      "excerpt": "A finales de enero, nueve bisontes europeos pisaron por primera vez los montes de El Recuenco, en pleno Alto Bajo en Guadalajara. La idea detrás de este…",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "url": "https://www.xataka.com/medicina-y-salud/han-soltado-nueve-bisontes-europeos-guadalajara-para-combatir-cambio-climatico",
-      "date": "2026-12-04T17:50:00.000Z",
-      "image": "https://i.blogs.es/f493d8/bisonte/1024_2000.jpeg"
-    },
-    {
-      "title": "La caída de las tecnológicas estropea la semana de Wall Street",
-      "excerpt": "La renovada preocupación por la rentabilidad de las inversiones en inteligencia artificial desencadena una nueva oleada de ventas en los valores de tecnología…",
-      "source": "Cinco Días",
-      "category": "Economía",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-04/la-correccion-se-agrava-en-las-bolsas-por-las-dudas-sobre-la-ia.html",
-      "date": "2026-12-04T17:44:07.000Z",
-      "image": "https://imagenes.elpais.com/resizer/v2/36DTGLA2TNHIRBD2EAXWSN5EQQ.png?auth=226d917eb28475ee638b62b20979b1e58cadbca0a915e3da2f2270724055e69c"
-    },
-    {
-      "title": "Castilla y León supera los 118 millones en ayudas a la incorporación de jóvenes y la modernización de explotaciones agrarias",
-      "excerpt": "El consejero de Agricultura, Ganadería, Medio Rural y Política Ambiental, Joaquín Antonio Pino, ha anunciado hoy en la clausura el V Congreso de Ganadería…",
-      "source": "El Economista",
-      "category": "Economía",
-      "url": "https://www.eleconomista.es/economia/noticias/14034069/12/26/castilla-y-leon-supera-los-118-millones-en-ayudas-a-la-incorporacion-de-jovenes-y-la-modernizacion-de-explotaciones-agrarias.html",
-      "date": "2026-12-04T17:25:15.000Z",
-      "image": null
-    },
-    {
-      "title": "OpenAI incumple sus objetivos de ingresos y reabre las dudas sobre su financiación y salida a Bolsa",
-      "excerpt": "OpenAI vuelve a afrontar momentos de incertidumbre. El creador de ChatGPT no alcanzó sus objetivos internos de ingresos para el cuarto trimestre, escenario…",
-      "source": "Cinco Días",
-      "category": "Economía",
-      "url": "https://elpais.com/economia/2026-12-04/openai-incumple-sus-objetivos-de-ingresos-y-reabre-las-dudas-sobre-su-financiacion-y-salida-a-bolsa.html",
-      "date": "2026-12-04T17:15:21.000Z",
-      "image": "https://imagenes.elpais.com/resizer/v2/TBYRJKWSZJMWFBTFUOP4FLOFTU.jpg?auth=9ac61735c241287c1cba238bb2c724e23f6c93ef0b4af83c4e51bd5414c4eed8"
-    },
-    {
-      "title": "El Ibex 35 digiere sin sobresaltos (+0,4%) la resaca electoral del 29N y se resiste a los 19.500 puntos",
-      "excerpt": "El Ibex 35 de la Bolsa de Madrid ha cerrado este viernes con una caída del 0,63%, lo que le ha llevado a perder la cota de los 19.500 enteros. En concreto, el…",
-      "source": "Europa Press",
-      "category": "Economía",
-      "url": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-digiere-sobresaltos-04-resaca-electoral-29n-resiste-19500-puntos-20261204181109.html",
-      "date": "2026-12-04T17:11:09.000Z",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261204181109_120.jpg"
-    },
-    {
-      "title": "Nvidia se desploma en Bolsa ante el posible retraso de su informe trimestral a la SEC",
-      "excerpt": "Las acciones de Nvidia se han desplomado este viernes, con descensos que por momentos han rondado el 10%, hasta un suelo de 136,51 dólares, ante la…",
-      "source": "Cinco Días",
-      "category": "Economía",
-      "url": "https://elpais.com/economia/2026-12-04/nvidia-se-desploma-en-bolsa-ante-el-posible-retraso-de-su-informe-trimestral-a-la-sec.html",
-      "date": "2026-12-04T16:31:53.000Z",
-      "image": "https://imagenes.elpais.com/resizer/v2/KTL5WU2VLJKRLDF6J7VYOZD2Y4.jpg?auth=720a827e4db1edfd031b17b39c50307ea3c9e0f828c4a54f50e4466c24add220"
     }
   ]
 }
