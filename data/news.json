@@ -1,14 +1,59 @@
 {
-  "generatedAt": "2026-12-06T00:11:52.967Z",
+  "generatedAt": "2026-12-06T07:43:26.019Z",
   "count": 15,
   "items": [
     {
-      "title": "Hace 2.500 años, alguien enterró 20 lingotes de hierro junto al Rin. Ahora sabemos de dónde venían",
+      "title": "Elon Musk quiere convertir el Sol en el negocio definitivo y tiene en mente una cifra: 128 trillones de dólares",
+      "excerpt": "La ciencia ficción lleva décadas alimentando una de las grandes aspiraciones de la humanidad: viajar entre las estrellas o, como mínimo, conquistar nuestro…",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "url": "https://www.xataka.com/magnet/elon-musk-quiere-convertir-sol-negocio-definitivo-tiene-mente-cifra-128-trillones-dolares",
+      "date": "2026-12-06T07:00:00.000Z",
+      "image": "https://i.blogs.es/3af3d7/elon-musk-quiere-convertir-el-sol-en-el-negocio-definitivo-y-tiene-en-mente-una-cifra-128-trillones-dolares/1024_2000.jpeg"
+    },
+    {
+      "title": "Ariane Gorin, la CEO de Expedia que quiere salvar las agencias de viaje de la IA",
+      "excerpt": "Ariane Gorin (Berkeley, California, 51 años) sintió la llamada del destino a los 13 años, una noche de verano en el norte de Italia. Viajaba con su madre por…",
+      "source": "Cinco Días",
+      "category": "Economía",
+      "url": "https://cincodias.elpais.com/opinion/2026-12-06/ariane-gorin-la-ceo-de-expedia-que-quiere-salvar-las-agencias-de-viaje-de-la-ia.html",
+      "date": "2026-12-06T04:40:00.000Z",
+      "image": "https://imagenes.elpais.com/resizer/v2/F7C7NFPAFBCTBAUJIEPIFQ3MXU.jpg?auth=9d266aa6a0741d6285797fa7fab377a4814d055dc0ab85b5b605f0f17c2598f6"
+    },
+    {
+      "title": "Las claves: el caso de las radiales recuerda de nuevo que la pólvora del rey la pagan otros",
+      "excerpt": "Una tendencia habitual en las decisiones de la Administración es a hacer cálculos con la pólvora del rey, dado que los fondos públicos parecen casi infinitos…",
+      "source": "Cinco Días",
+      "category": "Economía",
+      "url": "https://cincodias.elpais.com/opinion/2026-12-06/las-claves-el-caso-de-las-radiales-recuerda-de-nuevo-que-la-polvora-del-rey-la-pagan-otros.html",
+      "date": "2026-12-06T04:40:00.000Z",
+      "image": "https://imagenes.elpais.com/resizer/v2/ROD3IBO6LPVR7MWMCN6DFOOLDA.jpg?auth=edee931c2a9cea133c3aa146764ccfa5fae04922fe72e6623950ab41445715d7"
+    },
+    {
+      "title": "Invertir en banca española ante el nuevo ciclo político: fin del impuesto al sector y más crédito",
+      "excerpt": "La cotización de los bancos españoles ha reaccionado con tibieza al resultado de las elecciones generales del 29 de noviembre. Pero el triunfo del PP y la…",
+      "source": "Cinco Días",
+      "category": "Economía",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-06/invertir-en-banca-espanola-ante-el-nuevo-ciclo-politico-fin-del-impuesto-al-sector-y-mas-credito.html",
+      "date": "2026-12-06T04:30:00.000Z",
+      "image": "https://imagenes.elpais.com/resizer/v2/36T5VULBDJELHCFQRFWSDORNLY.jpg?auth=c11e2a5d7bb2253d770ef67ed97052256c25463a3fecb2312a0278a4ee9b13eb"
+    },
+    {
+      "title": "CaixaBank afronta sin presiones la cuenta atrás para la venta de la participación pública",
+      "excerpt": "CaixaBank es el banco español al que más directamente pueden afectar las decisiones que tome el nuevo Gobierno que formen PP y Vox. De este Ejecutivo se…",
+      "source": "Cinco Días",
+      "category": "Economía",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-06/caixabank-afronta-sin-presiones-la-cuenta-atras-para-la-venta-de-la-participacion-publica.html",
+      "date": "2026-12-06T04:30:00.000Z",
+      "image": "https://imagenes.elpais.com/resizer/v2/OMXNPZ7TFSRAODVWWRQD62ZABI.jpg?auth=ba6ec70146c750b52aafd588d67e8dc829df9347705166b04eecd4015f7cfb0a"
+    },
+    {
+      "title": "Alguien enterró 20 lingotes de hierro junto al Rin hace 2.500 años: los arqueólogos ya saben de dónde venían",
       "excerpt": "Hace unos 2.500 años, allá por la Edad del Hierro, el hierro era mucho más que un metal útil en Europa: era prestigio, estaba ligado al poder y al estatus de…",
       "source": "Xataka",
       "category": "Tecnología",
       "url": "https://www.xataka.com/magnet/hace-2-500-anos-alguien-enterro-20-lingotes-hierro-al-rin-ahora-sabemos-donde-venian",
-      "date": "2026-12-05T19:00:22.000Z",
+      "date": "2026-12-05T19:00:00.000Z",
       "image": "https://i.blogs.es/687e2a/lingo/1024_2000.jpeg"
     },
     {
@@ -19,6 +64,15 @@
       "url": "https://www.xataka.com/investigacion/cambio-climatico-tiene-efecto-silencioso-tu-taza-cafe-esta-degradando-su-sabor",
       "date": "2026-12-05T18:00:21.000Z",
       "image": "https://i.blogs.es/b70e37/cafe-grano/1024_2000.jpeg"
+    },
+    {
+      "title": "La Junta Electoral admite la protesta del PP por presuntas irregularidades en Melilla en las elecciones del 29N",
+      "excerpt": "La Junta Electoral de Zona (JEZ) ha admitido la protesta presentada por el Partido Popular (PP) tras el escrutinio general de las elecciones generales del…",
+      "source": "El Economista",
+      "category": "Economía",
+      "url": "https://www.eleconomista.es/economia/noticias/14034192/12/26/la-junta-electoral-admite-la-protesta-del-pp-por-presuntas-irregularidades-en-melilla-en-las-elecciones-del-29n.html",
+      "date": "2026-12-05T18:00:10.000Z",
+      "image": null
     },
     {
       "title": "En 1993, un científico de la NASA inventó un sensor para las cámaras espaciales, hoy en día todos lo llevamos en nuestros móviles",
@@ -39,15 +93,6 @@
       "image": "https://i.blogs.es/2083e3/steve-jobs-navidad/1024_2000.jpeg"
     },
     {
-      "title": "El gran enemigo de Marvel y Star wars está claro: están obsesionadas con sus propios pasados",
-      "excerpt": "Disney ha presentado con apenas una semana de diferencia avances muy escalarecedores de lo que va a ser el futuro de sus dos franquicias más musculadas…",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "url": "https://www.xataka.com/opinion/gran-enemigo-marvel-star-wars-esta-claro-estan-obsesionadas-sus-propios-pasados",
-      "date": "2026-12-05T17:00:27.000Z",
-      "image": "https://i.blogs.es/4619c4/xataka-opinion-marvel-star-wars-espejo/1024_2000.jpeg"
-    },
-    {
       "title": "‘El ser querido’ ya llegó a streaming y te decimos en qué plataforma la puedes ver ahora mismo",
       "excerpt": "El ser querido de Rodrigo Sorogoyen se convirtió en uno de los grandes éxitos del cine español este año. Un punto importante en el año de La bola negra y…",
       "source": "Hipertextual",
@@ -55,6 +100,15 @@
       "url": "https://hipertextual.com/cine-television/el-ser-querido-ya-llego-a-streaming-y-te-decimos-en-que-plataforma-la-puedes-ver-ahora-mismo/",
       "date": "2026-12-05T17:00:00.000Z",
       "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/08/El-ser-querido-2-scaled.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
+    },
+    {
+      "title": "Organizaciones de Derechos Humanos denuncian a la líder de las juventudes de Milei por simular un secuestro",
+      "excerpt": "La organización argentina Hijos e Hijas por la Identidad y la Justicia contra el Olvido y el Silencio (HIJOS) ha anunciado la presentación de una denuncia…",
+      "source": "El Economista",
+      "category": "Economía",
+      "url": "https://www.eleconomista.es/economia/noticias/14034186/12/26/organizaciones-de-derechos-humanos-denuncian-a-la-lider-de-las-juventudes-de-milei-por-simular-un-secuestro.html",
+      "date": "2026-12-05T16:35:25.000Z",
+      "image": null
     },
     {
       "title": "Llevo tres meses usando Siri AI en Mac. Y sí, es una evolución enorme, pero con deberes por hacer",
@@ -66,75 +120,21 @@
       "image": "https://i.blogs.es/375273/siri-ai-macbook/1024_2000.jpeg"
     },
     {
-      "title": "Esta rarísima película de acción con Hugh Jackman ya llegó a Movistar+ y te contamos por qué deberías verla",
-      "excerpt": "Este año, Hugh Jackman protagonizó una rarísima película de acción que pasó desapercibida entre los múltiples estrenos taquilleros. Pero que no solo es una de…",
-      "source": "Hipertextual",
-      "category": "Tecnología",
-      "url": "https://hipertextual.com/cine-television/esta-rarisima-pelicula-de-accion-con-hugh-jackman-ya-llego-a-movistar-y-te-contamos-por-que-deberias-verla/",
-      "date": "2026-12-05T15:00:00.000Z",
-      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/07/La-Muerte-de-Robin-Hood-2-scaled.jpg?fit=1024%2C683&quality=70&strip=all&ssl=1"
-    },
-    {
-      "title": "500 personas quieren este piso con balcón: “He visto cosas terroríficas por el mismo precio, sin ventanas, sin aire, sin calefacción”",
-      "excerpt": "Jesús mira el pisito que quiere alquilar sin mucho interés, en la habitación mide la resistencia del colchón por complacer a la casera, quien ha hecho el…",
-      "source": "Cinco Días",
-      "category": "Economía",
-      "url": "https://elpais.com/economia/2026-12-05/500-personas-quieren-este-piso-con-balcon-he-visto-cosas-terrorificas-por-el-mismo-precio-sin-ventanas-sin-aire-sin-calefaccion.html",
-      "date": "2026-12-05T14:54:39.000Z",
-      "image": "https://imagenes.elpais.com/resizer/v2/C3OWOTR4GBAFZL4G2IJW334ZKU.jpg?auth=8b8ef513c8ea84bafba50da6e2de26481b2d8c7a99de564c4c2a600eaca61577"
-    },
-    {
-      "title": "La CNMV simplifica la publicación de cuentas semestrales y la supervisión de las gestoras de fondos",
-      "excerpt": "El Boletín Oficial del Estado (BOE) ha publicado este sábado dos circulares de la Comisión Nacional del Mercado de Valores (CNMV). Una de ellas versa sobre…",
-      "source": "Cinco Días",
-      "category": "Economía",
-      "url": "https://cincodias.elpais.com/companias/2026-12-05/la-cnmv-simplifica-la-publicacion-de-cuentas-semestrales-y-la-supervision-de-las-gestoras-de-fondos.html",
-      "date": "2026-12-05T13:11:43.000Z",
-      "image": "https://imagenes.elpais.com/resizer/v2/IYXVA3PVDBELNAAEWFRD3MME7E.jpeg?auth=60980cdaba9fc0c4b04a515b1ab1f1ef0a0d3e9add7fee16e3e8597826330457"
-    },
-    {
-      "title": "El BOE publica circulares de CNMV para simplificar trámites a gestoras de fondos y sobre informes financieros",
-      "excerpt": "El Boletín Oficial del Estado (BOE) ha publicado este sábado dos circulares de la Comisión Nacional del Mercado de Valores (CNMV) para simplificar y reducir…",
-      "source": "Europa Press",
-      "category": "Economía",
-      "url": "https://www.europapress.es/economia/finanzas-00340/noticia-boe-publica-circulares-cnmv-simplificar-tramites-gestoras-fondos-informes-financieros-20261205123110.html",
-      "date": "2026-12-05T11:31:10.000Z",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261205123110_120.jpg"
-    },
-    {
-      "title": "Más de 11.800 hectáreas respaldan el proyecto estratégico de regadío en Tierra de Barros",
-      "excerpt": "Cerca de 11.840 hectáreas se han sumado al proyecto de regadío de Tierra de Barros, según ha informado la Consejería de Agricultura, Ganadería y Medio Natural…",
+      "title": "Zelenski aprueba más ataques de largo alcance contra Rusia tras cinco días seguidos de bombardeos rusos sobre Kiev",
+      "excerpt": "El presidente de Ucrania, Volodimir Zelenski, junto con el titular de Defensa, el jefe del Servicio de Seguridad de Ucrania (SBU) y el comandante en jefe de…",
       "source": "El Economista",
       "category": "Economía",
-      "url": "https://www.eleconomista.es/economia/noticias/14034156/12/26/mas-de-11800-hectareas-respaldan-el-proyecto-estrategico-de-regadio-en-tierra-de-barros.html",
-      "date": "2026-12-05T11:09:31.000Z",
+      "url": "https://www.eleconomista.es/economia/noticias/14034184/12/26/zelenski-aprueba-mas-ataques-de-largo-alcance-contra-rusia-tras-cinco-dias-seguidos-de-bombardeos-rusos-sobre-kiev.html",
+      "date": "2026-12-05T15:57:28.000Z",
       "image": null
     },
     {
-      "title": "Nvidia retrasa la presentación de su informe trimestral al regulador por las investigaciones sobre Jensen Huang",
-      "excerpt": "El escándalo en torno a Nvidia no deja de agravarse. La empresa ha confirmado esta madrugada que retrasará la presentación del informe financiero trimestral…",
-      "source": "Cinco Días",
-      "category": "Economía",
-      "url": "https://elpais.com/economia/2026-12-05/nvidia-retrasa-la-presentacion-de-su-informe-trimestral-a-la-sec-por-las-relaciones-extramatrimoniales-de-su-ceo.html",
-      "date": "2026-12-05T11:00:18.000Z",
-      "image": "https://imagenes.elpais.com/resizer/v2/ZBPTTF472VOXPDL27NPC32P6UI.jpg?auth=7e97b031b2cc0821fbd52cc71c1ae6609e44b2a0564eff516f389c02285c0992"
-    },
-    {
-      "title": "El 73% de las familias de América Latina sufre inseguridad alimentaria",
-      "excerpt": "El 73% de los hogares de seis países de América Latina y el Caribe ha experimentado dificultades para acceder a alimentos en los últimos seis meses, según un…",
+      "title": "Putin quiere dominar el Ártico y apuesta por impulsar la Ruta del Norte",
+      "excerpt": "El presidente de Rusia, Vladímir Putin, ha llamado este sábado a impulsar el desarrollo de la infraestructura y la logística en la Ruta Marítima del Norte en…",
       "source": "El Economista",
       "category": "Economía",
-      "url": "https://www.eleconomista.es/economia/noticias/14034152/12/26/el-73-de-las-familias-de-america-latina-sufre-inseguridad-alimentaria.html",
-      "date": "2026-12-05T10:39:01.000Z",
-      "image": null
-    },
-    {
-      "title": "Mercosur cierra su cumbre sin consenso sobre los acuerdos individuales",
-      "excerpt": "La cumbre de Mercosur ha terminado este viernes sin llegar a una conclusión sobre el tema que ha dominado las reuniones, la posibilidad de que los miembros…",
-      "source": "El Economista",
-      "category": "Economía",
-      "url": "https://www.eleconomista.es/economia/noticias/14034141/12/26/mercosur-cierra-su-cumbre-sin-consenso-sobre-los-acuerdos-individuales.html",
-      "date": "2026-12-05T08:02:11.000Z",
+      "url": "https://www.eleconomista.es/economia/noticias/14034179/12/26/putin-quiere-dominar-el-artico-y-apuesta-por-impulsar-la-ruta-del-norte.html",
+      "date": "2026-12-05T15:08:19.000Z",
       "image": null
     }
   ]
