@@ -1,7 +1,70 @@
 {
-  "generatedAt": "2026-12-18T22:06:57.681Z",
+  "generatedAt": "2026-12-19T05:22:57.219Z",
   "count": 15,
   "items": [
+    {
+      "title": "El Gobierno agrupará los blindajes económicos pendientes en un decreto ley de “medidas urgentes” el próximo lunes",
+      "excerpt": "Los dos blindajes excepcionales que el Gobierno habilitó para las empresas españolas durante la pandemia —el llamado escudo antiopas y la protección frente a…",
+      "source": "Cinco Días",
+      "category": "Economía",
+      "url": "https://elpais.com/economia/2026-12-19/el-gobierno-agrupara-los-blindajes-economicos-pendientes-en-un-decreto-ley-de-medidas-urgentes-el-proximo-lunes.html",
+      "date": "2026-12-19T04:45:01.000Z",
+      "image": "https://imagenes.elpais.com/resizer/v2/QJIGVRLNEJI6RIRFCKOXRVDWSQ.jpg?auth=0270cea5d162a77cbc6237c6161b07097b2f1e2e261b70fa73e676aed716d672"
+    },
+    {
+      "title": "El alquiler se come más del 40% de nueve de cada diez salarios de convenio",
+      "excerpt": "Expertos e instituciones como el Banco de España advierten de que destinar más del 30% de los ingresos netos mensuales a la vivienda puede poner en riesgo la…",
+      "source": "Cinco Días",
+      "category": "Economía",
+      "url": "https://elpais.com/economia/vivienda/2026-12-19/el-alquiler-se-come-mas-del-40-de-nueve-de-cada-diez-salarios-de-convenio.html",
+      "date": "2026-12-19T04:45:01.000Z",
+      "image": "https://imagenes.elpais.com/resizer/v2/6X3TQQOARJEOZKXB3AVNRRUGKU.jpg?auth=b0820c9d98cf0bcfcf3a9fd403fa35893d38838ebf738e892054bf06b712ada5"
+    },
+    {
+      "title": "Abascal tiende una trampa a Feijóo en Europa. El PP no puede caer en ella",
+      "excerpt": "La idea de Europa es una de las grandes fracturas entre las derechas. Mientras Alberto Núñez Feijóo promete un Gobierno “de centroderecha reformista…",
+      "source": "Cinco Días",
+      "category": "Economía",
+      "url": "https://cincodias.elpais.com/opinion/2026-12-19/abascal-tiende-una-trampa-a-feijoo-en-europa-el-pp-no-puede-caer-en-ella.html",
+      "date": "2026-12-19T04:40:00.000Z",
+      "image": "https://imagenes.elpais.com/resizer/v2/JB4XRJZK4FD3BHGMIXCEQ7DMAI.jpg?auth=22edba1f1b1963f86185d511fe6cb710c8706b1fabb33c1368ce8d6773466ec1"
+    },
+    {
+      "title": "El encarecimiento del crédito amenaza las hipotecas por debajo del 3% en 2027",
+      "excerpt": "El encarecimiento del crédito pondrá a prueba la capacidad de los hogares para conseguir hipotecas por debajo del 3% en 2027. El mercado hipotecario arrancará…",
+      "source": "Cinco Días",
+      "category": "Economía",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-19/el-encarecimiento-del-credito-amenaza-las-hipotecas-por-debajo-del-3-en-2027.html",
+      "date": "2026-12-19T04:30:01.000Z",
+      "image": "https://imagenes.elpais.com/resizer/v2/M3TZOSZETZAFZP5PSQJ5W7AUZA.JPG?auth=c71e0997e48e2d6707d1d91e8c50a66ff4fd22c0860570ec4358f06ab0ada440"
+    },
+    {
+      "title": "GLS y Chollometro han confirmado brechas de datos en plena campaña navideña. Un caramelo para los ciberdelincuentes",
+      "excerpt": "Este viernes 18 de diciembre, a las 20:01, uno de nosotros recibió un mensaje en su iPhone que advertía de un incidente de seguridad que afectaba a sus datos…",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "url": "https://www.xataka.com/seguridad/gls-chollometro-han-confirmado-brechas-datos-plena-campana-navidena-caramelo-para-ciberdelincuentes",
+      "date": "2026-12-18T23:00:00.000Z",
+      "image": "https://i.blogs.es/0d8334/gls/1024_2000.jpeg"
+    },
+    {
+      "title": "Trenes, vivienda... y regeneración",
+      "excerpt": "",
+      "source": "Expansión",
+      "category": "Economía",
+      "url": "https://www.expansion.com/economia/politica/2026/12/18/trenes-vivienda-regeneracion.html",
+      "date": "2026-12-18T22:39:41.000Z",
+      "image": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976335673401.jpg"
+    },
+    {
+      "title": "Los economistas piden reducir el peso del IRPF como puntal para sostener el gasto público",
+      "excerpt": "Seis de cada diez euros de incremento recaudatorio corresponden al IRPF y a las cotizaciones. Fedea y el Consejo General de Economistas señalan el gasto en…",
+      "source": "Expansión",
+      "category": "Economía",
+      "url": "https://www.expansion.com/economia/2026/12/18/economistas-piden-reducir-peso-irpf-puntal-sostener-gasto-publico.html",
+      "date": "2026-12-18T22:28:44.000Z",
+      "image": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976329178975.jpg"
+    },
     {
       "title": "Un estudio revela lo fácil que es conseguir que la IA haga lo que tiene prohibido",
       "excerpt": "Un estudio ha revelado lo fácil que es conseguir que un chatbot de IA haga lo que tiene prohibido. Según investigadores de seguridad, algunos asistentes no…",
@@ -73,69 +136,6 @@
       "url": "https://www.eleconomista.es/economia/noticias/14038118/12/26/manueco-reafirma-el-compromiso-de-la-junta-con-la-igualdad-efectiva-y-la-promocion-del-empleo-femenino.html",
       "date": "2026-12-18T19:21:15.000Z",
       "image": null
-    },
-    {
-      "title": "China consigue mantener un plasma a 10 millones de grados durante más de cinco horas: la fusión nuclear acaba de superar otra barrera",
-      "excerpt": "Quizá hoy estemos un poco más cerca de desarrollar futuras centrales de fusión nuclear. En China, acaban de sumar un nuevo hito, gracias al reactor…",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "url": "https://www.xataka.com/energia/china-consigue-mantener-plasma-a-10-millones-grados-durante-cinco-horas-fusion-nuclear-acaba-superar-otra-barrera",
-      "date": "2026-12-18T19:01:08.000Z",
-      "image": "https://i.blogs.es/05aee2/captura-de-pantalla-2026-12-18-a-las-13.35.23/1024_2000.png"
-    },
-    {
-      "title": "Renfe confirma el robo de datos de usuarios tras detectar un ciberataque el pasado lunes",
-      "excerpt": "Cuando hablamos de proteger nuestros datos en Internet, solemos poner el foco en lo que podemos hacer nosotros mismos. Utilizar contraseñas robustas, evitar…",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "url": "https://www.xataka.com/seguridad/renfe-confirma-robo-datos-usuarios-detectar-ciberataque-pasado-lunes",
-      "date": "2026-12-18T18:59:00.000Z",
-      "image": "https://i.blogs.es/359258/renfe/1024_2000.jpeg"
-    },
-    {
-      "title": "Una avalancha de peticiones anómala alertó a Hacienda de la fuga “masiva” de datos de la Agencia Tributaria",
-      "excerpt": "La Agencia Tributaria recibe y envía cada día un volumen colosal de información fiscal. En ese intercambio rutinario participan también los colaboradores…",
-      "source": "Cinco Días",
-      "category": "Economía",
-      "url": "https://elpais.com/economia/2026-12-18/una-avalancha-de-peticiones-anomala-alerto-a-hacienda-de-la-fuga-masiva-de-datos-de-la-agencia-tributaria.html",
-      "date": "2026-12-18T18:30:33.000Z",
-      "image": "https://imagenes.elpais.com/resizer/v2/EDQV7APZGND4BPJJSI5S6YVTLM.jpg?auth=169ce483c534d654a7221b099e855342fe4fe32227092cb0cc7f83b471e08252"
-    },
-    {
-      "title": "El bitcoin se estanca en el entorno de los 45.000 dólares y pierde alrededor de un 50% de su valor este año",
-      "excerpt": "Bitcoin, la criptomoneda de mayor valor y más conocida del mercado, ha estancado su valor en el entorno de los 45.000 dólares (42.114 euros) tras arrastrar un…",
-      "source": "Europa Press",
-      "category": "Economía",
-      "url": "https://www.europapress.es/economia/finanzas-00340/noticia-bitcoin-estanca-entorno-45000-dolares-pierde-alrededor-50-valor-ano-20261218192745.html",
-      "date": "2026-12-18T18:27:45.000Z",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261218192745_120.jpg"
-    },
-    {
-      "title": "Una treintena de empresas familiares de Castilla y León muestran su arraigo y compromiso a más de 1.400 estudiantes de la Comunidad",
-      "excerpt": "Más de 1.400 estudiantes de Castilla y León van a tener la oportunidad de conocer en persona el arraigo y compromiso con su entorno de una treintena de…",
-      "source": "El Economista",
-      "category": "Economía",
-      "url": "https://www.eleconomista.es/economia/noticias/14038093/12/26/una-treintena-de-empresas-familiares-de-castilla-y-leon-muestran-su-arraigo-y-compromiso-a-mas-de-1400-estudiantes-de-la-comunidad.html",
-      "date": "2026-12-18T18:19:00.000Z",
-      "image": null
-    },
-    {
-      "title": "Las subidas de tipos del BCE para 2027 comienzan a desaparecer pese a sus tétricas previsiones de inflación",
-      "excerpt": "El tono de Lagarde después de subir tipos el pasado jueves fue duro, pero las previsiones sobre inflación lo fueron todavía más. El BCE elevó sus previsiones…",
-      "source": "El Economista",
-      "category": "Economía",
-      "url": "https://www.eleconomista.es/mercados-cotizaciones/noticias/14038080/12/26/las-subidas-de-tipos-del-bce-para-2027-comienzan-a-desaparecer-pese-a-sus-tetricas-previsiones-de-inflacion.html",
-      "date": "2026-12-18T17:57:05.000Z",
-      "image": null
-    },
-    {
-      "title": "Amancio Ortega ultima la compra del 10% de Exolum a la gestora de ‘private equity’ CVC",
-      "excerpt": "Pontegadea, el brazo inversor de Amancio Ortega, está en la fase final de las negociaciones con CVC para comprarle un 10% de Exolum, según ha informado este…",
-      "source": "Cinco Días",
-      "category": "Economía",
-      "url": "https://cincodias.elpais.com/companias/2026-12-18/amancio-ortega-ultima-la-compra-del-10-de-exolum-a-la-gestora-de-private-equity-cvc.html",
-      "date": "2026-12-18T17:17:35.000Z",
-      "image": "https://imagenes.elpais.com/resizer/v2/EOJRPG7O2FBFZMX7EDFJIK6UEM.jpg?auth=a53d09e55fcf0cd90e5e2e93a79cb48b6c8afa035d36b48e4afcdc788c8d1905"
     }
   ]
 }
