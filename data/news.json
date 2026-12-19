@@ -1,7 +1,115 @@
 {
-  "generatedAt": "2026-12-19T05:22:57.219Z",
+  "generatedAt": "2026-12-19T12:23:53.602Z",
   "count": 15,
   "items": [
+    {
+      "title": "Todo el metro de Valencia pasa inevitablemente por el centro: su solución es una línea circular para 2050",
+      "excerpt": "La Generalitat Valenciana quiere que ir en metro de un barrio a otro de Valencia deje de exigir pasar por el centro. Para ello ha presentado una línea…",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "url": "https://www.xataka.com/movilidad/valencia-tiene-problema-su-metro-todo-pasa-centro-su-solucion-linea-circular-para-2050",
+      "date": "2026-12-19T12:01:09.000Z",
+      "image": "https://i.blogs.es/2dd774/unidad-l10-nuevodiseno/1024_2000.jpeg"
+    },
+    {
+      "title": "‘Dune: Parte 3’ es el gran evento de ciencia ficción de los últimos años y estas son las razones",
+      "excerpt": "Dune: La parte 3 es muchas cosas a la vez. Por un lado, una visión elegante, sofisticada y sombría de la ciencia ficción contemporánea. Al otro extremo, una…",
+      "source": "Hipertextual",
+      "category": "Tecnología",
+      "url": "https://hipertextual.com/cine-television/dune-parte-3-es-el-gran-evento-de-ciencia-ficcion-de-los-ultimos-anos-y-estas-son-las-razones/",
+      "date": "2026-12-19T12:00:00.000Z",
+      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/Dune-3.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
+    },
+    {
+      "title": "Un militar de Vox y dos jóvenes de PSOE y Vox dirigirán el primer Pleno del Congreso de la nueva legislatura",
+      "excerpt": "La sesión constitutiva del nuevo Congreso surgido de las elecciones generales del pasado 29 de noviembre estará dirigida el próximo miércoles por una Mesa de…",
+      "source": "Europa Press Tecnología",
+      "category": "Tecnología",
+      "url": "https://www.europapress.es/nacional/noticia-militar-vox-dos-jovenes-psoe-vox-dirigiran-primer-pleno-congreso-nueva-legislatura-20261219125955.html",
+      "date": "2026-12-19T11:59:55.000Z",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261219125955_120.jpg"
+    },
+    {
+      "title": "El pueblo de Aragón de 271 habitantes donde el Gordo de Navidad tocó a todos menos a un vecino",
+      "excerpt": "Con un décimo, la probabilidad de que te toque el Gordo es de 1 entre 100.000. En Sodeto, un pueblo de Los Monegros (Huesca) con 181 habitantes, tocó en casi…",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "url": "https://www.xataka.com/magnet/pueblo-aragon-271-habitantes-donde-gordo-navidad-toco-a-todos-a-vecino",
+      "date": "2026-12-19T11:31:07.000Z",
+      "image": "https://i.blogs.es/518a2d/captura-de-pantalla-2026-12-16-a-las-12.34.38/1024_2000.jpeg"
+    },
+    {
+      "title": "Un iPhone desde menos de 500 euros: Amazon está liquidando todos estos móviles reacondicionados de Apple",
+      "excerpt": "Solemos acudir a Amazon en busca de ofertas y descuentos en todo tipo de dispositivos, pero también tiene reacondicionados que nos pueden venir muy bien si…",
+      "source": "Applesfera",
+      "category": "Tecnología",
+      "url": "https://www.applesfera.com/seleccion/iphone-500-euros-amazon-esta-liquidando-todos-estos-moviles-reacondicionados-apple",
+      "date": "2026-12-19T11:31:07.000Z",
+      "image": "https://i.blogs.es/c74169/iphone-reacondicionado-amazon-portada/1024_2000.jpeg"
+    },
+    {
+      "title": "Los desafíos del futuro Gobierno en defensa más allá del 5%: ciberseguridad y una Directiva de Seguridad Nacional",
+      "excerpt": "El futuro Gobierno de Alberto Núñez Feijóo tendrá que afrontar algunos desafíos en materia de defensa, más allá del controvertido debate en torno a destinar…",
+      "source": "Europa Press Tecnología",
+      "category": "Tecnología",
+      "url": "https://www.europapress.es/seguridad-y-defensa/noticia-desafios-futuro-gobierno-defensa-mas-alla-ciberseguridad-directiva-seguridad-nacional-20261219122956.html",
+      "date": "2026-12-19T11:29:56.000Z",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261219122956_120.jpg"
+    },
+    {
+      "title": "España vive una oleada de ciberataques, así que un desarrollador ha hecho un registro público para seguirlos todos",
+      "excerpt": "Estos días me he visto a mí misma reproduciendo una frase clásica de mi madre: \"no gano para disgustos\". Y es que entre el ciberataque a Redsys, el de la…",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "url": "https://www.xataka.com/seguridad/espana-vive-oleada-ciberataques-asi-que-dev-ha-hecho-registro-publico-para-seguirlos-todos",
+      "date": "2026-12-19T11:00:00.000Z",
+      "image": "https://i.blogs.es/14fa3f/escritorio-moderno-con-brechas.es-en-pantalla/1024_2000.jpeg"
+    },
+    {
+      "title": "Cómo crear un PDF con marca de agua a partir de un documento de Word",
+      "excerpt": "Una marca de agua es un texto o una imagen de color gris claro que se coloca encima del contenido de cada página de un documento. No impide la lectura, pero…",
+      "source": "Hipertextual",
+      "category": "Tecnología",
+      "url": "https://hipertextual.com/guias/crear-pdf-con-marca-de-agua-documento-texto-word/",
+      "date": "2026-12-19T11:00:00.000Z",
+      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/Documento-PDF-Marca-de-agua-Word.jpg?fit=1024%2C683&quality=70&strip=all&ssl=1"
+    },
+    {
+      "title": "Antolin mejora la oferta a sus bonistas y cierra la reestructuración de sus 1.300 millones de deuda",
+      "excerpt": "Antolin ha logrado la luz verde de sus bonistas para reestructurar su pasivo. El fabricante burgalés de componentes para el automóvil ha pactado el plan de…",
+      "source": "Cinco Días",
+      "category": "Economía",
+      "url": "https://cincodias.elpais.com/companias/2026-12-19/antolin-mejora-la-oferta-a-sus-bonistas-y-cierra-la-reestructuracion-de-su-deuda.html",
+      "date": "2026-12-19T10:20:02.000Z",
+      "image": "https://imagenes.elpais.com/resizer/v2/R54FLJUMZFA5DOXP3CT7AYDTEY.jpg?auth=25ce9266ed30cff9ccaaa203153c6ad0f576df6a7434be8f0b0c87caf6209e31"
+    },
+    {
+      "title": "China afianza el uso del yuan frente al dólar y designa a Macao banco de liquidación para el mundo de habla portuguesa",
+      "excerpt": "El banco central de China anunció este sábado la designación de la sucursal del Banco de China en Macao como entidad de compensación y liquidación en yuanes…",
+      "source": "El Economista",
+      "category": "Economía",
+      "url": "https://www.eleconomista.es/economia/noticias/14038130/12/26/china-afianza-el-uso-del-yuan-frente-al-dolar-y-designa-a-macao-banco-de-liquidacion-para-el-mundo-de-habla-portuguesa.html",
+      "date": "2026-12-19T09:18:10.000Z",
+      "image": null
+    },
+    {
+      "title": "La empresa cierra sin pagar las nóminas ni la indemnización: el Estatuto de los Trabajadores obliga al Fogasa a pagarlas, con estos límites",
+      "excerpt": "El Fondo de Garantía Social se hará cargo de las indemnizaciones a percibir de los trabajadores cuyas empresas hayan cerrado.",
+      "source": "Expansión",
+      "category": "Economía",
+      "url": "https://www.expansion.com/expansion-empleo/2026/12/19/empresa-cierra-pagar-nominas-indemnizacion-estatuto-trabajadores-obliga-fogasa-pagarlas-limites.html",
+      "date": "2026-12-19T09:08:26.000Z",
+      "image": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/28/17958649362748.jpg"
+    },
+    {
+      "title": "Acciona absorberá Acciona Energía y la sacará de bolsa tras perder casi un 30% de su valor en cinco años",
+      "excerpt": "Cinco años después de protagonizar su esperada salida a bolsa (el 1 de julio de 2021) Acciona Energía ha anunciado que volverá a integrarse en su matriz…",
+      "source": "El Economista",
+      "category": "Economía",
+      "url": "https://www.eleconomista.es/economia/noticias/14038128/12/26/acciona-absorbera-acciona-energia-y-la-sacara-de-bolsa-tras-perder-casi-un-30-de-su-valor-en-cinco-anos.html",
+      "date": "2026-12-19T08:49:36.000Z",
+      "image": null
+    },
     {
       "title": "El Gobierno agrupará los blindajes económicos pendientes en un decreto ley de “medidas urgentes” el próximo lunes",
       "excerpt": "Los dos blindajes excepcionales que el Gobierno habilitó para las empresas españolas durante la pandemia —el llamado escudo antiopas y la protección frente a…",
@@ -9,7 +117,7 @@
       "category": "Economía",
       "url": "https://elpais.com/economia/2026-12-19/el-gobierno-agrupara-los-blindajes-economicos-pendientes-en-un-decreto-ley-de-medidas-urgentes-el-proximo-lunes.html",
       "date": "2026-12-19T04:45:01.000Z",
-      "image": "https://imagenes.elpais.com/resizer/v2/QJIGVRLNEJI6RIRFCKOXRVDWSQ.jpg?auth=0270cea5d162a77cbc6237c6161b07097b2f1e2e261b70fa73e676aed716d672"
+      "image": "https://imagenes.elpais.com/resizer/v2/X4TGNYP3WZDHRNRHD3ZNWXPBXI.jpg?auth=171febd981ed1437b70d5c948049bd3b3af8381c2d70180c34816d4d343ddefb"
     },
     {
       "title": "El alquiler se come más del 40% de nueve de cada diez salarios de convenio",
@@ -28,114 +136,6 @@
       "url": "https://cincodias.elpais.com/opinion/2026-12-19/abascal-tiende-una-trampa-a-feijoo-en-europa-el-pp-no-puede-caer-en-ella.html",
       "date": "2026-12-19T04:40:00.000Z",
       "image": "https://imagenes.elpais.com/resizer/v2/JB4XRJZK4FD3BHGMIXCEQ7DMAI.jpg?auth=22edba1f1b1963f86185d511fe6cb710c8706b1fabb33c1368ce8d6773466ec1"
-    },
-    {
-      "title": "El encarecimiento del crédito amenaza las hipotecas por debajo del 3% en 2027",
-      "excerpt": "El encarecimiento del crédito pondrá a prueba la capacidad de los hogares para conseguir hipotecas por debajo del 3% en 2027. El mercado hipotecario arrancará…",
-      "source": "Cinco Días",
-      "category": "Economía",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-19/el-encarecimiento-del-credito-amenaza-las-hipotecas-por-debajo-del-3-en-2027.html",
-      "date": "2026-12-19T04:30:01.000Z",
-      "image": "https://imagenes.elpais.com/resizer/v2/M3TZOSZETZAFZP5PSQJ5W7AUZA.JPG?auth=c71e0997e48e2d6707d1d91e8c50a66ff4fd22c0860570ec4358f06ab0ada440"
-    },
-    {
-      "title": "GLS y Chollometro han confirmado brechas de datos en plena campaña navideña. Un caramelo para los ciberdelincuentes",
-      "excerpt": "Este viernes 18 de diciembre, a las 20:01, uno de nosotros recibió un mensaje en su iPhone que advertía de un incidente de seguridad que afectaba a sus datos…",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "url": "https://www.xataka.com/seguridad/gls-chollometro-han-confirmado-brechas-datos-plena-campana-navidena-caramelo-para-ciberdelincuentes",
-      "date": "2026-12-18T23:00:00.000Z",
-      "image": "https://i.blogs.es/0d8334/gls/1024_2000.jpeg"
-    },
-    {
-      "title": "Trenes, vivienda... y regeneración",
-      "excerpt": "",
-      "source": "Expansión",
-      "category": "Economía",
-      "url": "https://www.expansion.com/economia/politica/2026/12/18/trenes-vivienda-regeneracion.html",
-      "date": "2026-12-18T22:39:41.000Z",
-      "image": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976335673401.jpg"
-    },
-    {
-      "title": "Los economistas piden reducir el peso del IRPF como puntal para sostener el gasto público",
-      "excerpt": "Seis de cada diez euros de incremento recaudatorio corresponden al IRPF y a las cotizaciones. Fedea y el Consejo General de Economistas señalan el gasto en…",
-      "source": "Expansión",
-      "category": "Economía",
-      "url": "https://www.expansion.com/economia/2026/12/18/economistas-piden-reducir-peso-irpf-puntal-sostener-gasto-publico.html",
-      "date": "2026-12-18T22:28:44.000Z",
-      "image": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976329178975.jpg"
-    },
-    {
-      "title": "Un estudio revela lo fácil que es conseguir que la IA haga lo que tiene prohibido",
-      "excerpt": "Un estudio ha revelado lo fácil que es conseguir que un chatbot de IA haga lo que tiene prohibido. Según investigadores de seguridad, algunos asistentes no…",
-      "source": "Hipertextual",
-      "category": "Tecnología",
-      "url": "https://hipertextual.com/inteligencia-artificial/estudio-chatbots-ia-problema-seguridad/",
-      "date": "2026-12-18T22:00:00.000Z",
-      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/03/chatgpt-phone.jpg?fit=1024%2C683&quality=70&strip=all&ssl=1"
-    },
-    {
-      "title": "El próximo fin de semana, gratis con EXPANSIÓN, Los pronósticos para 2027 de grandes gurús globales",
-      "excerpt": "",
-      "source": "Expansión",
-      "category": "Economía",
-      "url": "https://www.expansion.com/economia/2026/12/18/proximo-semana-gratis-expansion-pronosticos-2027-grandes-gurus-globales.html",
-      "date": "2026-12-18T21:31:55.000Z",
-      "image": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976295064789.jpg"
-    },
-    {
-      "title": "Gemini 4 Hydrogen apenas tiene un mes de vida. Google un sustituto que apunta directamente a Claude Opus 5.5",
-      "excerpt": "Si hemos seguido de cerca la evolución de la inteligencia artificial en los últimos meses, seguramente nos habremos encontrado con un problema: resulta cada…",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "url": "https://www.xataka.com/robotica-e-ia/gemini-4-hydrogen-apenas-tiene-mes-vida-google-sustituto-que-apunta-directamente-a-claude-opus-5-5",
-      "date": "2026-12-18T21:28:00.000Z",
-      "image": "https://i.blogs.es/5db6be/geminihelium/1024_2000.png"
-    },
-    {
-      "title": "David Corenswet cree que la secuela ‘Man of Tomorrow’ será mucho mejor que ‘Superman’: el motivo",
-      "excerpt": "La reciente salida de James Gunn y Peter Safran como conductores de DC Studios ha generado un manto de duda sobre el futuro del universo cinematográfico de la…",
-      "source": "Hipertextual",
-      "category": "Tecnología",
-      "url": "https://hipertextual.com/cine-television/david-corenswet-man-of-tomorrow-secuela-mejor-que-superman/",
-      "date": "2026-12-18T21:00:00.000Z",
-      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2025/07/Superman-1-scaled.jpg?fit=1024%2C591&quality=70&strip=all&ssl=1"
-    },
-    {
-      "title": "Fabricar cemento genera grandes cantidades de CO₂, así que unos investigadores han hallado la manera de reciclar el endurecido",
-      "excerpt": "Investigadores de la Universidad Rice, Texas, han desarrollado un método que regenera cemento ya endurecido aprovechando el calor generado por una corriente…",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "url": "https://www.xataka.com/materiales/fabricar-cemento-genera-grandes-cantidades-co2-unos-investigadores-han-probado-forma-reciclar-usado-calentarlo-a-1-800-c",
-      "date": "2026-12-18T20:03:11.000Z",
-      "image": "https://i.blogs.es/07eaa3/cemento/1024_2000.jpeg"
-    },
-    {
-      "title": "Lo nuevo de Claude convierte tu voz en texto y funciona en casi cualquier aplicación",
-      "excerpt": "Claude quiere que dejes de escribir con el teclado y comiences a usar tu voz para redactar mensajes, correos y documentos. Anthropic lanzó una nueva función…",
-      "source": "Hipertextual",
-      "category": "Tecnología",
-      "url": "https://hipertextual.com/inteligencia-artificial/claude-dictado-voz-escribir-cualquier-aplicacion/",
-      "date": "2026-12-18T19:55:00.000Z",
-      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/claude-voz-portada.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
-    },
-    {
-      "title": "Puigdemont vuelve al Ayuntamiento de Girona 9 años después: \"No nos han doblegado\"",
-      "excerpt": "El expresidente de la Generalitat y líder de Junts, Carles Puigdemont, ha sido recibido este viernes en el Ayuntamiento de Girona, donde fue alcalde…",
-      "source": "Europa Press Tecnología",
-      "category": "Tecnología",
-      "url": "https://www.europapress.es/catalunya/noticia-puigdemont-vuelve-ayuntamiento-girona-anos-despues-no-nos-doblegado-20261218202423.html",
-      "date": "2026-12-18T19:24:23.000Z",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261218202423_120.jpg"
-    },
-    {
-      "title": "Mañueco reafirma el compromiso de la Junta con la igualdad efectiva y la promoción del empleo femenino",
-      "excerpt": "El presidente de la Junta de Castilla y León, Alfonso Fernández Mañueco, ha anunciado que reforzará las medidas destinadas a impulsar el acceso de las mujeres…",
-      "source": "El Economista",
-      "category": "Economía",
-      "url": "https://www.eleconomista.es/economia/noticias/14038118/12/26/manueco-reafirma-el-compromiso-de-la-junta-con-la-igualdad-efectiva-y-la-promocion-del-empleo-femenino.html",
-      "date": "2026-12-18T19:21:15.000Z",
-      "image": null
     }
   ]
 }
