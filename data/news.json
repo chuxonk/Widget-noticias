@@ -1,87 +1,114 @@
 {
-  "generatedAt": "2026-12-20T12:30:29.338Z",
+  "generatedAt": "2026-12-20T19:22:43.202Z",
   "count": 15,
   "items": [
     {
-      "title": "Madrid y Barcelona son imanes para extranjeros, pero tienen un problema: sus residentes se están fugando a otras ciudades",
-      "excerpt": "El terreno de las estadísticas (sobre todo las demográficas) puede resultar pantanoso. Por su complejidad y porque llega cualquier retoque, como una…",
+      "title": "Despertarse de golpe con un calambre en el gemelo es un clásico. La ciencia tiene malas noticias si tomas magnesio para evitarlo",
+      "excerpt": "Es algo bastante común que, cuando se está durmiendo durante la noche, de repente despertarse por un gran tirón en el gemelo. Un dolor que muchos recuerdan…",
       "source": "Xataka",
       "category": "Tecnología",
-      "url": "https://www.xataka.com/magnet/madrid-barcelona-imanes-para-extranjeros-tienen-problema-sus-residentes-se-estan-fugando-a-otras-ciudades",
-      "date": "2026-12-20T12:01:14.000Z",
-      "image": "https://i.blogs.es/7d32fb/kristijan-arsov-rh96m-z1tmi-unsplash-1-/1024_2000.jpeg"
+      "url": "https://www.xataka.com/medicina-y-salud/despertarse-golpe-calambre-gemelo-clasico-ciencia-tiene-malas-noticias-tomas-magnesio-para-evitarlo",
+      "date": "2026-12-20T19:01:13.000Z",
+      "image": "https://i.blogs.es/39d016/dolor-pierna/1024_2000.jpeg"
+    },
+    {
+      "title": "Las mejores series del año en Netflix que quizás no recuerdas se estrenaron este año",
+      "excerpt": "Con toda seguridad, 2026 se recordará como el año en que Netflix arriesgó todo. Después de todo, ha sido un año de consolidación financiera y expansión de…",
+      "source": "Hipertextual",
+      "category": "Tecnología",
+      "url": "https://hipertextual.com/cine-television/las-mejores-series-del-ano-en-netflix-que-quizas-no-recuerdas-se-estrenaron-este-ano/",
+      "date": "2026-12-20T19:00:00.000Z",
+      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/Lo-mejor-de-Netflix.jpg?fit=1024%2C819&quality=70&strip=all&ssl=1"
+    },
+    {
+      "title": "Qué diablos hacía un plato romano de hace casi 2.000 años en una tumba japonesa del siglo V",
+      "excerpt": "Lo que ves sobre estas líneas parece un bonito, funcional y duradero plato de Duralex (amor eterno), pero no tiene nada que ver con la mítica vajilla de la…",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "url": "https://www.xataka.com/magnet/que-diablos-plato-romano-hace-casi-2-000-anos-tumba-japonesa-siglo-v",
+      "date": "2026-12-20T18:31:10.000Z",
+      "image": "https://i.blogs.es/64e7d0/platooo/1024_2000.jpeg"
+    },
+    {
+      "title": "La desnutrición es un enemigo silencioso del cáncer. Un equipo español quiere usar IA y los TAC para detectarla cuanto antes",
+      "excerpt": "Dentro del complejo mundo del cáncer, tanto la desnutrición como la pérdida muscular son dos de los enemigos más silenciosos en la oncología. Y aquí el tipo…",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "url": "https://www.xataka.com/medicina-y-salud/desnutricion-enemigo-silencioso-cancer-equipo-espanol-quiere-usar-ia-tac-para-detectarla-cuanto-antes",
+      "date": "2026-12-20T18:01:10.000Z",
+      "image": "https://i.blogs.es/babbcb/tac/1024_2000.jpeg"
+    },
+    {
+      "title": "El Gobierno responde que la información remitida a PP y Vox es la que pidieron \"exactamente\" y les invita a estudiarla",
+      "excerpt": "El Ejecutivo en funciones ha respondido a las quejas de PP y Vox acerca de la información recibida en el proceso de traspaso de poderes, alegando que les ha…",
+      "source": "Europa Press Tecnología",
+      "category": "Tecnología",
+      "url": "https://www.europapress.es/nacional/noticia-gobierno-responde-informacion-remitida-pp-vox-pidieron-exactamente-les-invita-estudiarla-20261220190008.html",
+      "date": "2026-12-20T18:00:08.000Z",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261220190008_120.jpg"
+    },
+    {
+      "title": "PP y Vox denuncian que la mayoría de información recibida en el traspaso ya era pública: \"Es una tomadura de pelo\"",
+      "excerpt": "PP y Vox han denunciado que la mayoría de información que le ha entregado el Gobierno en funciones en el proceso de traspaso de poderes ya estaba disponible…",
+      "source": "Europa Press Tecnología",
+      "category": "Tecnología",
+      "url": "https://www.europapress.es/nacional/noticia-pp-vox-denuncian-mayoria-informacion-recibida-traspaso-ya-era-publica-tomadura-pelo-20261220180135.html",
+      "date": "2026-12-20T17:01:35.000Z",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261220180135_120.jpg"
+    },
+    {
+      "title": "\"Una de las mejores conversaciones con Steve Jobs\" de Phillip Shoemaker fue aquella en la que llamó idiotas a sus empleados",
+      "excerpt": "A menudo se dice que los genios tienen un cierto lado oscuro. Y no vamos a descubrir a estas alturas el de Steve Jobs. Son muchas las anécdotas (no todas…",
+      "source": "Applesfera",
+      "category": "Tecnología",
+      "url": "https://www.applesfera.com/curiosidades/mejores-conversaciones-steve-jobs-phillip-shoemaker-fue-aquella-que-llamo-idiotas-a-sus-empleados",
+      "date": "2026-12-20T17:01:10.000Z",
+      "image": "https://i.blogs.es/6b168d/steve-jobs-diciendo-idiota/1024_2000.jpeg"
+    },
+    {
+      "title": "La persona con la que más hablo en WhatsApp no es una persona",
+      "excerpt": "Durante los últimos meses, una persona me ha ayudado a gestionar las siguientes tareas: una solicitud en el Registro Civil, un viaje a la otra punta del…",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "url": "https://www.xataka.com/opinion/persona-que-hablo-whatsapp-no-persona",
+      "date": "2026-12-20T17:01:09.000Z",
+      "image": "https://i.blogs.es/d706f7/xataka-opinion-whatsapp-no-es-una-persona/1024_2000.jpeg"
+    },
+    {
+      "title": "El BBVA avisa a sus clientes para que no faciliten sus claves a la IA",
+      "excerpt": "La alerta ante los ciberataques se extiende entre las entidades financieras, a las que el Banco de España acaba de reclamar la revisión de sus medidas de…",
+      "source": "Cinco Días",
+      "category": "Economía",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-20/el-bbva-avisa-a-sus-clientes-para-que-no-faciliten-sus-claves-a-la-ia.html",
+      "date": "2026-12-20T16:35:16.000Z",
+      "image": "https://imagenes.elpais.com/resizer/v2/BI53TXT3VFFQRAPAFUOLEUG7WI.jpg?auth=8f00e1485f23dcee5ca23ce828c7c8d13d0005c83f45a70dd0dc3d39813dd22d"
+    },
+    {
+      "title": "Un ciberataque al banco francés Crédit Mutuel Arkéa genera pérdidas de 220 millones de euros",
+      "excerpt": "La Fiscalía de París ha abierto una investigación judicial por el ciberataque al banco Crédit Mutuel Arkéa, que se conoció el pasado mes de noviembre y que ha…",
+      "source": "Cinco Días",
+      "category": "Economía",
+      "url": "https://elpais.com/economia/2026-12-20/un-ciberataque-al-banco-frances-credit-mutuel-arkea-genera-perdidas-de-220-millones-de-euros.html",
+      "date": "2026-12-20T13:25:29.000Z",
+      "image": "https://imagenes.elpais.com/resizer/v2/DS25X2EHVBH2VAPDLH5B4BUIRU.jpg?auth=c5d59b350f267756f6794a0f729fbeef26270a0e3120723288c5f6c695e49e25"
+    },
+    {
+      "title": "Bouygues, Free-Iliad y Orange firman la compra definitiva de SFR por 20.350 millones",
+      "excerpt": "El sector de las telecomunicaciones en Europa vive una de las mayores operaciones industriales de su historia. Bouygues Telecom, el grupo Free-Iliad y Orange…",
+      "source": "Cinco Días",
+      "category": "Economía",
+      "url": "https://cincodias.elpais.com/companias/2026-12-20/bouygues-free-iliad-y-orange-firman-la-compra-definitiva-de-sfr-por-20350-millones.html",
+      "date": "2026-12-20T12:58:57.000Z",
+      "image": "https://imagenes.elpais.com/resizer/v2/AQWA6TQGNNFV5K56GB5G3XSFTI.png?auth=5170590e7c17b1acb4a6aa5f8d8c81ee30f046e14725168a37ad53b5275ad370"
     },
     {
       "title": "Técnicas Reunidas vuelve al Ibex 35 siete años después para sustituir a Acciona Energía",
-      "excerpt": "Técnicas Reunidas retornará al Ibex 35 a partir de este lunes en sustitución de Acciona Energía y siete años después de abandonar el índice bursátil. Ante…",
+      "excerpt": "Técnicas Reunidas retornará al Ibex 35 a partir de este lunes en sustitución de Acciona Energía y siete años después de abandonar el índice bursátil.",
       "source": "Europa Press",
       "category": "Economía",
       "url": "https://www.europapress.es/economia/finanzas-00340/noticia-tecnicas-reunidas-vuelve-ibex-35-siete-anos-despues-sustituir-acciona-energia-20261220130002.html",
       "date": "2026-12-20T12:00:02.000Z",
       "image": "https://img.europapress.es/fotoweb/fotonoticia_20261220130002_120.jpg"
-    },
-    {
-      "title": "5 razones por las que ‘Avengers Doomsday’ acaba de cambiar el cine de superhéroes a pesar de las críticas",
-      "excerpt": "Avengers: Doomsday se estrenó y, como era previsible, dividió a la crítica, al público y a la conversación en redes sociales. Y eso, desde el mismo lunes de…",
-      "source": "Hipertextual",
-      "category": "Tecnología",
-      "url": "https://hipertextual.com/cine-television/5-razones-por-las-que-avengers-doomsday-acaba-de-cambiar-el-cine-de-superheroes-a-pesar-de-las-criticas/",
-      "date": "2026-12-20T12:00:00.000Z",
-      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/avengers-doomsday-poster-montage-gallery_wjvd.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
-    },
-    {
-      "title": "Estos dos Mac Mini M6 llegan al outlet de MediaMarkt: están a estrenar y salen más baratos que en otras tiendas",
-      "excerpt": "Como ya sabéis, todas las semanas solemos revisar el outlet que tiene MediaMarkt y al que se accede a través de eBay. Normalmente, nos centramos en…",
-      "source": "Applesfera",
-      "category": "Tecnología",
-      "url": "https://www.applesfera.com/seleccion/estos-dos-mac-mini-m6-llegan-al-outlet-mediamarkt-estan-a-estrenar-salen-baratos-que-otras-tiendas",
-      "date": "2026-12-20T11:31:12.000Z",
-      "image": "https://i.blogs.es/e74dbd/tienda-mediamarkt-portada/1024_2000.jpeg"
-    },
-    {
-      "title": "Dime qué tienes contratado en Movistar y te diré cuánto te subirá en enero",
-      "excerpt": "Si eres cliente de Movistar, probablemente te habrás enterado ya de que el precio de sus tarifas volverá a subir en 2027. Concretamente, a partir del 13 de…",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "url": "https://www.xataka.com/telecomunicaciones/dime-que-tienes-contratado-movistar-te-dire-cuanto-te-subira-enero",
-      "date": "2026-12-20T11:01:13.000Z",
-      "image": "https://i.blogs.es/f235bf/tienda-movistar-alcala/1024_2000.jpeg"
-    },
-    {
-      "title": "Cómo pasar tus libros de Calibre a cualquier Kindle sin utilizar Amazon",
-      "excerpt": "Durante años, los dispositivos de lectura Kindle de Amazon han sido el referente en la lectura de libros electrónicos. Por su precio, calidad, amplio catálogo…",
-      "source": "Hipertextual",
-      "category": "Tecnología",
-      "url": "https://hipertextual.com/guias/pasar-libros-kindle-calibre-amazon/",
-      "date": "2026-12-20T11:00:00.000Z",
-      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2025/09/Kindle.jpg?fit=1024%2C689&quality=70&strip=all&ssl=1"
-    },
-    {
-      "title": "La portavoz de JJpD cree que UCO y UDEF deberían ser discretos: \"La pena de banquillo es tremenda si todo queda en nada\"",
-      "excerpt": "Dice que el retorno de Puigdemont supone la \"normalización absoluta\" y califica de \"desmesurado\" la suspensión del voto a los 'nietos'",
-      "source": "Europa Press Tecnología",
-      "category": "Tecnología",
-      "url": "https://www.europapress.es/nacional/noticia-portavoz-jjpd-cree-uco-udef-deberian-ser-discretos-pena-banquillo-tremenda-si-todo-queda-nada-20261220115959.html",
-      "date": "2026-12-20T10:59:59.000Z",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261220115959_120.jpg"
-    },
-    {
-      "title": "El primer gran temporal en el hub de coches chinos del Puerto de Gijón deja un incendio y 320 vehículos dañados",
-      "excerpt": "Esta madrugada, el puerto de Gijón era un apocalipsis de lluvia, oleaje y llamas. El temporal, con fuertes olas, arrancó aproximadamente 60 metros del…",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "url": "https://www.xataka.com/movilidad/primer-gran-temporal-hub-coches-chinos-gijon-deja-incendio-320-vehiculos-danados",
-      "date": "2026-12-20T10:44:00.000Z",
-      "image": "https://i.blogs.es/dd5f02/dominik-sostmann-nplyvfeyp8i-unsplash/1024_2000.jpeg"
-    },
-    {
-      "title": "Europa tiene 19 fábricas de IA en marcha y ya sabe cuánto está dispuesta a pagar por el software que las una",
-      "excerpt": "Europa quiere ponerse al día en inteligencia artificial y la nube y ya tiene en su hoja de ruta construir megacentros de datos en su territorio y el paso…",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "url": "https://www.xataka.com/aplicaciones/europa-tiene-19-fabricas-ia-marcha-sabe-cuanto-esta-dispuesta-a-pagar-software-que",
-      "date": "2026-12-20T10:31:12.000Z",
-      "image": "https://i.blogs.es/91ebf8/nube-europea-de-datos-cuanticos/1024_2000.jpeg"
     },
     {
       "title": "El 37,6% de las mujeres con bajos ingresos sufre violencia de pareja, siete puntos más que la media",
@@ -109,33 +136,6 @@
       "url": "https://www.eleconomista.es/economia/noticias/14038192/12/26/la-loteria-de-navidad-2026-repartira-2870-millones-de-euros-en-premios-98-millones-mas-que-el-ano-pasado.html",
       "date": "2026-12-20T09:42:59.000Z",
       "image": null
-    },
-    {
-      "title": "Cataluña batirá un nuevo récord de exportaciones en 2026 al superar los 100.000 millones",
-      "excerpt": "El gobierno catalán estima que las exportaciones catalanas crecerán un 3 % en 2026 y superarán, por cuarto año consecutivo, los 100.000 millones de euros, con…",
-      "source": "El Economista",
-      "category": "Economía",
-      "url": "https://www.eleconomista.es/economia/noticias/14038179/12/26/cataluna-batira-un-nuevo-record-de-exportaciones-en-2026-al-superar-los-100000-millones.html",
-      "date": "2026-12-20T07:43:36.000Z",
-      "image": null
-    },
-    {
-      "title": "La nueva fórmula para calcular la pensión de jubilación permitirá descartar los dos peores años de cotización",
-      "excerpt": "El nuevo método para calcular las pensiones se está implantando de forma gradual, y permite descartar periodos cotizables que sean menos favorables para el…",
-      "source": "Expansión",
-      "category": "Economía",
-      "url": "https://www.expansion.com/economia/2026/12/20/nueva-formula-calcular-pension-jubilacion-permitira-descartar-dos-peores-anos-cotizacion.html",
-      "date": "2026-12-20T07:16:38.000Z",
-      "image": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/20/17977509882876.jpg"
-    },
-    {
-      "title": "Víctor Arpa, abogado laboralista, sobre cuánto se cobra por un accidente laboral en 2026: \"Cada operación se valora entre 500 y 2.000 euros\"",
-      "excerpt": "Los trabajadores que sufran un accidente laboral tendrán que recibir un subsidio. La cantidad económica de este aumentará en función de los daños y de la…",
-      "source": "Expansión",
-      "category": "Economía",
-      "url": "https://www.expansion.com/expansion-empleo/2026/12/20/victor-arpa-abogado-laboralista-sobre-cuanto-cobra-accidente-laboral-2026-operacion-valora-500-2-000-euros.html",
-      "date": "2026-12-20T07:09:25.000Z",
-      "image": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/20/17977505539807.jpg"
     }
   ]
 }
