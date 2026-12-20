@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2026-12-19T23:54:39.468Z",
+  "generatedAt": "2026-12-20T05:12:48.440Z",
   "count": 15,
   "items": [
+    {
+      "title": "Elizabeth Holmes, un personaje de película en Silicon Valley",
+      "excerpt": "En un clip de Puedes verlo todo (You Can See Everything), Elizabeth Holmes (Was­hing­ton, 1984), en un primer plano, asegura al codirector del documental que…",
+      "source": "Cinco Días",
+      "category": "Economía",
+      "url": "https://cincodias.elpais.com/opinion/2026-12-20/elizabeth-holmes-un-personaje-de-pelicula-en-silicon-valley.html",
+      "date": "2026-12-20T04:40:00.000Z",
+      "image": "https://imagenes.elpais.com/resizer/v2/CZNODQ6V4BDGHDHGI6WJKPBJXY.jpg?auth=8daafe0221134b03658486ec31d90fc96f42025a29a3e73eefd4394bc8ccf5b7"
+    },
+    {
+      "title": "Las claves: el freno del mercado inmobiliario en octubre es otra señal del cambio de ritmo",
+      "excerpt": "En los mercados de bienes básicos, la demanda es inelástica al precio, pero a todos les llega el momento de estirar demasiado el chicle. Está ocurriendo con…",
+      "source": "Cinco Días",
+      "category": "Economía",
+      "url": "https://cincodias.elpais.com/opinion/2026-12-20/las-claves-el-freno-del-mercado-inmobiliario-en-octubre-es-otra-senal-del-cambio-de-ritmo.html",
+      "date": "2026-12-20T04:40:00.000Z",
+      "image": "https://imagenes.elpais.com/resizer/v2/Z74WMDQPZRIKTOJKKTA2NDJTZU.jpg?auth=a9b6525e013e649e0ce37f27c0aeee66203232b56cf626fe66b6467237a7f17e"
+    },
+    {
+      "title": "Los robos masivos de datos, la materia prima para una industria de estafas cada vez más grande y sofisticada",
+      "excerpt": "El sábado, la empresa de paquetería GLS reconocía el robo de los nombres, direcciones y teléfonos de destinatarios de paquetes. Un día antes, Renfe informaba…",
+      "source": "Cinco Días",
+      "category": "Economía",
+      "url": "https://elpais.com/economia/2026-12-20/los-robos-masivos-de-datos-la-materia-prima-para-una-industria-de-estafas-cada-vez-mas-grande-y-sofisticada.html",
+      "date": "2026-12-20T04:30:01.000Z",
+      "image": "https://imagenes.elpais.com/resizer/v2/HYURY2EZD3SJVLSXMAV4GI6BWI.jpg?auth=b5661ee19ee0da6cce47203d901dea9a687057d2c5587579d05640c649ca92a4"
+    },
+    {
+      "title": "Los creadores de los nuevos billetes del euro: “Esperamos que el nuevo euro transmita espíritu de unión”",
+      "excerpt": "Gisela Goppel (48 años) y Florian Toperngpong (46) están desbordados por mensajes de felicitación y por la atención de los medios de comunicación. Incluso en…",
+      "source": "Cinco Días",
+      "category": "Economía",
+      "url": "https://elpais.com/economia/2026-12-20/los-creadores-de-los-nuevos-billetes-del-euro-pertenecemos-a-la-primera-generacion-que-ha-crecido-sin-fronteras-esperamos-transmitir-este-espiritu.html",
+      "date": "2026-12-20T04:30:01.000Z",
+      "image": "https://imagenes.elpais.com/resizer/v2/LX3MTS7GIFAELE5V7T6G5JPBDA.jpg?auth=ff9e32b4a6494a7426e3662e96158812f2300dec90d3d034ccec337d7a82c294"
+    },
     {
       "title": "Encuentran una papeleta de lotería de 1960 dentro de una Virgen y ahora todo un pueblo valenciano busca el mismo número para Navidad",
       "excerpt": "Que levante la mano quien lleve encima un décimo de lotería. La Lotería de Navidad prevé batir su récord de ventas este 2026: 205 series de 100.000 números…",
@@ -93,15 +129,6 @@
       "image": "https://img.europapress.es/fotoweb/fotonoticia_20261219141336_120.jpg"
     },
     {
-      "title": "GLS sufre un ciberataque que expone datos de destinatarios de paquetes en plena campaña de Navidad",
-      "excerpt": "La empresa de paquetería GLS Spain ha sufrido un ciberataque en el que se ha extraído información personal de algunos destinatarios de envíos y proveedores…",
-      "source": "Cinco Días",
-      "category": "Economía",
-      "url": "https://elpais.com/economia/2026-12-19/gls-sufre-un-ciberataque-que-expone-datos-de-destinatarios-de-paquetes-en-plena-campana-de-navidad.html",
-      "date": "2026-12-19T12:53:39.000Z",
-      "image": "https://imagenes.elpais.com/resizer/v2/2V3EBOLJ5NEYZF7ZILS3HJK2R4.jpg?auth=2c882f4c1f4935e6e53959ed55e1f691a49f204c9feb2cd593c99fd5134b9fca"
-    },
-    {
       "title": "Más de 2.000 candidatos se examinan para 144 plazas de Renfe de operadores de centros de gestión y operaciones",
       "excerpt": "Un total de 2.088 personas están convocadas este sábado a los exámenes de acceso para los 144 puestos de operador de entrada de Centros de gestión de…",
       "source": "Europa Press",
@@ -109,33 +136,6 @@
       "url": "https://www.europapress.es/economia/transportes-00343/noticia-mas-2000-candidatos-examinan-144-plazas-renfe-operadores-centros-gestion-operaciones-20261219123757.html",
       "date": "2026-12-19T11:37:57.000Z",
       "image": "https://img.europapress.es/fotoweb/fotonoticia_20261219123757_120.jpg"
-    },
-    {
-      "title": "Antolin mejora la oferta a sus bonistas y cierra la reestructuración de sus 1.300 millones de deuda",
-      "excerpt": "Antolin ha logrado la luz verde de sus bonistas para reestructurar su pasivo. El fabricante burgalés de componentes para el automóvil ha pactado el plan de…",
-      "source": "Cinco Días",
-      "category": "Economía",
-      "url": "https://cincodias.elpais.com/companias/2026-12-19/antolin-mejora-la-oferta-a-sus-bonistas-y-cierra-la-reestructuracion-de-su-deuda.html",
-      "date": "2026-12-19T10:20:02.000Z",
-      "image": "https://imagenes.elpais.com/resizer/v2/R54FLJUMZFA5DOXP3CT7AYDTEY.jpg?auth=25ce9266ed30cff9ccaaa203153c6ad0f576df6a7434be8f0b0c87caf6209e31"
-    },
-    {
-      "title": "China afianza el uso del yuan frente al dólar y designa a Macao banco de liquidación para el mundo de habla portuguesa",
-      "excerpt": "El banco central de China anunció este sábado la designación de la sucursal del Banco de China en Macao como entidad de compensación y liquidación en yuanes…",
-      "source": "El Economista",
-      "category": "Economía",
-      "url": "https://www.eleconomista.es/economia/noticias/14038130/12/26/china-afianza-el-uso-del-yuan-frente-al-dolar-y-designa-a-macao-banco-de-liquidacion-para-el-mundo-de-habla-portuguesa.html",
-      "date": "2026-12-19T09:18:10.000Z",
-      "image": null
-    },
-    {
-      "title": "La empresa cierra sin pagar las nóminas ni la indemnización: el Estatuto de los Trabajadores obliga al Fogasa a pagarlas, con estos límites",
-      "excerpt": "El Fondo de Garantía Social se hará cargo de las indemnizaciones a percibir de los trabajadores cuyas empresas hayan cerrado.",
-      "source": "Expansión",
-      "category": "Economía",
-      "url": "https://www.expansion.com/expansion-empleo/2026/12/19/empresa-cierra-pagar-nominas-indemnizacion-estatuto-trabajadores-obliga-fogasa-pagarlas-limites.html",
-      "date": "2026-12-19T09:08:26.000Z",
-      "image": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/28/17958649362748.jpg"
     }
   ]
 }
