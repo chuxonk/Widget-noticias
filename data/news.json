@@ -1,140 +1,140 @@
 {
-  "generatedAt": "2026-12-22T10:23:56.578Z",
+  "generatedAt": "2026-12-22T19:24:28.536Z",
   "count": 15,
   "items": [
     {
-      "title": "Sorteo de Lotería de Navidad 2026, en directo | 41078, segundo premio de la Lotería de Navidad",
-      "excerpt": "El sorteo de la Lotería de Navidad ha arrancado pasadas las 9.00 en el Teatro Real de Madrid. Ha salido el segundo premio, el 41078, con 125.000 euros al…",
+      "title": "Llevábamos décadas buscando agua en los polos de Marte. El verdadero tesoro estaba escondido a plena vista en el ecuador",
+      "excerpt": "Durante mucho tiempo hemos estado buscando agua en Marte, mirando casi siempre hacia sus polos. Sin embargo, el verdadero salvavidas para las futuras misiones…",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "url": "https://www.xataka.com/espacio/llevabamos-decadas-buscando-agua-polos-marte-verdadero-tesoro-estaba-escondido-a-plena-vista-ecuador",
+      "date": "2026-12-22T19:01:12.000Z",
+      "image": "https://i.blogs.es/66f381/crater-marte/1024_2000.jpeg"
+    },
+    {
+      "title": "Crean una IA que consume un 96% menos energía gracias a chips inspirados en el cerebro",
+      "excerpt": "Un grupo de científicos propuso una nueva arquitectura que podría reducir el consumo energético de la IA. Investigadores de la Universidad de California en…",
+      "source": "Hipertextual",
+      "category": "Tecnología",
+      "url": "https://hipertextual.com/tecnologia/crean-una-ia-que-consume-un-96-menos-energia-gracias-a-chips-inspirados-en-el-cerebro/",
+      "date": "2026-12-22T18:20:00.000Z",
+      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/cerebro-humano-ia.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
+    },
+    {
+      "title": "Las exportaciones catalanas suben un 2% hasta octubre",
+      "excerpt": "El déficit comercial se dispara un 18% ante el avance de las importaciones.",
+      "source": "Expansión",
+      "category": "Economía",
+      "url": "https://www.expansion.com/catalunya/2026/12/22/exportaciones-catalanas-suben-2-octubre.html",
+      "date": "2026-12-22T18:12:28.000Z",
+      "image": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/20/17977678556785.jpg"
+    },
+    {
+      "title": "Me aterra que la IA haya empezado a “enshitificarse”",
+      "excerpt": "Cuando Anthropic lanzó Claude Opus 5.5, me flipó muy fuerte. Hacía cosas impresionantes a una velocidad relativamente alta para ser un modelo que piensa…",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "url": "https://www.xataka.com/opinion/me-aterra-que-ia-haya-empezado-a-enshitificarse",
+      "date": "2026-12-22T17:45:14.000Z",
+      "image": "https://i.blogs.es/945eb2/xataka-opinion-ia-enshitificarse-robot-vacio/1024_2000.jpeg"
+    },
+    {
+      "title": "S&P rebaja el rating de Nvidia por el impacto de las posibles infracciones en los controles de exportación",
+      "excerpt": "Día de sacudidas en Nvidia, que ha pasado a estar en el punto de mira de las agencias de calificación a causa de sus numerosos problemas. S&P ha rebajado la…",
       "source": "Cinco Días",
       "category": "Economía",
-      "url": "https://elpais.com/loteria-de-navidad/2026-12-22/sorteo-del-gordo-de-la-loteria-de-navidad-en-directo-decimos-premios-y-pedreas-en-la-lista-oficial.html",
-      "date": "2026-12-22T10:16:38.000Z",
-      "image": "https://imagenes.elpais.com/resizer/v2/F5JWBK34T5EHDMCVPU7NQWGSTY.png?auth=8f5aebe9787df981506ff54dce40a58891afaf36ad95c6aa0181a982843ce38b"
+      "url": "https://elpais.com/economia/2026-12-22/jensen-huang-confirma-que-nvidia-ha-creado-un-plan-de-sucesion-para-situaciones-de-emergencia.html",
+      "date": "2026-12-22T17:40:39.000Z",
+      "image": "https://imagenes.elpais.com/resizer/v2/A3375J73IZMPRMC2GY3OUCCBDU.jpg?auth=3e21edd55502a40866b1e5364bbc8a68a5884875258e4cdcfcb1354245f6e581"
     },
     {
-      "title": "¿Cuánto recauda Hacienda con la Lotería de Navidad? ¿Qué premios hay que declarar?",
-      "excerpt": "La Lotería de Navidad repartirá este año 2.870 millones de euros brutos en premios, 98 millones más que en 2025. Énfasis en brutos, debido a que Hacienda…",
+      "title": "La Gestora del PSOE acuerda celebrar las conferencias políticas municipal y autonómica ante las elecciones de mayo",
+      "excerpt": "La Comisión Gestora del PSOE, reunida este martes en la sede de la calle Ferraz, ha acordado celebrar las conferencias políticas municipal y autonómico con el…",
+      "source": "Europa Press Tecnología",
+      "category": "Tecnología",
+      "url": "https://www.europapress.es/nacional/noticia-gestora-psoe-acuerda-celebrar-conferencias-politicas-municipal-autonomica-elecciones-mayo-20261222183531.html",
+      "date": "2026-12-22T17:35:31.000Z",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261222183531_120.jpg"
+    },
+    {
+      "title": "El Congreso concluye la acreditación de diputados electos, con Feijóo, Abascal, Colau y Rufián entre los últimos",
+      "excerpt": "El Congreso ha concluido este martes el proceso de acreditación de los 350 diputados elegidos en las elecciones generales del pasado 29 de noviembre, con los…",
+      "source": "Europa Press Tecnología",
+      "category": "Tecnología",
+      "url": "https://www.europapress.es/nacional/noticia-congreso-concluye-acreditacion-diputados-electos-feijoo-abascal-colau-rufian-ultimos-20261222182844.html",
+      "date": "2026-12-22T17:28:44.000Z",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261222182844_120.jpg"
+    },
+    {
+      "title": "Disney recula: la escena poscréditos de ‘Avengers: Doomsday’ por fin se podrá ver en todos los cines",
+      "excerpt": "Avengers: Doomsday no ha logrado la recepción en crítica esperada, aunque eso no le ha impedido dominar la taquilla global en los primeros días de proyección…",
+      "source": "Hipertextual",
+      "category": "Tecnología",
+      "url": "https://hipertextual.com/cine-television/escena-poscreditos-avengers-doomsday-llega-a-todo-el-mundo/",
+      "date": "2026-12-22T17:17:26.000Z",
+      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/download.jpg?fit=1024%2C614&quality=70&strip=all&ssl=1"
+    },
+    {
+      "title": "El Ibex 35 sube un 0,84% al cierre y firma los 19.300 puntos",
+      "excerpt": "El Ibex 35 ha cerrado la sesión de este martes con una subida del 0,84%, hasta situarse justo en los 19.300 puntos, en una semana a medio gas por la falta de…",
+      "source": "Europa Press",
+      "category": "Economía",
+      "url": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-sube-084-cierre-firma-19300-puntos-20261222181210.html",
+      "date": "2026-12-22T17:12:10.000Z",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261222181210_120.jpg"
+    },
+    {
+      "title": "Amper se adjudica contratos por 10,5 millones para el Eurofighter y acelera la recuperación en Bolsa",
+      "excerpt": "El Grupo Amper ha formalizado nuevos contratos por un importe conjunto de 10,5 millones de euros para el suministro de equipos eléctricos críticos destinados…",
       "source": "Cinco Días",
       "category": "Economía",
-      "url": "https://elpais.com/loteria-de-navidad/2026-12-22/cuanto-recauda-hacienda-con-la-loteria-de-navidad-que-premios-hay-que-declarar.html",
-      "date": "2026-12-22T10:12:26.000Z",
-      "image": "https://imagenes.elpais.com/resizer/v2/UKIT4V3ZFJFFXIFNM4B73NXMJY.jpg?auth=517b8e2ced682e1c3171810ea570f105ab8d6787f2be4440128549c4dcd95cf1"
+      "url": "https://cincodias.elpais.com/companias/2026-12-22/amper-se-adjudica-contratos-por-105-millones-para-el-eurofighter-y-acelera-la-recuperacion-en-bolsa.html",
+      "date": "2026-12-22T17:10:55.000Z",
+      "image": "https://imagenes.elpais.com/resizer/v2/V4GR2E3L5VJSDBQR76H4GQMCFI.jpg?auth=35c1184f5cfe7242b2b5cdc02801a0dc2897bbf78ba979a935c107f635729692"
     },
     {
-      "title": "Edenred decide apagar parte de sus apps de noche y en fin de semana ante la ola de ciberataques. La UE acaba de recomendar algo muy parecido",
-      "excerpt": "Edenred ha comunicado por correo electrónico a sus clientes que desconectará de forma temporal \"parte de sus aplicaciones y plataformas durante los periodos…",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "url": "https://www.xataka.com/empresas-y-economia/edenred-decide-apagar-parte-sus-apps-noche-fin-semana-ola-ciberataques-ue-acaba-recomendar-algo-muy-parecido",
-      "date": "2026-12-22T10:10:50.000Z",
-      "image": "https://i.blogs.es/25d377/edenred-persiana-xtk/1024_2000.jpeg"
-    },
-    {
-      "title": "Meta ahora permite que conectes tu Muse con el de tu familia, amigos o compañeros para que se coordinen entre ellos",
-      "excerpt": "Que la IA pase de responder preguntas a encargarse de nuestras gestiones en segundo plano era el primer paso de Muse de Meta. El siguiente consiste en sacar a…",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "url": "https://www.xataka.com/robotica-e-ia/meta-ahora-permite-que-conectes-tu-muse-tu-familia-amigos-companeros-se-coordinen-ellos",
-      "date": "2026-12-22T10:09:00.000Z",
-      "image": "https://i.blogs.es/dae899/muse-meta-conectados/1024_2000.jpeg"
-    },
-    {
-      "title": "César Millán, entrenador de perros: “El perro conoce el mundo a través del olfato, después de los ojos y después de los oídos, pero cuando llegamos a casa hacemos justo lo contrario”",
-      "excerpt": "Cada vez que llegamos a casa y nuestro perro corre hacia nosotros, tendemos a saludarlo como si lleváramos días sin verlo. Le hablamos, lo acariciamos y…",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "url": "https://www.xataka.com/magnet/cesar-millan-entrenador-perros-perro-conoce-mundo-a-traves-olfato-despues-ojos-despues-oidos-cuando-llegamos-a-casa-hacemos-justo-contrario",
-      "date": "2026-12-22T10:03:58.000Z",
-      "image": "https://i.blogs.es/732b17/petey_australian_shepherd/1024_2000.jpeg"
-    },
-    {
-      "title": "Desarticulado en Ciudad Real un grupo que pasó por ecológicos más de 8,5 millones de kilos de ajos y cebollas y ganó 9,5 millones de euros",
-      "excerpt": "El sello ecológico tiene un valor añadido muy importante en los productos que nos encontramos en el supermercado, puesto que cuestan más dinero y ofrecen unas…",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "url": "https://www.xataka.com/ecologia-y-naturaleza/desarticulado-ciudad-real-grupo-que-paso-ecologicos-8-5-millones-kilos-ajos-cebollas-gano-9-5-millones-euros",
-      "date": "2026-12-22T10:01:26.000Z",
-      "image": "https://i.blogs.es/20f2c4/cebollas/1024_2000.jpeg"
-    },
-    {
-      "title": "Liquid Glass llega a X tras un año de espera. Pero hay que activar un ajuste para que se vea todavía mejor",
-      "excerpt": "Liquid Glass llegó con iOS 26 y ya vamos por iOS 27. Ya son dos versiones del sistema con el mismo diseño y va para largo. Algunas apps se adaptaron pronto…",
-      "source": "Applesfera",
-      "category": "Tecnología",
-      "url": "https://www.applesfera.com/aplicaciones-ios/liquid-glass-llega-a-x-ano-espera-hay-que-activar-ajuste-se-vea-todavia-mejor",
-      "date": "2026-12-22T10:01:17.000Z",
-      "image": "https://i.blogs.es/befed2/liquid-glass-x/1024_2000.jpeg"
-    },
-    {
-      "title": "Última hora de la actualidad política, en directo | El Gobierno se asegura la aprobación de los decretos que somete hoy a votación en la Diputación Permanente",
-      "excerpt": "PNV y Junts apoyarán este martes en la Diputación Permanente del Congreso el decreto sobre el impuesto a la banca, según ha confirmado Junts a EL PAÍS y ha…",
+      "title": "SAP negocia la compra de Pigment por 2.800 millones para hacer frente al riesgo de la IA",
+      "excerpt": "SAP reabre la actividad corporativa para reforzar su posición ante la presión de la inteligencia artificial (IA). El gigante germano de aplicaciones de uso…",
       "source": "Cinco Días",
       "category": "Economía",
-      "url": "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
-      "date": "2026-12-22T09:58:23.000Z",
-      "image": "https://imagenes.elpais.com/resizer/v2/P3P4LZC4FJJYTKWJTUVHOHJCCE.jpg?auth=286ce326fe4c4279de50a7ae7ff9833780a2f2251801d1e4a003935dad07bb80"
+      "url": "https://cincodias.elpais.com/companias/2026-12-22/sap-negocia-la-compra-de-pigment-por-2800-millones-para-hacer-frente-al-riesgo-de-la-ia.html",
+      "date": "2026-12-22T17:07:37.000Z",
+      "image": "https://imagenes.elpais.com/resizer/v2/J4B46HBYKZKWZNFEPZTPB2STAU.jpg?auth=a325d63939804479a823c681f38c968db89db4706d565a4163a9ae403b05a018"
     },
     {
-      "title": "El Gobierno concede a Marlaska la Gran Cruz de la Orden de San Raimundo de Peñafort, máxima distinción jurídica",
-      "excerpt": "El Gobierno en funciones ha concedido al ministro de Interior en funciones, Fernando Grande-Marlaska, la Gran Cruz de la Orden de San Raimundo de Peñafort…",
-      "source": "Europa Press Tecnología",
-      "category": "Tecnología",
-      "url": "https://www.europapress.es/nacional/noticia-gobierno-concede-marlaska-gran-cruz-orden-san-raimundo-penafort-maxima-distincion-juridica-20261222105439.html",
-      "date": "2026-12-22T09:54:39.000Z",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261222105439_120.jpg"
-    },
-    {
-      "title": "El Gobierno rechaza la solicitud de Treviño para someter a consulta su segregación de Burgos y anexión a Álava",
-      "excerpt": "El Ministerio de Política Territorial y Memoria Democrática en funciones ha rechazado este lunes la solicitud de consulta popular para la segregación del…",
-      "source": "Europa Press Tecnología",
-      "category": "Tecnología",
-      "url": "https://www.europapress.es/nacional/noticia-gobierno-rechaza-solicitud-trevino-someter-consulta-segregacion-burgos-anexion-alava-20261222105203.html",
-      "date": "2026-12-22T09:52:03.000Z",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261222105203_120.jpg"
-    },
-    {
-      "title": "BBVA integra en su operativa un modelo de inspiración cuántica en la detección de cuentas con dinero ilícito",
-      "excerpt": "BBVA ha incorporado a sus procesos de prevención del blanqueo de capitales en España un modelo de inspiración cuántica para detectar posibles cuentas mula…",
-      "source": "Europa Press",
-      "category": "Economía",
-      "url": "https://www.europapress.es/economia/finanzas-00340/noticia-bbva-integra-operativa-modelo-inspiracion-cuantica-deteccion-cuentas-dinero-ilicito-20261222104257.html",
-      "date": "2026-12-22T09:42:57.000Z",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261222104257_120.jpg"
-    },
-    {
-      "title": "Rufián ve \"lógico\" el indulto a García Ortiz por la \"salvajada\" de su condena y cree que el PP hará lo mismo con Kitchen",
-      "excerpt": "El portavoz de ERC en el Congreso, Gabriel Rufián, ve \"lógico\" que el actual Gobierno en funciones indulte al ex fiscal general del Estado Álvaro García Ortiz…",
-      "source": "Europa Press Tecnología",
-      "category": "Tecnología",
-      "url": "https://www.europapress.es/nacional/noticia-rufian-ve-logico-indulto-garcia-ortiz-salvajada-condena-cree-pp-hara-mismo-kitchen-20261222104228.html",
-      "date": "2026-12-22T09:42:28.000Z",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261222104228_120.jpg"
-    },
-    {
-      "title": "El PNV facilitará la convalidación de los decretos en la Diputación Permanente y se abstendrá en los permisos por duelo",
-      "excerpt": "La portavoz del PNV en el Congreso, Maribel Vaquero, ha anunciado este martes que su formación facilitará la convalidación de los cinco decretos ley que se…",
-      "source": "Europa Press",
-      "category": "Economía",
-      "url": "https://www.europapress.es/nacional/noticia-pnv-facilitara-convalidacion-decretos-diputacion-permanente-abstendra-permisos-duelo-20261222103606.html",
-      "date": "2026-12-22T09:36:06.000Z",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261222103606_120.jpg"
-    },
-    {
-      "title": "BBVA lanza un servicio de banca de inversión para 'family offices'",
-      "excerpt": "BBVA CIB ha lanzado un nuevo servicio de banca de inversión especialmente dirigido a 'family offices' que cuenten con equipos de gestión propios, según ha…",
-      "source": "Europa Press",
-      "category": "Economía",
-      "url": "https://www.europapress.es/economia/finanzas-00340/noticia-bbva-lanza-servicio-banca-inversion-family-offices-20261222103253.html",
-      "date": "2026-12-22T09:32:53.000Z",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261222103253_120.jpg"
-    },
-    {
-      "title": "Una notaria, experta en herencias sentencia: \"Nunca aconsejaría a una persona de 70 u 80 años que haga donación de sus bienes\"",
-      "excerpt": "Realizar una donación a un hijo o familiar, como puede ser una casa o directamente dinero para que pueda comprarse una es algo más que común hoy en día. Con…",
+      "title": "Vigo aprueba un presupuesto de 365 millones para 2027, un 4% más que este año",
+      "excerpt": "El pleno de Vigo ha aprobado definitivamente este martes el presupuesto municipal para 2027, que asciende a 365 millones de euros, 14 millones más que el…",
       "source": "El Economista",
       "category": "Economía",
-      "url": "https://www.eleconomista.es/economia/noticias/14038878/12/26/una-notaria-experta-en-herencias-sentencia-nunca-aconsejaria-a-una-persona-de-70-u-80-anos-que-haga-donacion-de-sus-bienes.html",
-      "date": "2026-12-22T09:28:20.000Z",
+      "url": "https://www.eleconomista.es/economia/noticias/14039202/12/26/vigo-aprueba-un-presupuesto-de-365-millones-para-2027-un-4-mas-que-este-ano.html",
+      "date": "2026-12-22T17:03:13.000Z",
+      "image": null
+    },
+    {
+      "title": "Steve Jobs dejó a Wozniak sin Navidad. Gracias a esta decisión ganaron más de 40 millones con un \"simple\" accesorio",
+      "excerpt": "Diciembre de 1977. Mientras la mayoría de familias decoraban sus árboles de Navidad y preparaban las cenas, en las oficinas de Apple se vivía un momento…",
+      "source": "Applesfera",
+      "category": "Tecnología",
+      "url": "https://www.applesfera.com/curiosidades/steve-jobs-dejo-a-wozniak-navidad-gracias-a-esta-decision-ganaron-40-millones-simple-accesorio",
+      "date": "2026-12-22T17:01:11.000Z",
+      "image": "https://i.blogs.es/0214b3/wozniak/1024_2000.png"
+    },
+    {
+      "title": "Un fuerte terremoto de 4,7 en la escala Richter vuelve a sacudir Granada y parte de Málaga",
+      "excerpt": "Granada y parte de Málaga han vuelto a temblar en la tarde del martes. No ha sido un sismo suave precisamente el que se ha dado a las 17:32 con epicentro en…",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "url": "https://www.xataka.com/ecologia-y-naturaleza/fuerte-terremoto-4-5-escala-richter-vuelve-a-sacudir-granada-parte-malaga",
+      "date": "2026-12-22T17:00:00.000Z",
+      "image": "https://i.blogs.es/c18372/terremoto-4x3-centrado/1024_2000.jpeg"
+    },
+    {
+      "title": "Decisiones de tipos en diferido, filtraciones y grabaciones secretas: así ha cambiado la política de comunicación de la Fed en sesenta años",
+      "excerpt": "La Reserva Federal se prepara para dar un giro a su comunicación. En los primeros meses de la era Kevin Warsh, el nuevo presidente de la Fed está intentando…",
+      "source": "El Economista",
+      "category": "Economía",
+      "url": "https://www.eleconomista.es/mercados-cotizaciones/noticias/14039192/12/26/decisiones-de-tipos-en-diferido-filtraciones-y-grabaciones-secretas-asi-ha-cambiado-la-politica-de-comunicacion-de-la-fed-en-sesenta-anos.html",
+      "date": "2026-12-22T16:50:04.000Z",
       "image": null
     }
   ]
