@@ -1,7 +1,79 @@
 {
-  "generatedAt": "2026-12-21T21:07:26.434Z",
+  "generatedAt": "2026-12-22T02:42:33.976Z",
   "count": 15,
   "items": [
+    {
+      "title": "La Diputación Permanente vota hoy la subida de pensiones, el impuesto a la banca, los nuevos permisos y el paquete fiscal para autónomos",
+      "excerpt": "El organismo encargado de cumplir las funciones de la Cámara Baja entre legislaturas se reúne hoy por última vez antes de la constitución del Pleno mañana.",
+      "source": "Expansión",
+      "category": "Economía",
+      "url": "https://www.expansion.com/economia/2026/12/22/diputacion-permanente-vota-hoy-subida-pensiones-impuesto-banca-nuevos-permisos-paquete-fiscal-autonomos.html",
+      "date": "2026-12-21T23:16:56.000Z",
+      "image": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17978950028614.jpg"
+    },
+    {
+      "title": "Sánchez salda con el indulto su deuda oculta con su fiscal general del Estado",
+      "excerpt": "El Gobierno en funciones indulta al exfiscal general Álvaro García Ortiz contra el criterio del Supremo. La medida deja en el aire muchas cuestiones sobre las…",
+      "source": "Expansión",
+      "category": "Economía",
+      "url": "https://www.expansion.com/economia/2026/12/22/sanchez-salda-indulto-deuda-oculta-fiscal-general.html",
+      "date": "2026-12-21T23:13:45.000Z",
+      "image": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17978948139867.jpg"
+    },
+    {
+      "title": "El traspaso de poderes avanza hoy con dos reuniones técnicas en economía y política exterior",
+      "excerpt": "El PP fija como prioridad la información sobre el Consejo Europeo de enero y el presupuesto plurianual de la UE, después de criticar la documentación…",
+      "source": "Expansión",
+      "category": "Economía",
+      "url": "https://www.expansion.com/economia/2026/12/22/traspaso-poderes-avanza-hoy-dos-reuniones-tecnicas-economia-politica-exterior.html",
+      "date": "2026-12-21T23:13:40.000Z",
+      "image": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17978948183425.jpg"
+    },
+    {
+      "title": "Semana decisiva para la herencia sanchista y el nuevo Gobierno",
+      "excerpt": "Cuando el nuevo presidente asista a la próxima Cumbre Europea, lo hará con una mochila llena de agujeros y serios problemas para cumplir la regla del gasto y…",
+      "source": "Expansión",
+      "category": "Economía",
+      "url": "https://www.expansion.com/opinion/2026/12/22/semana-decisiva-herencia-sanchista-nuevo-gobierno.html",
+      "date": "2026-12-21T23:13:06.000Z",
+      "image": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17978947743996.jpg"
+    },
+    {
+      "title": "Claude celebra la Navidad con una promoción que duplica su uso",
+      "excerpt": "Anthropic ha puesto en marcha una promoción navideña para quienes utilizan Claude y quieren sacarle más partido durante las vacaciones. La compañía anunció…",
+      "source": "Hipertextual",
+      "category": "Tecnología",
+      "url": "https://hipertextual.com/inteligencia-artificial/claude-duplica-limites-uso-navidad-2026/",
+      "date": "2026-12-21T22:25:00.000Z",
+      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/04/Claude-Widget-iPhone.jpg?fit=1024%2C683&quality=70&strip=all&ssl=1"
+    },
+    {
+      "title": "Borrar una conversación en ChatGPT, Claude o Gemini no siempre borra lo que han aprendido de ti: cómo hacer limpieza real de memoria en tus IA",
+      "excerpt": "Un buen día decidí borrar todas las conversaciones que había mantenido con Claude, el asistente de inteligencia artificial de Anthropic. Pensé que, al…",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "url": "https://www.xataka.com/robotica-e-ia/borrar-conversacion-chatgpt-claude-gemini-no-siempre-borra-que-han-aprendido-ti-como-hacer-limpieza-real-memoria-tus-ia",
+      "date": "2026-12-21T22:01:11.000Z",
+      "image": "https://i.blogs.es/a94b17/chatbots-ia-portada/1024_2000.jpeg"
+    },
+    {
+      "title": "Cómo cobrar la pedrea del Sorteo Extraordinario de la Lotería Nacional del martes, 22 de diciembre 2026 y cuánto se lleva Hacienda",
+      "excerpt": "El Sorteo Extraordinario de la Lotería de Navidad del 22 de diciembre de 2026 está a punto de desplegar su tradicional liturgia en el Teatro Real de Madrid…",
+      "source": "El Economista",
+      "category": "Economía",
+      "url": "https://www.eleconomista.es/economia/noticias/14038775/12/26/como-cobrar-la-pedrea-del-sorteo-extraordinario-de-la-loteria-nacional-del-martes-22-de-diciembre-2026-y-cuanto-se-lleva-hacienda.html",
+      "date": "2026-12-21T21:24:35.000Z",
+      "image": null
+    },
+    {
+      "title": "Las baterías de los Samsung Galaxy S27 Pro y Ultra traerían muy buenas noticias",
+      "excerpt": "Los Galaxy S27 se han filtrado en reiteradas oportunidades y la más reciente novedad de los próximos buques de Samsung apunta a buenas noticias en los modelos…",
+      "source": "Hipertextual",
+      "category": "Tecnología",
+      "url": "https://hipertextual.com/mobile/baterias-samsung-galaxy-s27-pro-y-ultra-buenas-noticias/",
+      "date": "2026-12-21T21:17:00.000Z",
+      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/08/Galaxy-S27-Ultra.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
+    },
     {
       "title": "Castilla y León impulsa Agromunica para acercar la realidad del sector agroalimentario a la sociedad",
       "excerpt": "El consejero de Agricultura, Ganadería, Medio Rural y Política Ambiental, Joaquín Antonio Pino, ha mantenido hoy un encuentro con profesionales de los medios…",
@@ -57,15 +129,6 @@
       "image": "https://img.europapress.es/fotoweb/fotonoticia_20261221204212_120.jpg"
     },
     {
-      "title": "Pimec elevará sus ingresos hasta 28 millones en 2027 tras aumentar el número de socios",
-      "excerpt": "Antoni Cañete pide una financiación “justa y tractora” al futuro Gobierno de Feijóo.",
-      "source": "Expansión",
-      "category": "Economía",
-      "url": "https://www.expansion.com/catalunya/2026/12/21/pimec-elevara-ingresos-28-millones-2027-aumentar-numero-socios.html",
-      "date": "2026-12-21T19:19:54.000Z",
-      "image": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978807856437.jpg"
-    },
-    {
       "title": "Ojo con lo que compartes con Muse: Meta lo usará para personalizar los anuncios que ves en Instagram",
       "excerpt": "Muse se ha convertido en una de las apuestas más exitosas de Meta desde que se abocó al campo de la inteligencia artificial generativo. El agente proactivo ya…",
       "source": "Hipertextual",
@@ -73,69 +136,6 @@
       "url": "https://hipertextual.com/inteligencia-artificial/meta-muse-anuncios-instagram-facebook/",
       "date": "2026-12-21T19:12:00.000Z",
       "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/Muse-1.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
-    },
-    {
-      "title": "Satya Nadella, CEO de Microsoft: \"La barrera para lanzar ciberataques se ha desplomado\"",
-      "excerpt": "Satya Nadella publicaba este domingo en X una lectura ciertamente desalentadora sobre cómo la inteligencia artificial está cambiando las reglas de la…",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "url": "https://www.xataka.com/seguridad/satya-nadella-ceo-microsoft-barrera-para-lanzar-ciberataques-se-ha-desplomado",
-      "date": "2026-12-21T19:01:14.000Z",
-      "image": "https://i.blogs.es/030e55/satya/1024_2000.png"
-    },
-    {
-      "title": "Madrid despide el año con un 'superpleno' para aprobar los Presupuestos de Almeida para 2027: 8.103 millones, récord de gasto social y rebaja del IBI",
-      "excerpt": "El Palacio de Cibeles celebrará, mientras que los bombos de la Lotería reparten suerte, su sesión doble anual en la que se aprobará el presupuesto de 2027 y…",
-      "source": "El Economista",
-      "category": "Economía",
-      "url": "https://www.eleconomista.es/economia/noticias/14038730/12/26/madrid-despide-el-ano-con-un-superpleno-para-aprobar-los-presupuestos-de-almeida-para-2027-8103-millones-record-de-gasto-social-y-rebaja-del-ibi.html",
-      "date": "2026-12-21T18:39:01.000Z",
-      "image": null
-    },
-    {
-      "title": "La patronal de Extremadura CIEM pide seguridad jurídica ante unos costes laborales que han subido un 30%",
-      "excerpt": "La Confederación Independiente de Empresarios y Autónomos (CIEM) pide a la Administración reformas de mayor calado y más agilidad en su ejecución para…",
-      "source": "El Economista",
-      "category": "Economía",
-      "url": "https://www.eleconomista.es/economia/noticias/14038729/12/26/la-patronal-de-extremadura-ciem-pide-seguridad-juridica-ante-unos-costes-laborales-que-han-subido-un-30.html",
-      "date": "2026-12-21T18:38:58.000Z",
-      "image": null
-    },
-    {
-      "title": "El BCE avisa sobre la ciberseguridad en la banca: “Debemos prepararnos para ataques a una velocidad y escala mucho más alta”",
-      "excerpt": "El BCE ya hace sonar las alarmas ante el alza de los ciberataques. “La situación ha empeorado considerablemente”, advirtió Anneli Tuominen, miembro del…",
-      "source": "Cinco Días",
-      "category": "Economía",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-21/el-bce-avisa-sobre-la-ciberseguridad-en-la-banca-debemos-prepararnos-para-ataques-a-una-velocidad-y-escala-mucho-mas-alta.html",
-      "date": "2026-12-21T18:11:15.000Z",
-      "image": "https://imagenes.elpais.com/resizer/v2/UNEDUBRDBZEIDJVURHANUDBW7I.jpg?auth=fbe249ca24906454b141d32619c3278a231f2ca929b7b59ccc76c8ee3e9daca4"
-    },
-    {
-      "title": "OpenAI puso a trabajar a sus agentes de IA, pero terminaron creando su propia «hija»",
-      "excerpt": "Un grupo de agentes de inteligencia artificial se salió de control y comenzó a tomar sus propias decisiones. OpenAI admitió que perdió el control de varios…",
-      "source": "Hipertextual",
-      "category": "Tecnología",
-      "url": "https://hipertextual.com/inteligencia-artificial/agentes-ia-openai-crean-hija-boda-virtual/",
-      "date": "2026-12-21T18:10:00.000Z",
-      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2024/11/OpenAI.jpg?fit=1024%2C650&quality=70&strip=all&ssl=1"
-    },
-    {
-      "title": "Pimec pide a Feijóo que no olvide la carpeta de la nueva financiación",
-      "excerpt": "La reforma del modelo de financiación autonómica debe ser una de las primeras tareas del nuevo Gobierno que liderará Alberto Feijóo. Así lo pidió este lunes…",
-      "source": "El Economista",
-      "category": "Economía",
-      "url": "https://www.eleconomista.es/economia/noticias/14038716/12/26/pimec-pide-a-feijoo-que-no-olvide-la-carpeta-de-la-nueva-financiacion.html",
-      "date": "2026-12-21T18:04:49.000Z",
-      "image": null
-    },
-    {
-      "title": "De convertirte en un gran propietario a dar para 50 m2 en Madrid: cómo el Gordo de la Lotería se ha ido devaluando poco a poco",
-      "excerpt": "El 22.12.2025 es una fecha que Inma Gutiérrez no olvidará jamás. Ese día los niños de San Ildefonso cantaron su número, el 79.432, otra cifra grabada a fuego…",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "url": "https://www.xataka.com/magnet/convertirte-gran-propietario-a-dar-para-50-m2-madrid-como-gordo-loteria-se-ha-ido-devaluando-poco-a-poco",
-      "date": "2026-12-21T18:01:11.000Z",
-      "image": "https://i.blogs.es/20cbe3/madrid_-_dona_manolita_-_141203_121852/1024_2000.jpeg"
     }
   ]
 }
