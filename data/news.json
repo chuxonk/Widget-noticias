@@ -1,7 +1,88 @@
 {
-  "generatedAt": "2026-12-23T19:04:40.633Z",
+  "generatedAt": "2026-12-24T01:31:28.357Z",
   "count": 15,
   "items": [
+    {
+      "title": "Pollard promete estabilidad y continuidad al frente de la ONU durante su mandato interino",
+      "excerpt": "La guyanesa Catherine Pollard, nombrada este miércoles secretaria general interina de Naciones Unidas, se comprometió a garantizar la estabilidad y el…",
+      "source": "Expansión",
+      "category": "Economía",
+      "url": "https://www.expansion.com/economia/2026/12/24/pollard-promete-estabilidad-continuidad-frente-onu-durante-mandato-interino.html",
+      "date": "2026-12-24T00:43:05.000Z",
+      "image": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/24/17980729712358.png"
+    },
+    {
+      "title": "Hachazo a los sueldos altos: más de 1.100 euros extra en cotizaciones para pagar pensiones",
+      "excerpt": "Las retribuciones más elevadas afrontan un triple golpe en 2027: el mecanismo de equidad intergeneracional sube al 1%, la cuota de solidaridad se sitúa entre…",
+      "source": "Expansión",
+      "category": "Economía",
+      "url": "https://www.expansion.com/economia/2026/12/24/hachazo-sueldos-altos-1-100-euros-extra-cotizaciones-pagar-pensiones.html",
+      "date": "2026-12-24T00:39:16.000Z",
+      "image": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/24/17980727454212.jpg"
+    },
+    {
+      "title": "La recaudación fiscal crece un 8,7% hasta noviembre y supera los 257.000 millones",
+      "excerpt": "El último año de Pedro Sánchez en el Palacio de la Moncloa promete reventar todos los récords en términos de recaudación fiscal.",
+      "source": "Expansión",
+      "category": "Economía",
+      "url": "https://www.expansion.com/economia/2026/12/24/recaudacion-fiscal-crece-8-7-noviembre-supera-257-000-millones.html",
+      "date": "2026-12-24T00:39:03.000Z",
+      "image": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/24/17980727382221.png"
+    },
+    {
+      "title": "Comienza la legislatura con ideas de regeneración y bandos encontrados",
+      "excerpt": "La XVI legislatura de la democracia española comenzó ayer como había concluido un día antes con la reunión de la Diputación Permanente: dos bandos enfrentados…",
+      "source": "Expansión",
+      "category": "Economía",
+      "url": "https://www.expansion.com/opinion/2026/12/24/comienza-legislatura-ideas-regeneracion-bandos-encontrados.html",
+      "date": "2026-12-24T00:38:56.000Z",
+      "image": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/24/17980727230855.jpg"
+    },
+    {
+      "title": "Estados Unidos y China acuerdan extender la tregua comercial durante otros seis meses",
+      "excerpt": "Estados Unidos y China han acordado prorrogar durante seis meses más la tregua comercial que expiraba el próximo 10 de enero, según anunció este miércoles el…",
+      "source": "Cinco Días",
+      "category": "Economía",
+      "url": "https://elpais.com/us/2026-12-23/estados-unidos-y-china-acuerdan-extender-la-tregua-comercial-durante-otros-seis-meses.html",
+      "date": "2026-12-23T21:22:24.000Z",
+      "image": "https://imagenes.elpais.com/resizer/v2/LXWR4VR4TNMHDMXEXFCUHN7EZQ.jpg?auth=9c4cbf138d926b11b82f7fd0f8b1e8d47b88f15f77d0bf5274e322c42370a96e"
+    },
+    {
+      "title": "La insólita defensa del director de ‘Avengers: Doomsday’ ante las malas críticas: «Son películas para niños»",
+      "excerpt": "Las reseñas negativas que ha recibido Avengers: Doomsday desde su estreno siguen generando ruido, aun cuando la película ha superado los 1.000 millones de…",
+      "source": "Hipertextual",
+      "category": "Tecnología",
+      "url": "https://hipertextual.com/cine-television/avengers-doomsday-joe-russo-peliculas-para-ninos/",
+      "date": "2026-12-23T21:11:00.000Z",
+      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/Avengers-Doomsday-critica.jpg?fit=1024%2C614&quality=70&strip=all&ssl=1"
+    },
+    {
+      "title": "Hacer una captura de pantalla con NVIDIA puede salirte caro por culpa de este fallo",
+      "excerpt": "Una captura de pantalla podría acabar con el rendimiento de tu ordenador si tienes una tarjeta gráfica NVIDIA. Un fallo detectado en la aplicación oficial…",
+      "source": "Hipertextual",
+      "category": "Tecnología",
+      "url": "https://hipertextual.com/software/fallo-nvidia-cpu-ssd-windows/",
+      "date": "2026-12-23T20:01:00.000Z",
+      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2024/02/nvidia-app-home.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
+    },
+    {
+      "title": "Felipe VI cita a los partidos el 28 y 29 de diciembre para sondear los apoyos a Feijóo para su investidura",
+      "excerpt": "El rey Felipe VI recibirá los próximos 28 y 29 de diciembre a los representantes de los grupos políticos que participarán en las consultas de investidura de…",
+      "source": "El Economista",
+      "category": "Economía",
+      "url": "https://www.eleconomista.es/economia/noticias/14039810/12/26/felipe-vi-cita-a-los-partidos-el-28-y-29-de-diciembre-para-sondear-los-apoyos-a-feijoo-para-su-investidura.html",
+      "date": "2026-12-23T19:35:19.000Z",
+      "image": null
+    },
+    {
+      "title": "La NASA ha mirado la Tierra como lo harían unos extraterrestres, y el reflejo del mar nos delata",
+      "excerpt": "¿Qué verían los extraterrestres si dirigiesen sus telescopios hacia nosotros? Esta pregunta es similar a la que se hicieron recientemente los científicos de…",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "url": "https://www.xataka.com/espacio/nasa-ha-mirado-tierra-como-harian-unos-extraterrestres-reflejo-mar-nos-delata",
+      "date": "2026-12-23T19:00:29.000Z",
+      "image": "https://i.blogs.es/544cde/osiris-apex/1024_2000.jpeg"
+    },
     {
       "title": "Anthropic reconoce que no puede controlar del todo a su IA y los expertos advierten de los riesgos",
       "excerpt": "Una investigación encontró que Anthropic no es capaz de evitar que su inteligencia artificial se salga de control. Según el informe, los mecanismos de…",
@@ -39,15 +120,6 @@
       "image": null
     },
     {
-      "title": "Indra y Amper firman un pacto para desarrollar un sistema español contra aeronaves no tripuladas",
-      "excerpt": "Nuevo acuerdo en la industria de guerra española para el desarrollo de soluciones de armamento nacionales. Indra y Amper han alcanzado un pacto de…",
-      "source": "Cinco Días",
-      "category": "Economía",
-      "url": "https://cincodias.elpais.com/companias/2026-12-23/indra-y-amper-firman-un-pacto-para-desarrollar-un-sistema-espanol-contra-aeronaves-no-tripuladas.html",
-      "date": "2026-12-23T18:03:06.000Z",
-      "image": "https://imagenes.elpais.com/resizer/v2/CW25RCFHKJA2HCNTHXFG4IWX3U.jpeg?auth=3090012dc126fe408a28ee935cce06dad56b31d82732d4d33f160690670852a0"
-    },
-    {
       "title": "Filtrado el próximo superventas de Motorola con diseño renovado: así es el Moto G88",
       "excerpt": "Motorola prepara cambios interesantes para una de sus líneas de móviles más vendidas, al menos a nivel de apariencia. El conocido filtrador Evan Blass ha…",
       "source": "Hipertextual",
@@ -64,78 +136,6 @@
       "url": "https://www.xataka.com/opinion/que-facil-echarle-culpa-a-ia-ciberataques-casa-barrer",
       "date": "2026-12-23T17:30:29.000Z",
       "image": "https://i.blogs.es/0436a5/xataka-opinion-ciberataques-casa-sin-barrer/1024_2000.jpeg"
-    },
-    {
-      "title": "Volotea prorroga tres meses su preconcurso tras pactar con la SEPI, Santander y CaixaBank",
-      "excerpt": "Volotea ha alcanzado un acuerdo con sus tres principales acreedores, la SEPI, Banco Santander y CaixaBank, para prolongar tres meses el actual preconcurso…",
-      "source": "Cinco Días",
-      "category": "Economía",
-      "url": "https://cincodias.elpais.com/companias/2026-12-23/volotea-prorroga-tres-meses-su-preconcurso-tras-pactar-con-la-sepi-santander-y-caixabank.html",
-      "date": "2026-12-23T17:28:04.000Z",
-      "image": "https://imagenes.elpais.com/resizer/v2/QLU3Z5EN4BLZVDX3KWSN66WHJQ.jpg?auth=2e0e8f49df620ad3d1dd6454081ee2c6af9b21d4d45718631a4f9ca213265e77"
-    },
-    {
-      "title": "PP y Vox proponen recortar a la mitad la asignación económica a los grupos del Congreso",
-      "excerpt": "El PP y Vox han planteado este miércoles, en la primera reunión de la nueva Mesa del Congreso, reducir a la mitad la asignación económica que reciben para su…",
-      "source": "El Economista",
-      "category": "Economía",
-      "url": "https://www.eleconomista.es/economia/noticias/14039747/12/26/pp-y-vox-proponen-recortar-a-la-mitad-la-asignacion-economica-a-los-grupos-del-congreso.html",
-      "date": "2026-12-23T17:24:18.000Z",
-      "image": null
-    },
-    {
-      "title": "El Tribunal de Cuentas alerta de la gestión del Bono Cultural tras ejecutarse solo el 41% de los fondos previstos",
-      "excerpt": "El Tribunal de Cuentas ha advertido de la \"limitada\" utilización del Bono Cultural Joven, ya que uno de cada tres jóvenes no solicita esta ayuda de 400 euros…",
-      "source": "El Economista",
-      "category": "Economía",
-      "url": "https://www.eleconomista.es/economia/noticias/14039744/12/26/el-tribunal-de-cuentas-alerta-de-la-gestion-del-bono-cultural-tras-ejecutarse-solo-el-41-de-los-fondos-previstos.html",
-      "date": "2026-12-23T17:19:17.000Z",
-      "image": null
-    },
-    {
-      "title": "El ejército de EEUU ya se entrena para una posible invasión de Cuba, aunque Marco Rubio advierte de que \"llevará algo de tiempo\"",
-      "excerpt": "El ejército estadounidense está llevando a cabo ejercicios de entrenamiento marítimo y anfibio cerca de su base naval en Cuba; por su parte, el gobierno de La…",
-      "source": "El Economista",
-      "category": "Economía",
-      "url": "https://www.eleconomista.es/economia/noticias/14039741/12/26/el-ejercito-de-eeuu-ya-se-entrena-para-una-posible-invasion-de-cuba-aunque-marco-rubio-advierte-de-que-llevara-algo-de-tiempo.html",
-      "date": "2026-12-23T17:15:56.000Z",
-      "image": null
-    },
-    {
-      "title": "El Ibex busca los 19.500 puntos tras un minirally navideño del 4,4% con cinco sesiones al alza",
-      "excerpt": "Las Bolsas tratan de sostener un pequeño rally de Navidad, pendientes de Donald Trump y de las empresas de semiconductores. El presidente estadounidense tiene…",
-      "source": "Cinco Días",
-      "category": "Economía",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-23/la-bolsa-y-el-ibex-35.html",
-      "date": "2026-12-23T17:10:47.000Z",
-      "image": "https://imagenes.elpais.com/resizer/v2/HO3I3KWUJJKG5OSWTFNT4JQITI.jpg?auth=62b777ebdabf240e2f9819507491b00c463ad9147590fdd3d38f51d1828b708f"
-    },
-    {
-      "title": "El Ibex 35 choca contra los 19.500 puntos, pero mantiene su 'rally' prenavideño (+0,85%)",
-      "excerpt": "El Ibex 35 ha finalizado la sesión de este miércoles con un alza del 0,85%, hasta situarse en los 19.464,30 puntos, por lo que el índice bursátil mantiene su…",
-      "source": "Europa Press",
-      "category": "Economía",
-      "url": "https://www.europapress.es/economia/finanzas-00340/noticia-ibex-35-choca-contra-19500-puntos-mantiene-rally-prenavideno-085-20261223180859.html",
-      "date": "2026-12-23T17:08:59.000Z",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261223180859_120.jpg"
-    },
-    {
-      "title": "Los astronautas de la Estación Espacial Internacional esperaban una Nochebuena tranquila. Hasta que algo se volvió a romper",
-      "excerpt": "A la tripulación de la Estación Espacial Internacional (EEI) le esperan unas navidades moviditas. El fallo de uno de los circuitos externos de refrigeración…",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "url": "https://www.xataka.com/espacio/estacion-espacial-internacional-tiene-problema-su-refrigeracion-dos-astronautas-tendran-que-trabajar-nochebuena-para-solucionarlo",
-      "date": "2026-12-23T16:30:26.000Z",
-      "image": "https://i.blogs.es/f6d95a/caminatas-estacion-espacial-internacional/1024_2000.jpeg"
-    },
-    {
-      "title": "Las diez contraseñas más usadas y cómo te ayuda el iPhone a tener la mejor clave",
-      "excerpt": "Quizás no seas de los que tiene 123456 como contraseña, pero te sorprendería saber la enorme cantidad de personas que usan contraseñas así de fáciles y que…",
-      "source": "Applesfera",
-      "category": "Tecnología",
-      "url": "https://www.applesfera.com/seguridad/diez-contrasenas-usadas-como-te-ayuda-iphone-a-tener-mejor-clave",
-      "date": "2026-12-23T16:30:26.000Z",
-      "image": "https://i.blogs.es/1e01fe/contrasena/1024_2000.jpeg"
     }
   ]
 }
