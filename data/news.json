@@ -1,15 +1,105 @@
 {
-  "generatedAt": "2026-12-25T10:43:26.639Z",
+  "generatedAt": "2026-12-25T18:46:07.869Z",
   "count": 15,
   "items": [
     {
-      "title": "PNV dice que al Rey se le olvida la necesidad de \"reconocer el derecho a decidir de naciones como Euskadi\"",
-      "excerpt": "La portavoz del PNV en el Congreso, Maribel Vaquero, ha señalado al rey Felipe VI que \"con la unidad y la convivencia de 1978 en la boca, se le olvida, una…",
+      "title": "Aurora Depares, dueña del videoclub más antiguo de España: \"Yo soy una persona muy testaruda y me gusta mucho lo que hago\"",
+      "excerpt": "Hubo un tiempo en el que los videoclubs se encontraban entre los lugares más visitados de cualquier ciudad o pueblo. Ya no es solamente que para muchos fuesen…",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "url": "https://www.xataka.com/cine-y-tv/aurora-depares-duena-videoclub-antiguo-espana-yo-soy-persona-muy-testaruda-me-gusta-mucho-que-hago",
+      "date": "2026-12-25T17:30:24.000Z",
+      "image": "https://i.blogs.es/830ef8/img/1024_2000.jpeg"
+    },
+    {
+      "title": "\"Estábamos abocados al cierre\": las mercerías y ferreterías que han sobrevivido gracias a 700.000 seguidores en Instagram",
+      "excerpt": "Desde 1942, La Crisálida vende botones, hilos, agujas y todo tipo de artículos de mercería en A Coruña. Esta tienda centenaria tiene hoy un escaparate que va…",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "url": "https://www.xataka.com/magnet/estabamos-abocados-al-cierre-mercerias-ferreterias-que-han-sobrevivido-gracias-a-700-000-seguidores-instagram",
+      "date": "2026-12-25T16:00:26.000Z",
+      "image": "https://i.blogs.es/518a21/photo-1755857390534-51328c2ff92f/1024_2000.jpeg"
+    },
+    {
+      "title": "¿Estrenando iPhone? 12 trucos y ajustes para exprimirlo al máximo si eres nuevo en iOS 27",
+      "excerpt": "Si hoy, 25 de diciembre, has amanecido con un iPhone nuevo entre manos significa dos cosas: que te has portado muy bien y que Papá Noel lo sabe. Si encima es…",
+      "source": "Applesfera",
+      "category": "Tecnología",
+      "url": "https://www.applesfera.com/iphone/estrenando-iphone-12-trucos-ajustes-para-exprimirlo-al-maximo-eres-nuevo-ios-27",
+      "date": "2026-12-25T16:00:26.000Z",
+      "image": "https://i.blogs.es/21b52a/iphone-18-pro/1024_2000.jpeg"
+    },
+    {
+      "title": "China advierte a Trump de que las restricciones a los chips le saldrán por la culata: \"Servirán de trampolín hacia grandes avances\"",
+      "excerpt": "El toma y daca entre China y EEUU por las restricciones a las exportaciones de chips avanzados para la IA sigue levantando ampollas en el país asiático. Y el…",
+      "source": "El Economista",
+      "category": "Economía",
+      "url": "https://www.eleconomista.es/economia/noticias/14040016/12/26/china-advierte-a-trump-de-que-las-restricciones-a-los-chips-le-saldran-por-la-culata-serviran-de-trampolin-hacia-grandes-avances.html",
+      "date": "2026-12-25T15:29:12.000Z",
+      "image": null
+    },
+    {
+      "title": "El \"síndrome del corazón festivo\" existe, y justo es en Navidad donde es más probable que se sufra",
+      "excerpt": "Las cenas de empresa, la Nochebuena y la Nochevieja (y alguna tardebuena también) suelen dejar a la mañana siguiente una serie de síntomas muy característicos…",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "url": "https://www.xataka.com/medicina-y-salud/sindrome-corazon-festivo-existe-justo-navidad-donde-probable-que-se-sufra",
+      "date": "2026-12-25T15:00:31.000Z",
+      "image": "https://i.blogs.es/06b156/corazonn/1024_2000.jpeg"
+    },
+    {
+      "title": "Que le roben tus datos a una empresa tiene un castigo ejemplar (sobre el papel): esto es lo que dice la ley",
+      "excerpt": "Acompañadme en esta triste historia. En marzo de 2021, un ransomware tumbó el SEPE. La Agencia Española de Protección de Datos investigó el caso y concluyó…",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "url": "https://www.xataka.com/seguridad/que-le-roben-tus-datos-a-empresa-tiene-castigo-ejemplar-papel-esto-que-dice-ley",
+      "date": "2026-12-25T14:00:27.000Z",
+      "image": "https://i.blogs.es/fa23ed/pexels-sora-shimazaki-5926389/1024_2000.jpeg"
+    },
+    {
+      "title": "‘Harry Potter y la Piedra Filosofal’ (★★★★☆): la serie de HBO recupera la magia a la altura de su legado",
+      "excerpt": "La serie más esperada del año por fin se ha estrenado. Harry Potter y la Piedra Filosofal ya está en HBO Max con sus dos primeros episodios para celebrar la…",
+      "source": "Hipertextual",
+      "category": "Tecnología",
+      "url": "https://hipertextual.com/cine-television/serie-harry-potter-y-la-piedra-filosofal-critica/",
+      "date": "2026-12-25T13:00:39.000Z",
+      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/Harry-Potter-critica.jpg?fit=1024%2C614&quality=70&strip=all&ssl=1"
+    },
+    {
+      "title": "Maíllo critica el discurso del Rey \"vacío y lleno de tópicos\": \"Hemos echado de menos empatía hacia quienes sufren\"",
+      "excerpt": "El coordinador federal de IU, Antonio Maíllo, ha criticado este viernes 25 el discurso de Navidad del Rey Felipe VI, el cual ha considerado \"vacío y lleno de…",
       "source": "Europa Press Tecnología",
       "category": "Tecnología",
-      "url": "https://www.europapress.es/euskadi/noticia-pnv-dice-rey-le-olvida-necesidad-reconocer-derecho-decidir-naciones-euskadi-20261225112011.html",
-      "date": "2026-12-25T10:20:11.000Z",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261225112011_120.jpg"
+      "url": "https://www.europapress.es/andalucia/noticia-maillo-critica-discurso-rey-vacio-lleno-topicos-hemos-echado-menos-empatia-quienes-sufren-20261225124007.html",
+      "date": "2026-12-25T11:40:07.000Z",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261225124007_120.jpg"
+    },
+    {
+      "title": "El PSOE valora positivamente el discurso del Rey y se suma a su deseo de \"avanzar en democracia\"",
+      "excerpt": "El portavoz del PSOE en el Senado, Juan Espadas, ha valorado \"positivamente\" las reflexiones \"siempre bien intencionadas\" del Rey Felipe VI en su discurso de…",
+      "source": "Europa Press Tecnología",
+      "category": "Tecnología",
+      "url": "https://www.europapress.es/nacional/noticia-psoe-valora-positivamente-discurso-rey-suma-deseo-avanzar-democracia-20261225123816.html",
+      "date": "2026-12-25T11:38:16.000Z",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261225123816_120.jpg"
+    },
+    {
+      "title": "Italia recula con su plan que prohibía pagar el sueldo de las mujeres en cuentas compartidas para proteger su independencia",
+      "excerpt": "La coalición de Gobierno de Italia, liderada por la primera ministra Giorgia Meloni, ha decidido retirar una propuesta destinada a proteger a las mujeres…",
+      "source": "El Economista",
+      "category": "Economía",
+      "url": "https://www.eleconomista.es/economia/noticias/14039990/12/26/italia-recula-con-su-plan-que-prohibia-pagar-el-sueldo-de-las-mujeres-en-cuentas-compartidas-para-proteger-su-independencia.html",
+      "date": "2026-12-25T11:25:18.000Z",
+      "image": null
+    },
+    {
+      "title": "Ikea e Iberia se suman a la oleada de ciberataques que golpea a las grandes empresas españolas",
+      "excerpt": "Ikea ha comunicado este 25 de diciembre que un acceso no autorizado en los sistemas de un proveedor externo permitió descargar datos personales de clientes…",
+      "source": "Cinco Días",
+      "category": "Economía",
+      "url": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html",
+      "date": "2026-12-25T11:05:43.000Z",
+      "image": "https://imagenes.elpais.com/resizer/v2/UHU2BXELLZKWHMLZPSRGKHXVGU.jpg?auth=11197589678fe6f5e1e0f352e475b9cc001b0176ea861e50d05e74c4718f1376"
     },
     {
       "title": "El fundador de Konecta toma de nuevo el control tras una quita total de la deuda de 1.150 millones",
@@ -19,33 +109,6 @@
       "url": "https://cincodias.elpais.com/companias/2026-12-25/el-fundador-de-konecta-toma-de-nuevo-el-control-tras-una-quita-total-de-la-deuda-de-1150-millones.html",
       "date": "2026-12-25T10:17:37.000Z",
       "image": "https://imagenes.elpais.com/resizer/v2/DNLB5WTESNHTNBPSAOS7TPWYSI.png?auth=7f3ec0acd5959a42b21764310c4e46fe4fa225eb26c3d0a056b0247ce37225f0"
-    },
-    {
-      "title": "¿Te han regalado unos AirPods? Esto es lo primero que tocaría nada más sacarlos de la caja",
-      "excerpt": "Si te han regalado unos AirPods estas Navidades, felicidades. Seguramente sean unos AirPods 5 o unos AirPods Pro 3. Son una maravilla y, al ser un producto de…",
-      "source": "Applesfera",
-      "category": "Tecnología",
-      "url": "https://www.applesfera.com/tutoriales/te-han-regalado-unos-airpods-esto-primero-que-tocaria-nada-sacarlos-caja",
-      "date": "2026-12-25T10:00:28.000Z",
-      "image": "https://i.blogs.es/f26c7a/airpods/1024_2000.jpeg"
-    },
-    {
-      "title": "La IA ha entrado de lleno en los despachos de abogados: \"En hacer un burofax tardo cinco minutos y antes eran horas\"",
-      "excerpt": "Desde hace tiempo, los juristas que habitan el proceloso mundo de la IA lo venían avisando: el derecho es un área ideal para esta tecnología. Lo es la…",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "url": "https://www.xataka.com/legislacion-y-derechos/ia-ha-entrado-lleno-despachos-abogados-hacer-burofax-tardo-cinco-minutos-antes-eran-horas",
-      "date": "2026-12-25T10:00:27.000Z",
-      "image": "https://i.blogs.es/022a89/photo-1603796846097-bee99e4a601f/1024_2000.jpeg"
-    },
-    {
-      "title": "Pepe Álvarez (UGT) valora el discurso del Rey como \"más necesario que nunca\" por su defensa del derecho a la vivienda",
-      "excerpt": "El secretario general de UGT, Pepe Álvarez, ha valorado el discurso de Navidad del Rey Felipe VI como \"más necesario que nunca\" por su defensa del derecho a…",
-      "source": "Europa Press Tecnología",
-      "category": "Tecnología",
-      "url": "https://www.europapress.es/nacional/noticia-pepe-alvarez-ugt-valora-discurso-rey-mas-necesario-nunca-defensa-derecho-vivienda-20261225104514.html",
-      "date": "2026-12-25T09:45:14.000Z",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261225104514_120.jpg"
     },
     {
       "title": "El negocio de las tarjetas regalo en Navidad o por qué a las tiendas les interesa vender saldo",
@@ -66,42 +129,6 @@
       "image": "https://img.europapress.es/fotoweb/fotonoticia_20261225101846_120.jpg"
     },
     {
-      "title": "El BNG critica \"el abrazo de Felipe VI a la ola reaccionaria\" durante su discurso",
-      "excerpt": "El portavoz del BNG en el Congreso de los Diputados, Néstor Rego, critica \"el abrazo de Felipe VI a la ola reaccionaria\" durante su discurso.",
-      "source": "Europa Press Tecnología",
-      "category": "Tecnología",
-      "url": "https://www.europapress.es/galicia/noticia-bng-critica-abrazo-felipe-vi-ola-reaccionaria-discurso-20261225100736.html",
-      "date": "2026-12-25T09:07:36.000Z",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261225100736_120.jpg"
-    },
-    {
-      "title": "El origen de los árboles de Navidad con luces: una campaña de marketing de 1882 para meter la electricidad en los hogares",
-      "excerpt": "A estas alturas del año es probable que tengas en el salón, el balcón o quizás el jardín un bonito árbol iluminado con luces de colores. Y seguramente sea así…",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "url": "https://www.xataka.com/magnet/origen-arboles-navidad-luces-campana-marketing-1882-para-meter-electricidad-hogares",
-      "date": "2026-12-25T09:00:27.000Z",
-      "image": "https://i.blogs.es/38f330/mike-cox-3uqybrpwpso-unsplash/1024_2000.jpeg"
-    },
-    {
-      "title": "Dwayne Johnson confirma el final de ‘Jumanji’: «Pedí que que cortaran a Kevin Hart de la peli»",
-      "excerpt": "Acaba de llegar a los cines Jumanji: Mundo Abierto, la tercera entrega de este nuevo reinicio de la saga. La cinta, además de cerrar la trilogía protagonizada…",
-      "source": "Hipertextual",
-      "category": "Tecnología",
-      "url": "https://hipertextual.com/cine-television/dwayne-johnson-confirma-el-final-de-jumanji-pedi-que-que-cortaran-a-kevin-hart-de-la-peli/",
-      "date": "2026-12-25T09:00:00.000Z",
-      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/1rXrw3yvrZZPIx5HIrF2sQ5qzRO.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
-    },
-    {
-      "title": "La CUP llama a que el independentismo vuelva a \"tomar la iniciativa\" ante el próximo Gobierno",
-      "excerpt": "La diputada de la CUP en el Parlament Pilar Castillejo ha llamado a que el independentismo vuelva a \"tomar la iniciativa\" ante el próximo Gobierno, que ha…",
-      "source": "Europa Press Tecnología",
-      "category": "Tecnología",
-      "url": "https://www.europapress.es/catalunya/noticia-cup-llama-independentismo-vuelva-tomar-iniciativa-proximo-gobierno-20261225095933.html",
-      "date": "2026-12-25T08:59:33.000Z",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261225095933_120.jpg"
-    },
-    {
       "title": "David Jiménez, abogado experto en herencias: \"La Seguridad Social reparte la pensión de viudedad entre la viuda y la exmujer\"",
       "excerpt": "En algunos casos, una viuda tendría que repartirse la pensión de viudedad con la exmujer del fallecido, si se cumplen estas condiciones.",
       "source": "Expansión",
@@ -109,33 +136,6 @@
       "url": "https://www.expansion.com/economia/2026/12/25/david-jimenez-abogado-experto-herencias-seguridad-social-reparte-pension-viudedad-viuda-exmujer.html",
       "date": "2026-12-25T08:31:32.000Z",
       "image": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/25/17981874741376.png"
-    },
-    {
-      "title": "Japón aprueba un presupuesto récord impulsado por el gasto en defensa",
-      "excerpt": "El Gobierno de Japón ha aprobado este viernes un presupuesto récord de 151,66 billones de yenes (unos 874.000 millones de euros) para el próximo año fiscal…",
-      "source": "El Economista",
-      "category": "Economía",
-      "url": "https://www.eleconomista.es/economia/noticias/14039972/12/26/japon-aprueba-un-presupuesto-record-impulsado-por-el-gasto-en-defensa.html",
-      "date": "2026-12-25T06:54:01.000Z",
-      "image": null
-    },
-    {
-      "title": "Trump firmará la ley para restringir la exportación de chips avanzados de IA pese a la oposición de China",
-      "excerpt": "El presidente de Estados Unidos, Donald Trump, ha asegurado este jueves que planea firmar un proyecto de ley para restringir la exportación de chips avanzados…",
-      "source": "El Economista",
-      "category": "Economía",
-      "url": "https://www.eleconomista.es/economia/noticias/14039971/12/26/trump-firmara-la-ley-para-restringir-la-exportacion-de-chips-avanzados-de-ia-pese-a-la-oposicion-de-china.html",
-      "date": "2026-12-25T06:47:16.000Z",
-      "image": null
-    },
-    {
-      "title": "Trump rebaja las expectativas sobre una intervención en Cuba porque \"no tiene petróleo\"",
-      "excerpt": "El presidente de EEUU, Donald Trump, rebajó las expectativas sobre una eventual intervención militar en Cuba al subrayar que, a diferencia de Venezuela, la…",
-      "source": "El Economista",
-      "category": "Economía",
-      "url": "https://www.eleconomista.es/economia/noticias/14039970/12/26/trump-rebaja-las-expectativas-sobre-una-intervencion-en-cuba-porque-no-tiene-petroleo.html",
-      "date": "2026-12-25T06:41:00.000Z",
-      "image": null
     }
   ]
 }
