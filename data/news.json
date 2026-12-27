@@ -1,7 +1,88 @@
 {
-  "generatedAt": "2026-12-27T05:54:54.070Z",
+  "generatedAt": "2026-12-27T13:29:39.395Z",
   "count": 15,
   "items": [
+    {
+      "title": "En 1971 la URSS logró posar por primera vez una nave en Marte. La NASA lleva 40 años sin saber con seguridad dónde está",
+      "excerpt": "Tras varios fracasos iniciales frente a los avances de Estados Unidos con las sondas Mariner, la Unión Soviética logró el 2 de diciembre de 1971 que Mars 3 se…",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "url": "https://www.xataka.com/espacio/1971-urss-logro-posar-primera-vez-nave-marte-nasa-lleva-40-anos-saber-seguridad-donde-esta",
+      "date": "2026-12-27T13:00:30.000Z",
+      "image": "https://i.blogs.es/033d43/en-1971-la-urss-logro-posar-por-primera-vez-una-nave-en-marte.-la-nasa-lleva-40-anos-sin-saber-con-seguridad-donde-esta/1024_2000.jpeg"
+    },
+    {
+      "title": "Arrancar iOS directamente en el hardware de un Android parecía imposible. La IA ha ayudado a cambiar eso",
+      "excerpt": "Conseguir que iOS funcione en un móvil Android ha sido desde siempre una frontera imposible de cruzar para la escena independiente. Aunque ambos sistemas…",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "url": "https://www.xataka.com/moviles/arrancar-ios-directamente-hardware-android-parecia-imposible-ia-ha-ayudado-a-cambiar-eso",
+      "date": "2026-12-27T12:30:28.000Z",
+      "image": "https://i.blogs.es/dcd6d5/ios-en-android-1-/1024_2000.jpeg"
+    },
+    {
+      "title": "Cristian Bodnar, cofundador de Prometheus: \"El mundo físico será el cuello de botella de la IA, necesitas construir para saber si funciona\"",
+      "excerpt": "Más allá de los LLMs, de los asistentes de IA, de los agentes, está la realidad física. Y para entenderla se han creado los modelos de mundo. Son IAs…",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "url": "https://www.xataka.com/robotica-e-ia/cristian-bodnar-cofundador-prometheus-mundo-fisico-sera-cuello-botella-ia-necesitas-construir-para-saber-funciona",
+      "date": "2026-12-27T12:00:28.000Z",
+      "image": "https://i.blogs.es/cde1b6/bodnar-ai-prometheus/1024_2000.jpeg"
+    },
+    {
+      "title": "El PSOE replica a Feijóo que \"sonroja\" que pida educación tras años de \"insulto y bulo\" y abrir el Gobierno a Vox",
+      "excerpt": "El PSOE ha asegurado que \"sonroja\" escuchar al líder del PP, Alberto Núñez Feijóo, pedir educación a quienes han decidido no acudir a la ronda de consultas…",
+      "source": "Europa Press Tecnología",
+      "category": "Tecnología",
+      "url": "https://www.europapress.es/nacional/noticia-psoe-replica-feijoo-sonroja-pida-educacion-anos-insulto-bulo-abrir-gobierno-vox-20261227124945.html",
+      "date": "2026-12-27T11:49:45.000Z",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261227124945_120.jpg"
+    },
+    {
+      "title": "Samsung patenta un sistema de aparcamiento que aparca sin líneas en el suelo: se guía por los coches que ya están aparcados",
+      "excerpt": "Samsung Electronics acaba de patentar en Estados Unidos algo curioso y que básicamente sirve para que un coche encuentre un sitio donde aparcar sin mirar las…",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "url": "https://www.xataka.com/movilidad/samsung-patenta-coche-que-aparca-lineas-suelo-se-guia-coches-que-estan-aparcados",
+      "date": "2026-12-27T11:30:27.000Z",
+      "image": "https://i.blogs.es/e679fc/aparcamiento-inteligente-con-deteccion-visual/1024_2000.jpeg"
+    },
+    {
+      "title": "MediaMarkt está liquidando en su outlet varios iPhone 17, pero quedan muy pocas unidades",
+      "excerpt": "Lo hacemos todo el año y, por supuesto, no nos íbamos a quedar el último fin de semana de 2026 sin revisar el outlet de MediaMarkt. En esta ocasión, lo que…",
+      "source": "Applesfera",
+      "category": "Tecnología",
+      "url": "https://www.applesfera.com/seleccion/mediamarkt-esta-liquidando-su-outlet-varios-iphone-17-quedan-muy-pocas-unidades",
+      "date": "2026-12-27T11:30:27.000Z",
+      "image": "https://i.blogs.es/d62902/tech_village_rotterdam_1-2-/1024_2000.jpeg"
+    },
+    {
+      "title": "Las condenas de cárcel a los exministros Ábalos y Fernández Díaz, protagonistas de la crónica judicial de 2026",
+      "excerpt": "Las condenas de cárcel para los exministros José Luis Ábalos (PSOE) y Jorge Fernández Díaz (PP) han protagonizado la crónica judicial de 2026, un año en que…",
+      "source": "Europa Press Tecnología",
+      "category": "Tecnología",
+      "url": "https://www.europapress.es/nacional/noticia-condenas-carcel-exministros-abalos-fernandez-diaz-protagonistas-cronica-judicial-2026-20261227115958.html",
+      "date": "2026-12-27T10:59:58.000Z",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261227115958_120.jpg"
+    },
+    {
+      "title": "El PP acusa a Sánchez de ocultar información ante la negociación del presupuesto europeo: \"Nos jugamos mucho dinero\"",
+      "excerpt": "El PP considera que el Gobierno en funciones de Pedro Sánchez está ocultando información clave ante la negociación del presupuesto europeo 2028-2034 que los…",
+      "source": "Europa Press Tecnología",
+      "category": "Tecnología",
+      "url": "https://www.europapress.es/nacional/noticia-pp-acusa-sanchez-ocultar-informacion-negociacion-presupuesto-europeo-nos-jugamos-mucho-dinero-20261227114457.html",
+      "date": "2026-12-27T10:44:57.000Z",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261227114457_120.jpg"
+    },
+    {
+      "title": "El precio medio del suelo urbano aumentó un 22,7% en el tercer trimestre, según Vivienda",
+      "excerpt": "El precio medio del metro cuadrado de suelo urbano se situó en 205,92 euros en el tercer trimestre de 2026, lo que supone un incremento del 22,7% respecto al…",
+      "source": "Europa Press",
+      "category": "Economía",
+      "url": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-precio-medio-suelo-urbano-aumento-227-tercer-trimestre-vivienda-20261227110050.html",
+      "date": "2026-12-27T10:00:50.000Z",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261227110050_120.jpg"
+    },
     {
       "title": "España ya no vende casas solo a jubilados británicos o alemanes",
       "excerpt": "Will Kuchenreuther (Núremberg, Alemania, 65 años) llegó a España en 1999 junto a su mejor amigo. Buscaban un cambio de vida y un país “con mejor clima, cerca…",
@@ -13,7 +94,7 @@
     },
     {
       "title": "EE UU estrecha el control sobre el puñado de fabricantes de chips que cambiará el mundo",
-      "excerpt": "La última frontera de la inteligencia. Esto es lo que buscan los chips más avanzobligada ados que solo fabrican un puñado de empresas en el mundo. Quien se…",
+      "excerpt": "La última frontera de la inteligencia. Esto es lo que buscan los chips más avanzados que solo fabrican un puñado de empresas en el mundo. Quien se haga con…",
       "source": "Cinco Días",
       "category": "Economía",
       "url": "https://elpais.com/economia/2026-12-27/ee-uu-estrecha-el-control-sobre-el-punado-de-fabricantes-de-chips-que-cambiara-el-mundo.html",
@@ -39,85 +120,13 @@
       "image": "https://imagenes.elpais.com/resizer/v2/VKVOW4YXBJFQFACSRRGMSFWLMM.jpg?auth=4c3a16917569707e6f0cb39135dea07d37a6cae9c21aff56d8f3538987b2f3a6"
     },
     {
-      "title": "En 1966, el ejército de EEUU soltó billones de bacterias en el metro de Nueva York. Un millón de personas las respiró sin saberlo",
-      "excerpt": "El 6 de junio de 1966, un grupo de investigadores del Ejército de Estados Unidos rompieron discretamente decenas de bombillas de cristal en las líneas del…",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "url": "https://www.xataka.com/medicina-y-salud/1966-ejercito-eeuu-solto-billones-bacterias-metro-nueva-york-millon-personas-respiro-saberlo",
-      "date": "2026-12-26T20:00:28.000Z",
-      "image": "https://i.blogs.es/400038/photo-1749250731745-c66b6ca117e9/1024_2000.jpeg"
-    },
-    {
-      "title": "Europa lanza más cohetes que nunca en los últimos años. Su problema ahora es hacerlo cuando dijo que lo haría",
-      "excerpt": "A Europa se le da cada vez mejor el negocio de lanzar cohetes. Hay más lanzadores europeos y se realizan más despegues al año. Sin embargo, sigue habiendo…",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "url": "https://www.xataka.com/espacio/europa-lanza-cohetes-que-nunca-ultimos-anos-su-problema-ahora-hacerlo-cuando-dijo-que-haria",
-      "date": "2026-12-26T19:00:29.000Z",
-      "image": "https://i.blogs.es/4189be/ariane/1024_2000.jpeg"
-    },
-    {
-      "title": "Comemos peor que nunca, pero morimos menos por culpa de la dieta. La ciencia tiene una explicación",
-      "excerpt": "Si nos ponemos a mirar el carro de la compra medio en buena parte del mundo, el diagnóstico que podemos sacar es que comemos mal, con cada vez más…",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "url": "https://www.xataka.com/medicina-y-salud/comemos-peor-que-nunca-morimos-culpa-dieta-ciencia-tiene-explicacion",
-      "date": "2026-12-26T18:00:31.000Z",
-      "image": "https://i.blogs.es/c9bdb8/dietas-s/1024_2000.jpeg"
-    },
-    {
-      "title": "China ya tiene un \"DNI\" para robots: 20 caracteres para tener identificadas todas las máquinas que salen de sus fábricas",
-      "excerpt": "China está dando pasos de gigante en torno a la innovación de sus robots, pero también quiere trabajar bajo unos estándares definidos y unificados. Eso pasa…",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "url": "https://www.xataka.com/robotica-e-ia/china-tiene-dni-para-robots-20-caracteres-para-tener-identificadas-todas-maquinas-que-salen-sus-fabricas",
-      "date": "2026-12-26T17:00:29.000Z",
-      "image": "https://i.blogs.es/276135/robots/1024_2000.jpeg"
-    },
-    {
-      "title": "Despidos masivos y una jugada maestra: Apple parecía condenada, pero Steve Jobs tomó las riendas y cambió su historia en 90 días",
-      "excerpt": "En 1997, la situación dentro de Apple era de pura desesperación. En Cupertino estaban a tan solo unos meses de la bancarrota. Qué diferente a la Apple actual…",
-      "source": "Applesfera",
-      "category": "Tecnología",
-      "url": "https://www.applesfera.com/curiosidades/despidos-masivos-jugada-maestra-apple-parecia-condenada-steve-jobs-tomo-riendas-cambio-su-historia-90-dias",
-      "date": "2026-12-26T17:00:29.000Z",
-      "image": "https://i.blogs.es/5c241e/steve-jobs/1024_2000.jpeg"
-    },
-    {
-      "title": "Si estrenas Apple Watch, estas son las seis grandes funciones de salud que acabas de ganar",
-      "excerpt": "¿Te ha dejado Papá Noel un Apple Watch debajo del árbol? Enhorabuena, acabas de adquirir algo más que un reloj que se conecta al iPhone para ver…",
-      "source": "Applesfera",
-      "category": "Tecnología",
-      "url": "https://www.applesfera.com/apple-watch/estrenas-apple-watch-estas-seis-grandes-funciones-salud-que-acabas-ganar",
-      "date": "2026-12-26T16:00:37.000Z",
-      "image": "https://i.blogs.es/33f07c/apple-watch-series-12/1024_2000.jpeg"
-    },
-    {
-      "title": "Rusia asegura que respeto \"estrictamente\" el alto el fuego navideño y Ucrania la acusa de violarlo 7.383 veces",
+      "title": "Rusia asegura que respetó \"estrictamente\" el alto el fuego navideño y Ucrania la acusa de violarlo 7.383 veces",
       "excerpt": "El alto el fuego pactado en Ucrania entre el 24 y el 26 de diciembre tiene valoraciones bien distintas si se trata de las autoridades rusas o de las…",
       "source": "El Economista",
       "category": "Economía",
       "url": "https://www.eleconomista.es/economia/noticias/14040101/12/26/rusia-asegura-que-respeto-estrictamente-el-alto-el-fuego-navideno-y-ucrania-la-acusa-de-violarlo7383-veces.html",
       "date": "2026-12-26T15:42:27.000Z",
       "image": null
-    },
-    {
-      "title": "La Guardia Civil detiene a dos personas por su presunta implicación en 16 robos y hurtos en cinco provincias",
-      "excerpt": "La Guardia Civil ha detenido a dos personas, ambas de nacionalidad chilena y de 37 años, por su presunta implicación en 16 robos y hurtos cometidos en las…",
-      "source": "Europa Press Tecnología",
-      "category": "Tecnología",
-      "url": "https://www.europapress.es/nacional/noticia-guardia-civil-detiene-dos-personas-presunta-implicacion-16-robos-hurtos-cinco-provincias-20261226124756.html",
-      "date": "2026-12-26T11:47:56.000Z",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261226124756_120.jpg"
-    },
-    {
-      "title": "Ya no es el más moderno, pero es 200 euros más barato: el Apple Watch Ultra 3 cae a precio mínimo histórico",
-      "excerpt": "Cuando llega a las tiendas un nuevo dispositivo, el anterior suele bajar de precio y ponerse más a tiro. Es cierto que Apple ha subido el precio de algunos de…",
-      "source": "Applesfera",
-      "category": "Tecnología",
-      "url": "https://www.applesfera.com/seleccion/no-moderno-200-euros-barato-apple-watch-ultra-3-cae-a-precio-minimo-historico",
-      "date": "2026-12-26T11:30:28.000Z",
-      "image": "https://i.blogs.es/16a6bd/apple-watch-ultra-3-portada-applesfera/1024_2000.jpeg"
     },
     {
       "title": "Ryanair lanza una oferta de más de 20 millones de asientos para 2027 desde 39,99 euros",
@@ -127,15 +136,6 @@
       "url": "https://www.europapress.es/economia/noticia-ryanair-lanza-oferta-mas-20-millones-asientos-2027-3999-euros-20261226114102.html",
       "date": "2026-12-26T10:41:02.000Z",
       "image": "https://img.europapress.es/fotoweb/fotonoticia_20261226114102_120.jpg"
-    },
-    {
-      "title": "Los regalos que nadie quiere",
-      "excerpt": "Una prenda de la talla equivocada, un juego de mesa repetido o la colonia que nunca usarías. Pasadas la Navidad, los regalos que ha dejado Papá Noel y que…",
-      "source": "Expansión",
-      "category": "Economía",
-      "url": "https://www.expansion.com/economia/2026/12/26/regalos-nadie-quiere.html",
-      "date": "2026-12-26T06:15:22.000Z",
-      "image": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982657184073.jpg"
     }
   ]
 }
