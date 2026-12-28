@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2026-12-27T19:50:54.514Z",
+  "generatedAt": "2026-12-28T01:16:22.302Z",
   "count": 15,
   "items": [
+    {
+      "title": "La inteligencia de los inocentes",
+      "excerpt": "El temor de la industria de tecnología punta es que se produzca un ciclo competitivo que acabe siendo una carrera a la baja y hacia el abismo.",
+      "source": "Expansión",
+      "category": "Economía",
+      "url": "https://www.expansion.com/opinion/2026/12/27/inteligencia-inocentes.html",
+      "date": "2026-12-27T22:59:51.000Z",
+      "image": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/11/02/17936333169522.jpg"
+    },
+    {
+      "title": "Crece la tensión por la posible intervención de EEUU en Cuba",
+      "excerpt": "El despliegue de medios militares estadounidenses en Florida y las maniobras navales en las inmediaciones de Cuba han elevado la tensión en el Caribe y…",
+      "source": "Expansión",
+      "category": "Economía",
+      "url": "https://www.expansion.com/economia/2026/12/27/crece-tension-posible-intervencion-eeuu-cuba.html",
+      "date": "2026-12-27T22:30:30.000Z",
+      "image": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/27/17984106270451.jpg"
+    },
+    {
+      "title": "Trump cambia de opinión y no firmará la ley de control de chips que rechaza China",
+      "excerpt": "El presidente de Estados Unidos, Donald Trump, cambió de opinión y anunció este domingo que no firmará la ley de control de las exportaciones de chips…",
+      "source": "Expansión",
+      "category": "Economía",
+      "url": "https://www.expansion.com/economia/2026/12/27/trump-cambia-opinion-firmara-ley-control-chips-rechaza-china.html",
+      "date": "2026-12-27T22:20:15.000Z",
+      "image": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/27/17984100084486.jpg"
+    },
+    {
+      "title": "En 1998, Barbie tuvo una máquina para enviar mensajes en clave que los niños podían utilizar. Casi nadie se enteró",
+      "excerpt": "Si te dijeran que la máquina de escribir infantil de Barbie que regalaste a tus hijos aquellas navidades era en realidad una especie de máquina Enigma que…",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "url": "https://www.xataka.com/magnet/1998-barbie-tuvo-maquina-para-enviar-mensajes-clave-que-ninos-podian-utilizar-casi-nadie-se-entero",
+      "date": "2026-12-27T20:00:25.000Z",
+      "image": "https://i.blogs.es/14129e/maquina-barbie/1024_2000.jpeg"
+    },
     {
       "title": "Rusia cree haber encontrado un buen sitio para sus centros de datos: las minas de carbón del Ártico",
       "excerpt": "Rusia quiere aprovechar sus minas de carbón para alojar centros de datos subterráneos, invitando a las tecnológicas estadounidenses a participar. Vladímir…",
@@ -48,13 +84,13 @@
       "image": "https://i.blogs.es/41ee2a/visual-intelligence-iphone/1024_2000.jpeg"
     },
     {
-      "title": "El diamante era escaso hasta que China aprendió a fabricarlo en masa",
-      "excerpt": "Lo hemos visto con los paneles solares, también con el coche eléctrico y ahora China ha puesto en marcha su maquinaria para dominar una industria hasta ahora…",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "url": "https://www.xataka.com/materiales/diamante-era-escaso-que-china-aprendio-a-fabricarlo-masa",
-      "date": "2026-12-27T15:30:29.000Z",
-      "image": "https://i.blogs.es/4f70de/tahlia-doyle-r13rjx_v42a-unsplash/1024_2000.jpeg"
+      "title": "Un conocido empresario vendió su empresa por 1.600 millones de dólares y regaló el 90% del dinero: \"No creo en los multimillonarios\"",
+      "excerpt": "Brian O'Kelley es un exitoso empresario del sector tecnológico que cosechó su fortuna millonaria gracias a su participación como cofundador de la plataforma…",
+      "source": "El Economista",
+      "category": "Economía",
+      "url": "https://www.eleconomista.es/economia/noticias/14040204/12/26/un-conocido-empresario-vendio-su-empresa-por-1600-millones-de-dolares-y-regalo-el-90-del-dinero-no-creo-en-los-multimillonarios.html",
+      "date": "2026-12-27T14:37:45.000Z",
+      "image": null
     },
     {
       "title": "Scope vaticina más fusiones en las telecomunicaciones en Europa, pero ve menor margen dentro de España",
@@ -84,6 +120,15 @@
       "image": "https://img.europapress.es/fotoweb/fotonoticia_20261227124945_120.jpg"
     },
     {
+      "title": "Scope ve menor margen para fusiones en el sector de las telecos a corto plazo en España",
+      "excerpt": "El margen para nuevas fusiones en el sector de las telecomunicaciones en España es menor a corto plazo que en otros grandes mercados europeos, según una de…",
+      "source": "Europa Press",
+      "category": "Economía",
+      "url": "https://www.europapress.es/economia/noticia-scope-ve-menor-margen-fusiones-sector-telecos-corto-plazo-espana-20261227120150.html",
+      "date": "2026-12-27T11:01:50.000Z",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261227120150_120.jpg"
+    },
+    {
       "title": "El precio medio del suelo urbano aumentó un 22,7% en el tercer trimestre, según Vivienda",
       "excerpt": "El precio medio del metro cuadrado de suelo urbano se situó en 205,92 euros en el tercer trimestre de 2026, lo que supone un incremento del 22,7% respecto al…",
       "source": "Europa Press",
@@ -91,51 +136,6 @@
       "url": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-precio-medio-suelo-urbano-aumento-227-tercer-trimestre-vivienda-20261227110050.html",
       "date": "2026-12-27T10:00:50.000Z",
       "image": "https://img.europapress.es/fotoweb/fotonoticia_20261227110050_120.jpg"
-    },
-    {
-      "title": "España ya no vende casas solo a jubilados británicos o alemanes",
-      "excerpt": "Will Kuchenreuther (Núremberg, Alemania, 65 años) llegó a España en 1999 junto a su mejor amigo. Buscaban un cambio de vida y un país “con mejor clima, cerca…",
-      "source": "Cinco Días",
-      "category": "Economía",
-      "url": "https://elpais.com/economia/vivienda/2026-12-27/espana-ya-no-vende-casas-solo-a-jubilados-britanicos-o-alemanes.html",
-      "date": "2026-12-27T04:45:00.000Z",
-      "image": "https://imagenes.elpais.com/resizer/v2/JCYYNPFKUBHWHPPHPLI7I7U5ME.JPG?auth=d8a8e6e18df403ea5dbba4cedfada2c8d158ba3192bbf69397507a23b90bef0e"
-    },
-    {
-      "title": "EE UU estrecha el control sobre el puñado de fabricantes de chips que cambiará el mundo",
-      "excerpt": "La última frontera de la inteligencia. Esto es lo que buscan los chips más avanzados que solo fabrican un puñado de empresas en el mundo. Quien se haga con…",
-      "source": "Cinco Días",
-      "category": "Economía",
-      "url": "https://elpais.com/economia/2026-12-27/ee-uu-estrecha-el-control-sobre-el-punado-de-fabricantes-de-chips-que-cambiara-el-mundo.html",
-      "date": "2026-12-27T04:45:00.000Z",
-      "image": "https://imagenes.elpais.com/resizer/v2/2LPSUZOI5VKSJPIJ3UVMHV3KHA.jpg?auth=3b78a1de865ded0aab2d69f44ac20250b152eb078d6e1db7764b2b4d9270d9bd"
-    },
-    {
-      "title": "Las claves: Naturgy quiere ser protagonista del nuevo mapa energético",
-      "excerpt": "Después de varios años pendiente de quién entraba y quién salía de su accionariado, Naturgy está en disposición de salir de compras. La energética ha ampliado…",
-      "source": "Cinco Días",
-      "category": "Economía",
-      "url": "https://cincodias.elpais.com/opinion/2026-12-27/las-claves-naturgy-quiere-ser-protagonista-del-nuevo-mapa-energetico.html",
-      "date": "2026-12-27T04:40:00.000Z",
-      "image": "https://imagenes.elpais.com/resizer/v2/WFM2GMIHNNACPPO7ST6SO4K6PY.jpg?auth=47e54061625bfc70d7e04cbc64facb3bd1d651fe3c5025ad4c5cb765316ae5ee"
-    },
-    {
-      "title": "Rusia asegura que respetó \"estrictamente\" el alto el fuego navideño y Ucrania la acusa de violarlo 7.383 veces",
-      "excerpt": "El alto el fuego pactado en Ucrania entre el 24 y el 26 de diciembre tiene valoraciones bien distintas si se trata de las autoridades rusas o de las…",
-      "source": "El Economista",
-      "category": "Economía",
-      "url": "https://www.eleconomista.es/economia/noticias/14040101/12/26/rusia-asegura-que-respeto-estrictamente-el-alto-el-fuego-navideno-y-ucrania-la-acusa-de-violarlo7383-veces.html",
-      "date": "2026-12-26T15:42:27.000Z",
-      "image": null
-    },
-    {
-      "title": "Ryanair lanza una oferta de más de 20 millones de asientos para 2027 desde 39,99 euros",
-      "excerpt": "Ryanair ha lanzado este sábado, 26 de diciembre, una oferta de más de 20 millones de asientos para viajar en 2027, con precios desde 39,99 euros para quienes…",
-      "source": "Europa Press",
-      "category": "Economía",
-      "url": "https://www.europapress.es/economia/noticia-ryanair-lanza-oferta-mas-20-millones-asientos-2027-3999-euros-20261226114102.html",
-      "date": "2026-12-26T10:41:02.000Z",
-      "image": null
     }
   ]
 }
