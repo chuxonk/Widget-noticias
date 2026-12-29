@@ -1,15 +1,132 @@
 {
-  "generatedAt": "2026-12-29T17:21:07.477Z",
+  "generatedAt": "2026-12-29T23:44:30.925Z",
   "count": 15,
   "items": [
     {
-      "title": "La Agencia Tributaria reconoce nuevos accesos no autorizados a datos de los contribuyentes 10 días después de la primera alerta",
-      "excerpt": "La Agencia Tributaria ha detectado nuevos accesos no autorizados a datos personales de los contribuyentes en su sede electrónica. En ese ciberataque, aunque…",
-      "source": "Cinco Días",
+      "title": "La factura de las pensiones: el gasto aumenta un 58% en los últimos ocho años",
+      "excerpt": "El coste aumenta un 6,2% anual, por encima de la inflación, mientras que las altas de jubilados del régimen general se sitúan en 1.728 euros mensuales en…",
+      "source": "Expansión",
       "category": "Economía",
-      "url": "https://elpais.com/economia/2026-12-29/la-agencia-tributaria-reconoce-nuevos-accesos-no-autorizados-a-datos-de-los-contribuyentes-10-dias-despues-de-la-primera-alerta.html",
-      "date": "2026-12-29T17:17:55.000Z",
-      "image": "https://imagenes.elpais.com/resizer/v2/I3IBVPZDC5E3JARTSGP5OQCMRM.jpg?auth=0eececb4e762f33af471ac57906977d3013dbef8b2e5b6d22def39faedbae730"
+      "url": "https://www.expansion.com/economia/2026/12/29/factura-pensiones-gasto-aumenta-58-ultimos-ocho-anos.html",
+      "date": "2026-12-29T22:01:20.000Z",
+      "image": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985816798857.jpg"
+    },
+    {
+      "title": "Crédito y Caución sufre un incidente de ciberseguridad que afecta a sus sistemas en España y Portugal",
+      "excerpt": "Crédito y Caución ha informado sobre un incidente de ciberseguridad detectado el pasado 28 de diciembre que ha afectado a determinados sistemas de la…",
+      "source": "Europa Press",
+      "category": "Economía",
+      "url": "https://www.europapress.es/economia/noticia-credito-caucion-sufre-incidente-ciberseguridad-afecta-sistemas-espana-portugal-20261229205852.html",
+      "date": "2026-12-29T19:58:52.000Z",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261229205852_120.jpg"
+    },
+    {
+      "title": "Pronto podrás chatear con Gemini desde el móvil sin tener internet",
+      "excerpt": "Google prepara una función que te permitirá chatear con Gemini desde la app oficial incluso aunque te quedes sin internet. Esta característica todavía no se…",
+      "source": "Hipertextual",
+      "category": "Tecnología",
+      "url": "https://hipertextual.com/inteligencia-artificial/pronto-podras-chatear-con-gemini-desde-el-movil-sin-tener-internet/",
+      "date": "2026-12-29T19:58:44.000Z",
+      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2025/08/Gemini-2-scaled.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
+    },
+    {
+      "title": "Lula nombra a Rossano Maranhão como nuevo consejero delegado de Banco do Brasil",
+      "excerpt": "El presidente de Brasil, Luiz Inácio Lula da Silva, ha designado a Rossano Maranhão como nuevo consejero delegado de Banco do Brasil, uno de los principales…",
+      "source": "Europa Press",
+      "category": "Economía",
+      "url": "https://www.europapress.es/economia/finanzas-00340/noticia-lula-nombra-rossano-maranho-nuevo-consejero-delegado-banco-do-brasil-20261229205130.html",
+      "date": "2026-12-29T19:51:30.000Z",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261229205130_120.jpg"
+    },
+    {
+      "title": "Cientos de opositores cubanos se reúnen en Sol para pedir la intervención de EEUU en Cuba al grito de ¡Gracias, Trump!",
+      "excerpt": "El portavoz del Gobierno madrileño defiende que el régimen castrista \"tiene que caer\", aunque evita opinar sobre el papel de Washington",
+      "source": "Europa Press Tecnología",
+      "category": "Tecnología",
+      "url": "https://www.europapress.es/nacional/noticia-cientos-opositores-cubanos-reunen-sol-pedir-intervencion-eeuu-cuba-grito-gracias-trump-20261229204549.html",
+      "date": "2026-12-29T19:45:49.000Z",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261229204549_120.jpg"
+    },
+    {
+      "title": "Un nuevo ciberataque a la Agencia Tributaria expone los datos de miles de contribuyentes",
+      "excerpt": "En esta segunda ocasión los accesos han permitido visualizar una cantidad mayor de información personal, al incorporar también los datos del domicilio fiscal…",
+      "source": "Expansión",
+      "category": "Economía",
+      "url": "https://www.expansion.com/economia/2026/12/29/nuevo-ciberataque-agencia-tributaria-expone-datos-miles-contribuyentes.html",
+      "date": "2026-12-29T19:20:16.000Z",
+      "image": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985720046371.jpg"
+    },
+    {
+      "title": "La DPZ aprueba sus presupuestos para 2027 con 24 millones para vivienda y más de 26 para carreteras",
+      "excerpt": "La Diputación Provincial de Zaragoza ya tiene presupuesto para 2027. El pleno ha aprobado las cuentas para el próximo año con 14 votos a favor de PSOE, CHA En…",
+      "source": "El Economista",
+      "category": "Economía",
+      "url": "https://www.eleconomista.es/economia/noticias/14041008/12/26/la-dpz-aprueba-sus-presupuestos-para-2027-con-24-millones-para-vivienda-y-mas-de-26-para-carreteras.html",
+      "date": "2026-12-29T19:09:44.000Z",
+      "image": null
+    },
+    {
+      "title": "Bildu dice que le \"llena de orgullo y satisfacción\" que Feijóo les excluya de los contactos previos a la investidura",
+      "excerpt": "El portavoz de Bildu en el Congreso, Óskar Matute, ha proclamado este martes que a su formación le \"llena de orgullo y satisfacción\" que el candidato a la…",
+      "source": "Europa Press Tecnología",
+      "category": "Tecnología",
+      "url": "https://www.europapress.es/nacional/noticia-bildu-dice-le-llena-orgullo-satisfaccion-feijoo-les-excluya-contactos-previos-investidura-20261229200125.html",
+      "date": "2026-12-29T19:01:25.000Z",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261229200125_120.jpg"
+    },
+    {
+      "title": "Los arqueólogos llevan décadas intrigados por unas líneas en un mapa de Granada de 1924. Ahora creen que señala un palacio nazarí",
+      "excerpt": "“Pese a ser uno de los monumentos más estudiados del mundo, la Alhambra todavía guarda capítulos de su historia por descubrir”. La frase es de Patricia del…",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "url": "https://www.xataka.com/magnet/arqueologos-llevan-decadas-intrigados-unas-lineas-mapa-granada-1924-ahora-creen-que-senala-palacio-nazari",
+      "date": "2026-12-29T19:00:51.000Z",
+      "image": "https://i.blogs.es/614a70/granada/1024_2000.jpeg"
+    },
+    {
+      "title": "Asaja Castilla y León pide \"firmeza\" a Feijóo y que se alíe con los países que defienden una PAC con presupuesto",
+      "excerpt": "El presidente de Asaja en Castilla y León, Donaciano Dujo, ha exigido este martes al futuro Gobierno central que se conformará tras las elecciones del 29 de…",
+      "source": "El Economista",
+      "category": "Economía",
+      "url": "https://www.eleconomista.es/economia/noticias/14040997/12/26/asaja-castilla-y-leon-pide-firmeza-a-feijoo-y-que-se-alie-con-los-paises-que-defienden-una-pac-con-presupuesto.html",
+      "date": "2026-12-29T18:33:41.000Z",
+      "image": null
+    },
+    {
+      "title": "Seguridad Social dedica más de 200.000 millones de euros a costear las pensiones en 2026",
+      "excerpt": "Las pensiones se llevan cada vez una porción mayor de los recursos públicos. En 2026, el Ministerio de Inclusión, Seguridad Social y Migraciones habrá…",
+      "source": "El Economista",
+      "category": "Economía",
+      "url": "https://www.eleconomista.es/economia/noticias/14040996/12/26/seguridad-social-dedica-mas-de-200000-millones-de-euros-a-costear-las-pensiones-en-2026.html",
+      "date": "2026-12-29T18:30:51.000Z",
+      "image": null
+    },
+    {
+      "title": "Los CEOs de Anthropic, Google, Meta, OpenAI y SpaceX comparecerán en el Congreso de EEUU en febrero",
+      "excerpt": "Los máximos directivos de Anthropic, Alphabet (Google), Meta, OpenAI y SpaceX, principales empresas estadounidenses en el sector de la inteligencia…",
+      "source": "Europa Press",
+      "category": "Economía",
+      "url": "https://www.europapress.es/economia/noticia-ceos-anthropic-google-meta-openai-spacex-compareceran-congreso-eeuu-febrero-20261229192656.html",
+      "date": "2026-12-29T18:26:56.000Z",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261229192656_120.jpg"
+    },
+    {
+      "title": "Un fallo de los AirPods Pro 3 se está comiendo el almacenamiento de algunos iPhone",
+      "excerpt": "Los datos del sistema del iPhone son un misterio. Están ahí, en gris y al final de la lista del almacenamiento, y nunca sabes muy bien qué guardan. Unas veces…",
+      "source": "Applesfera",
+      "category": "Tecnología",
+      "url": "https://www.applesfera.com/airpods/fallo-airpods-pro-3-se-esta-comiendo-almacenamiento-algunos-iphone",
+      "date": "2026-12-29T18:00:49.000Z",
+      "image": "https://i.blogs.es/064dfd/airpods/1024_2000.jpeg"
+    },
+    {
+      "title": "El PSOE prevé que sea Patxi López quien interrogue a Feijóo en las sesiones de control del Congreso",
+      "excerpt": "El PSOE prevé que sea el portavoz del Grupo Socialista en el Congreso, Patxi López, quien interrogue al futuro presidente del Gobierno, Alberto Núñez Feijóo…",
+      "source": "Europa Press Tecnología",
+      "category": "Tecnología",
+      "url": "https://www.europapress.es/nacional/noticia-psoe-preve-sea-patxi-lopez-quien-interrogue-feijoo-sesiones-control-congreso-20261229185422.html",
+      "date": "2026-12-29T17:54:22.000Z",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261229185422_120.jpg"
     },
     {
       "title": "Las 10 mejores series de 2026 (y dónde puedes verlas)",
@@ -19,123 +136,6 @@
       "url": "https://hipertextual.com/cine-television/las-10-mejores-series-de-2026-y-donde-puedes-verlas/",
       "date": "2026-12-29T17:14:22.000Z",
       "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/Tolkien-62.jpg?fit=1024%2C614&quality=70&strip=all&ssl=1"
-    },
-    {
-      "title": "El euro se hunde a mínimos de 21 meses frente al dólar mientras las Bolsas mantienen la calma",
-      "excerpt": "El euro no levanta cabeza. La moneda única cede un 0,2%, hasta los 1,064 dólares, y se mueve en su nivel más bajo en más de 21 meses; hay que remontarse a…",
-      "source": "Cinco Días",
-      "category": "Economía",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-29/la-bolsa-y-el-ibex-35.html",
-      "date": "2026-12-29T17:09:53.000Z",
-      "image": "https://imagenes.elpais.com/resizer/v2/NNPSAVBF7NJ4BKMJFINVW2ZOSI.jpg?auth=9d169dcc9d358e59a95cf5c59f07cdffbe6e47446dea725d2f60188141967120"
-    },
-    {
-      "title": "Amper gana un contrato de comunicaciones críticas en Omán y se dispara en Bolsa un 23% en una semana",
-      "excerpt": "Amper refuerza su presencia en el segmento de comunicaciones y defensa, uno de los ejes de su plan estratégico, de la mano, además, de algunas de las…",
-      "source": "Cinco Días",
-      "category": "Economía",
-      "url": "https://cincodias.elpais.com/companias/2026-12-29/amper-gana-un-contrato-de-comunicaciones-criticas-en-oman-y-se-dispara-en-bolsa-un-23-en-una-semana.html",
-      "date": "2026-12-29T17:08:04.000Z",
-      "image": "https://imagenes.elpais.com/resizer/v2/ZBBY5N4ORJEQNGHRIEOC2GUAIE.jpg?auth=897834a0cdeb048948438522e4c114dc590de36850315f77073d41cc29adf08d"
-    },
-    {
-      "title": "El Ibex 35 cierra en tablas en los 19.500 puntos con el crudo en 90 dólares ante la incertidumbre geopolítica",
-      "excerpt": "El Ibex 35 de la Bolsa de Madrid ha cerrado este martes prácticamente plano (+0,07%), lo que le ha permitido salvar los 19.500 enteros ante la incertidumbre…",
-      "source": "Europa Press",
-      "category": "Economía",
-      "url": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-cierra-tablas-19500-puntos-crudo-90-dolares-incertidumbre-geopolitica-20261229180456.html",
-      "date": "2026-12-29T17:04:56.000Z",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261229180456_120.jpg"
-    },
-    {
-      "title": "Microsoft intentó meter un PC en tres pulgadas. Apple hizo lo contrario y tardó solo dos años en destruir su imperio",
-      "excerpt": "La hemeroteca suele ser cruel y con Microsoft lo ha sido especialmente. Todavía se recuerda aquel momento de Steve Ballmer, CEO de Microsoft, riéndose a…",
-      "source": "Applesfera",
-      "category": "Tecnología",
-      "url": "https://www.applesfera.com/curiosidades/microsoft-intento-meter-pc-tres-pulgadas-apple-hizo-contrario-tardo-solo-dos-anos-destruir-su-imperio",
-      "date": "2026-12-29T17:00:56.000Z",
-      "image": "https://i.blogs.es/437510/iphone-original/1024_2000.jpeg"
-    },
-    {
-      "title": "Pakistán está instalando tantos paneles solares en sus tejados que ha conseguido hundir la demanda eléctrica de la red por debajo de los niveles de 2021",
-      "excerpt": "Cada vez son más los hogares y empresas pakistaníes que están apostando por llenar sus tejados de paneles fotovoltaicos, ante una red eléctrica cara y poco…",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "url": "https://www.xataka.com/energia/pakistan-esta-instalando-paneles-solares-sus-tejados-que-ha-conseguido-hundir-demanda-electrica-red-debajo-niveles-2021",
-      "date": "2026-12-29T17:00:55.000Z",
-      "image": "https://i.blogs.es/0a6556/tahamie-farooqui-uyii6q9yxli-unsplash/1024_2000.jpeg"
-    },
-    {
-      "title": "Grupo Dia cierra la refinanciación de 650 millones de deuda con la posible vuelta a dividendos",
-      "excerpt": "Grupo Dia ha cerrado este martes la refinanciación de 650 millones de euros de deuda, una vez que han quedado satisfechas la totalidad de las condiciones…",
-      "source": "Cinco Días",
-      "category": "Economía",
-      "url": "https://cincodias.elpais.com/companias/2026-12-29/grupo-dia-cierra-la-refinanciacion-de-650-millones-de-deuda-con-la-posible-vuelta-a-dividendos.html",
-      "date": "2026-12-29T16:55:59.000Z",
-      "image": "https://imagenes.elpais.com/resizer/v2/IDT3SDZV6FD3ZDXXAOP52SDDSE.jpg?auth=eaf7dc5e19f6a722cb121a599f1c4b8c4e9979fe03c075f9f09a7dda5b10bf19"
-    },
-    {
-      "title": "Navidad accidentada en Google: roban código de Gemini 4 en un hackeo",
-      "excerpt": "Google informó que fue víctima de un hackeo durante las fechas navideñas que derivó en el robo de código perteneciente a dos de sus más recientes modelos de…",
-      "source": "Hipertextual",
-      "category": "Tecnología",
-      "url": "https://hipertextual.com/inteligencia-artificial/google-confirma-el-robo-de-codigo-de-gemini-4-hydrogen-y-carbon/",
-      "date": "2026-12-29T16:53:29.000Z",
-      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/GEMINI-4.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
-    },
-    {
-      "title": "Colombia reduce las trabas burocráticas para importar paneles solares, baterías y otros equipos de generación",
-      "excerpt": "El presidente de Colombia, Abelardo de la Espriella, ha firmado este martes un decreto para reducir las \"barreras burocráticas\" a la importación de paneles…",
-      "source": "Europa Press",
-      "category": "Economía",
-      "url": "https://www.europapress.es/economia/energia-00341/noticia-colombia-reduce-trabas-burocraticas-importar-paneles-solares-baterias-otros-equipos-generacion-20261229175008.html",
-      "date": "2026-12-29T16:50:08.000Z",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261229175008_120.jpg"
-    },
-    {
-      "title": "Los embalses gallegos despiden el 2026 al 48,9% de su capacidad, nueve puntos por debajo de la media nacional",
-      "excerpt": "La reserva de los embalses gallegos cerró 2026 con 1.819 hectómetros cúbicos (hm3), por debajo del 50% de su capacidad (48,9%), según los datos publicados por…",
-      "source": "El Economista",
-      "category": "Economía",
-      "url": "https://www.eleconomista.es/economia/noticias/14040940/12/26/los-embalses-gallegos-despiden-el-2026-al-489-de-su-capacidad-nueve-puntos-por-debajo-de-la-media-nacional.html",
-      "date": "2026-12-29T16:46:29.000Z",
-      "image": null
-    },
-    {
-      "title": "Cicerón, sobre envejecer: \"Prefiero ser viejo menos tiempo que serlo antes de tiempo\"",
-      "excerpt": "Hay quienes llegan a los 30 años con una actitud apática, cansados, mientras otros, en su tercera edad, siguen afrontando cada día con curiosidad y ganas de…",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "url": "https://www.xataka.com/magnet/ciceron-envejecer-prefiero-ser-viejo-tiempo-que-serlo-antes-tiempo",
-      "date": "2026-12-29T16:40:48.000Z",
-      "image": "https://i.blogs.es/9a8ea1/ciceron-sobre-envejecer-22prefiero-ser-viejo-menos-tiempo-que-serlo-antes-de-tiempo-22/1024_2000.jpeg"
-    },
-    {
-      "title": "Hacienda perdona las deudas de los contribuyentes a los cuatro años, pero congela la prescripción con un solo requerimiento",
-      "excerpt": "La labor recaudatoria que es la razón de ser de Hacienda obliga a perseguir hasta el final a los contribuyentes con deudas tributarias para obligarles al pago…",
-      "source": "El Economista",
-      "category": "Economía",
-      "url": "https://www.eleconomista.es/economia/noticias/14040935/12/26/hacienda-perdona-las-deudas-de-los-contribuyentes-a-los-cuatro-anos-pero-congela-la-prescripcion-con-un-solo-requerimiento.html",
-      "date": "2026-12-29T16:39:13.000Z",
-      "image": null
-    },
-    {
-      "title": "Google ha confirmado el robo de código de dos modelos de Gemini 4. Lo que no ha dicho es cuánto se han llevado",
-      "excerpt": "Google ha reconocido este martes que un atacante accedió a uno de sus entornos de pruebas en la nube y se llevó código de dos de sus modelos de IA: Gemini 4…",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "url": "https://www.xataka.com/seguridad/google-ha-confirmado-robo-codigo-dos-modelos-gemini-4-que-no-ha-dicho-cuanto-se-han-llevado",
-      "date": "2026-12-29T16:13:21.000Z",
-      "image": "https://i.blogs.es/731187/original/1024_2000.jpeg"
-    },
-    {
-      "title": "Madrid ya sueña con una M-55 y ha dado el primer paso para construirse la Autopista Madrileña del Suroeste",
-      "excerpt": "Ante la negativa del Gobierno a cerrar la M-50 o construir una M-60 en la Comunidad de Madrid, el Gobierno de la región ha decidido que tendrá que construir…",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "url": "https://www.xataka.com/movilidad/madrid-suena-m-55-ha-dado-primer-paso-para-construirse-autopista-madrilena-suroeste",
-      "date": "2026-12-29T16:10:25.000Z",
-      "image": "https://i.blogs.es/0dd4e3/autopista-oeste/1024_2000.jpeg"
     }
   ]
 }
