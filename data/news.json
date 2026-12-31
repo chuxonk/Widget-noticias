@@ -1,141 +1,141 @@
 {
-  "generatedAt": "2026-12-31T06:38:37.553Z",
+  "generatedAt": "2026-12-31T17:17:17.678Z",
   "count": 15,
   "items": [
     {
-      "title": "Trump impone un arancel del 15% al cobre refinado desde el 1 de enero, que subirá al 30% en 2028",
-      "excerpt": "El presidente de Estados Unidos, Donald Trump, ha firmado una proclamación para imponer nuevos aranceles a las importaciones de productos de cobre refinado…",
+      "title": "Estos son los hitos espaciales que marcarán 2027: Artemis III, otro eclipse total, la caza de mundos como la Tierra y mucho más",
+      "excerpt": "Si 2026 ha sido un año lleno de hitos espaciales, 2027 no se quedará atrás. Durante el próximo año tendremos desde un nuevo eclipse solar visible desde España…",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "url": "https://www.xataka.com/espacio/estos-hitos-espaciales-que-marcaran-2027-artemis-iii-otro-eclipse-total-caza-mundos-como-tierra-mucho",
+      "date": "2026-12-31T17:00:54.000Z",
+      "image": "https://i.blogs.es/d4e474/artemis-iii-starship-orion/1024_2000.jpeg"
+    },
+    {
+      "title": "A la pregunta de si los jóvenes deberían tener móvil o no a cierta edad, Steve Jobs ya tenía la respuesta: ni hablar",
+      "excerpt": "Resulta curioso que uno de los mayores genios de la tecnología tuviera claro que sus hijas no debían usar los dispositivos que él mismo creaba. Y no, no es…",
+      "source": "Applesfera",
+      "category": "Tecnología",
+      "url": "https://www.applesfera.com/curiosidades/a-pregunta-jovenes-deberian-tener-movil-no-a-cierta-edad-steve-jobs-tenia-respuesta-hablar",
+      "date": "2026-12-31T17:00:54.000Z",
+      "image": "https://i.blogs.es/bb8a1a/steve-jobs-hijos/1024_2000.jpeg"
+    },
+    {
+      "title": "La IA está cambiando el mapa energético de España: el norte tiene lo que Madrid necesita para alimentar sus centros de datos",
+      "excerpt": "España tiene terreno, recursos renovables, conexiones y el apetito de las grandes tecnológicas. Sin embargo, también tiene una paradoja: mientras Madrid y…",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "url": "https://www.xataka.com/energia/ia-esta-cambiando-mapa-energetico-espana-norte-tiene-que-madrid-necesita-para-alimentar-sus-centros-datos",
+      "date": "2026-12-31T16:00:49.000Z",
+      "image": "https://i.blogs.es/841d7f/49062863796_2312335dd6_k/1024_2000.jpeg"
+    },
+    {
+      "title": "XTEINK X4 Classic, análisis: quién me iba a decir que el accesorio perfecto para leer venía pegado al móvil",
+      "excerpt": "De joven era tremenda devoradora de libros y después llegó internet, el móvil, las redes sociales y sí, aunque seguía leyendo, el contenido había cambiado…",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "url": "https://www.xataka.com/analisis/xteink-x4-classic-analisis-caracteristicas-precio-especificaciones",
+      "date": "2026-12-31T15:00:48.000Z",
+      "image": "https://i.blogs.es/dac9fe/img_7628-2/1024_2000.jpeg"
+    },
+    {
+      "title": "La RAM seguirá disparada en 2027. Mala señal para el próximo iPhone",
+      "excerpt": "Comprar un iPhone, un iPad o un Mac es más caro que hace un año y buena parte de la culpa la tiene la memoria RAM. Los fabricantes dedican cada vez más…",
+      "source": "Applesfera",
+      "category": "Tecnología",
+      "url": "https://www.applesfera.com/apple-1/ram-seguira-disparada-2027-mala-senal-para-proximo-iphone",
+      "date": "2026-12-31T15:00:48.000Z",
+      "image": "https://i.blogs.es/fbe189/iphone-precio/1024_2000.jpeg"
+    },
+    {
+      "title": "El precio del petróleo repunta más de un 5% ante el temor de nuevos ataques de Estados Unidos sobre Irán",
+      "excerpt": "En estas últimas horas de negociación de 2026, los inversores que aún trabajan tienen el ojo puesto en la Casa Blanca y en las materias primas. El precio del…",
+      "source": "Cinco Días",
+      "category": "Economía",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/las-bolsas-recortan-en-la-ultima-sesion-del-ano-lastradas-por-las-actas-de-la-fed.html",
+      "date": "2026-12-31T14:39:26.000Z",
+      "image": "https://imagenes.elpais.com/resizer/v2/LPDLV4COIBPVXNJGQJJMC2ESHU.jpg?auth=e81a08f3d8f3af6e19dba2df18dc4f14bbe68e7cf36e48a3acdcef3b99566c56"
+    },
+    {
+      "title": "Un autónomo de 67 años pide la jubilación con deudas con la Seguridad Social: tiene 30 días para pagarlas o no cobrará la pensión desde el primer día",
+      "excerpt": "Un trabajador autónomo que desea jubilarse podría encontrarse con un problema, aunque cumpla los requisitos de edad y cotización, si tiene cuotas o…",
+      "source": "Expansión",
+      "category": "Economía",
+      "url": "https://www.expansion.com/economia/2026/12/31/autonomo-67-anos-pide-jubilacion-deudas-seguridad-social-30-dias-pagarlas-cobrara-pension-primer-dia.html",
+      "date": "2026-12-31T14:27:37.000Z",
+      "image": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987272445425.jpg"
+    },
+    {
+      "title": "GMV seguirá vigilando la basura espacial desde Torrejón: nadie más se ha presentado al concurso",
+      "excerpt": "Se habla mucho de los centros de vigilancia de objetos cercanos a la Tierra (NEOs), que se encargan de controlar posibles objetos celestes cuya trayectoria se…",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "url": "https://www.xataka.com/espacio/gmv-seguira-vigilando-basura-espacial-torrejon-nadie-se-ha-presentado-al-concurso",
+      "date": "2026-12-31T14:00:48.000Z",
+      "image": "https://i.blogs.es/307f8e/basura-espacial-esa-1-/1024_2000.jpeg"
+    },
+    {
+      "title": "CEOE Castilla y León mira a 2027 con \"cautela\" ante posible ralentización económica aunque abre la puerta a \"sorpresas agradables\"",
+      "excerpt": "El presidente de CEOE Castilla y León, Santiago Aparicio, ha asegurado que la organización empresarial afronta 2027 con \"mucha cautela\" ante los signos de…",
       "source": "El Economista",
       "category": "Economía",
-      "url": "https://www.eleconomista.es/economia/noticias/14041491/12/26/trump-impone-un-arancel-del-15-al-cobre-refinado-desde-el-1-de-enero-que-subira-al-30-en-2028.html",
-      "date": "2026-12-31T06:13:38.000Z",
+      "url": "https://www.eleconomista.es/economia/noticias/14041561/12/26/ceoe-castilla-y-leon-mira-a-2027-con-cautela-ante-posible-ralentizacion-economica-aunque-abre-la-puerta-a-sorpresas-agradables.html",
+      "date": "2026-12-31T13:52:03.000Z",
       "image": null
     },
     {
-      "title": "Cómo invertir en 2027: diversificación y sectores defensivos para un año exigente en Bolsa",
-      "excerpt": "La Bolsa volverá a subir en 2027, aunque vaya a estar rodeada de amenazas y peligros con poder para hacerla descarrilar en cualquier momento. El año 2026…",
+      "title": "Amper firma un contrato de 110 millones para fabricar contadores de agua inteligentes",
+      "excerpt": "Amper ha firmado un contrato marco con la empresa sevillana Fluidmeter de 110,6 millones de euros. El grupo tecnológico e industrial suministrará, a través de…",
       "source": "Cinco Días",
       "category": "Economía",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/como-invertir-en-2027-diversificacion-y-sectores-defensivos-para-un-ano-exigente-en-bolsa.html",
-      "date": "2026-12-31T04:30:01.000Z",
+      "url": "https://cincodias.elpais.com/companias/2026-12-31/amper-firma-un-contrato-de-110-millones-para-fabricar-contadores-de-agua-inteligentes.html",
+      "date": "2026-12-31T13:29:10.000Z",
+      "image": "https://imagenes.elpais.com/resizer/v2/BFGJFORGEJAYZLSYZ3NLHQTQMQ.jpg?auth=2f1ded60b0d4c9cfb4c898373e1f8f512df0469019f1a48f06ddae61fa473f6f"
+    },
+    {
+      "title": "Repsol lidera el Ibex 35 con una revalorización del 84,93% en 2026",
+      "excerpt": "Repsol ha cerrado 2026 protagonizando la mayor revalorización tanto del Ibex 35 como entre sus comparables, con una subida del 84,93% en el año, hasta…",
+      "source": "Europa Press",
+      "category": "Economía",
+      "url": "https://www.europapress.es/economia/energia-00341/noticia-repsol-lidera-ibex-35-revalorizacion-8493-2026-20261231142712.html",
+      "date": "2026-12-31T13:27:12.000Z",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261231142712_120.jpg"
+    },
+    {
+      "title": "El Ibex 35 cierra 2026 con un alza del 12,79% y encadena cuatro ejercicios consecutivos de subidas",
+      "excerpt": "El Ibex 35 ha cerrado 2026 con una revalorización del 12,79% manteniéndose por encima de los 19.000 enteros, cota que superó por primera vez en su historia el…",
+      "source": "Europa Press",
+      "category": "Economía",
+      "url": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-cierra-2026-alza-1279-encadena-cuatro-ejercicios-consecutivos-subidas-20261231142332.html",
+      "date": "2026-12-31T13:23:32.000Z",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261231142332_120.jpg"
+    },
+    {
+      "title": "Compromís tampoco acudirá a la ronda de Feijóo y le acusa de querer ocultar que \"lo tiene todo arreglado\" con Vox",
+      "excerpt": "Compromís-Front Valencià tampoco acudirá a la ronda de diálogo con otros partidos propuesta por el candidato a la investidura, Alberto Núñez Feijóo, a quien…",
+      "source": "Europa Press Tecnología",
+      "category": "Tecnología",
+      "url": "https://www.europapress.es/nacional/noticia-compromis-tampoco-acudira-ronda-feijoo-le-acusa-querer-ocultar-tiene-todo-arreglado-vox-20261231140955.html",
+      "date": "2026-12-31T13:09:55.000Z",
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261231140955_120.jpg"
+    },
+    {
+      "title": "El Ibex cierra con una subida del 12,8% un año marcado por la crisis petrolera, la inflación y las dudas en la IA",
+      "excerpt": "El guion previsto para los mercados en 2026, tipos a la baja, estabilidad y margen para digerir las subidas de 2025, duró apenas dos meses. La guerra de Irán…",
+      "source": "Cinco Días",
+      "category": "Economía",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html",
+      "date": "2026-12-31T13:03:19.000Z",
       "image": "https://imagenes.elpais.com/resizer/v2/I3YB3CXSVFNF3ED2IV422U2C4A.jpg?auth=33a4fb5ac89f839a0e9bb3647cd745a23f7eb5aae755cc8cd340eced07e38ee6"
     },
     {
-      "title": "¿A qué edad me puedo jubilar en 2027? El retiro a los 66 años y diez meses llega a su fin",
-      "excerpt": "La edad legal de jubilación para aquellos que no hayan cotizado lo suficiente vuelve a crecer en 2027. Desde el 1 de enero del nuevo año, en correspondencia…",
-      "source": "Cinco Días",
-      "category": "Economía",
-      "url": "https://elpais.com/economia/2026-12-31/a-que-edad-me-puedo-jubilar-en-2027-el-retiro-a-los-66-anos-y-diez-meses-llega-a-su-fin.html",
-      "date": "2026-12-31T04:30:01.000Z",
-      "image": "https://imagenes.elpais.com/resizer/v2/FH6USDEDKRC6BJE2EFTRVB3KHE.JPG?auth=1d0e68ef683ce77587367b04b523b2284053b1742fb955c3a314ace9b1e932df"
-    },
-    {
-      "title": "La Agencia Tributaria intensifica los controles en sus sistemas tras las dos fugas de información",
-      "excerpt": "La Agencia Tributaria ha intensificado los controles sobre sus sistemas informáticos tras los accesos no autorizados que han permitido a una serie de…",
-      "source": "Cinco Días",
-      "category": "Economía",
-      "url": "https://elpais.com/economia/2026-12-31/la-agencia-tributaria-intensifica-los-controles-en-sus-sistemas-tras-las-dos-fugas-de-informacion.html",
-      "date": "2026-12-31T04:30:01.000Z",
-      "image": "https://imagenes.elpais.com/resizer/v2/JRHTMJIYWZEAZDIZJEEVDHFMWE.jpg?auth=74a4a34d09e379fd967fbc37bbe40ef6623266fa0bc502e278896b2d510e02f9"
-    },
-    {
-      "title": "Último día para repostar gasolina con 20 céntimos de descuento: qué más sube y baja con el cambio de año",
-      "excerpt": "El calendario apura sus últimas horas y con él también algunas de las medidas que han aliviado el bolsillo de los consumidores durante los últimos meses. Este…",
-      "source": "Cinco Días",
-      "category": "Economía",
-      "url": "https://elpais.com/economia/2026-12-31/ultimo-dia-para-repostar-gasolina-con-20-centimos-de-descuento-que-mas-sube-y-baja-con-el-cambio-de-ano.html",
-      "date": "2026-12-31T04:30:01.000Z",
-      "image": "https://imagenes.elpais.com/resizer/v2/FBD6H5L4RVBS7PIX45X3746W3M.jpg?auth=d426a439c62872953cf2eceb8a9081d75f6037ec899c8fa2e046922b3174145a"
-    },
-    {
-      "title": "Más de 3,7 millones de empleados públicos reciben la subida salarial del 4,5%: 1.800 euros más en 2027",
-      "excerpt": "El Ministerio de Hacienda confirma el incremento de casi 70.000 trabajadores en las plantillas de la Administración durante el último año, la gran mayoría en…",
-      "source": "Expansión",
-      "category": "Economía",
-      "url": "https://www.expansion.com/economia/2026/12/31/3-7-millones-empleados-publicos-reciben-subida-salarial-4-5-1-800-euros-2027.html",
-      "date": "2026-12-31T00:10:19.000Z",
-      "image": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972504877186.jpg"
-    },
-    {
-      "title": "Cuarta prórroga automática de los Presupuestos de 2023 a la espera del nuevo Gobierno",
-      "excerpt": "Los resultados de las elecciones del pasado 29 de noviembre pusieron los cimientos de un cambio de ciclo político en España; ahora hay que materializarlo.",
-      "source": "Expansión",
-      "category": "Economía",
-      "url": "https://www.expansion.com/economia/2026/12/31/cuarta-prorroga-automatica-presupuestos-2023-espera-nuevo-gobierno.html",
-      "date": "2026-12-30T23:59:12.000Z",
-      "image": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17978948183425.jpg"
-    },
-    {
-      "title": "El año de alternancia política, el auge de la ultraderecha y la refundación del PSOE",
-      "excerpt": "Comienza un año decisivo para la democracia española. No por esperada, la alternancia en el poder va a ser fácil. Los negociadores del PP no deben ceder en…",
-      "source": "Expansión",
-      "category": "Economía",
-      "url": "https://www.expansion.com/opinion/2026/12/31/ano-alternancia-politica-auge-ultraderecha-refundacion-psoe.html",
-      "date": "2026-12-30T23:17:12.000Z",
-      "image": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/31/17986726196316.jpg"
-    },
-    {
-      "title": "Más de 2.000 personas claman una vez más en Madrid contra el ataque de EEUU a Cuba: \"Trump es la amenaza\"",
-      "excerpt": "Más de 2.000 personas han recorrido este miércoles el centro de Madrid para condenar el ataque militar de Estados Unidos contra Cuba y exigir respeto a la…",
-      "source": "Europa Press Tecnología",
-      "category": "Tecnología",
-      "url": "https://www.europapress.es/nacional/noticia-mas-2000-personas-claman-vez-mas-madrid-contra-ataque-eeuu-cuba-trump-amenaza-20261230210112.html",
-      "date": "2026-12-30T20:01:12.000Z",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261230210112_120.jpg"
-    },
-    {
-      "title": "Sira Rego condena el ataque \"imperialista\" de EEUU y pide cumplir con el Derecho Internacional: \"Cuba no es una amenaza\"",
-      "excerpt": "La ministra de Juventud e Infancia en funciones, Sira Rego, ha condenado el ataque lanzado en la madrugada del lunes por Estados Unidos contra una instalación…",
-      "source": "Europa Press Tecnología",
-      "category": "Tecnología",
-      "url": "https://www.europapress.es/nacional/noticia-sira-rego-condena-ataque-imperialista-eeuu-pide-cumplir-derecho-internacional-cuba-no-amenaza-20261230203406.html",
-      "date": "2026-12-30T19:34:06.000Z",
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261230203406_120.jpg"
-    },
-    {
-      "title": "Corea del Sur está viviendo algo que no se veía desde hacía siete décadas: un año sin una sola adopción extranjera",
-      "excerpt": "2026 será un año histórico para la demografía surcoreana, pero por un motivo que poco tiene que ver con tasas de fertilidad, envejecimiento ni ningún otro de…",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "url": "https://www.xataka.com/magnet/corea-sur-esta-viviendo-algo-que-no-se-veia-siete-decadas-ano-sola-adopcion-extranjera",
-      "date": "2026-12-30T19:00:47.000Z",
-      "image": "https://i.blogs.es/d3ca9d/corea/1024_2000.jpeg"
-    },
-    {
-      "title": "Más de 200 portátiles Asus sufren un fallo de seguridad grave que no será corregido: ¿está el tuyo en la lista?",
-      "excerpt": "Asus ha detectado un fallo de seguridad grave que afecta a más de 200 modelos de su catálogo de portátiles. La vulnerabilidad se vincula con un bug que se ha…",
-      "source": "Hipertextual",
-      "category": "Tecnología",
-      "url": "https://hipertextual.com/hardware/vulnerabilidad-touchpad-portatiles-asus/",
-      "date": "2026-12-30T18:40:00.000Z",
-      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/daffa-lorenza-cMAIArYJ0xw-unsplash-scaled.jpg?fit=1024%2C576&quality=70&strip=all&ssl=1"
-    },
-    {
-      "title": "Los metros y tranvías de cinco ciudades españolas van a consumir casi 950 GWh de electricidad en tres años. Ya sabemos quién se encargará de suministrarla",
-      "excerpt": "Para ir al trabajo, llegar a la universidad o ir a ver a nuestros amigos… Cada día, millones de personas cogemos el metro o el tranvía de nuestra ciudad para…",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "url": "https://www.xataka.com/energia/metros-tranvias-cinco-ciudades-espanolas-van-a-consumir-casi-950-gwh-electricidad-tres-anos-sabemos-quien-se-encargara-suministrarla",
-      "date": "2026-12-30T18:30:54.000Z",
-      "image": "https://i.blogs.es/9d5fb2/pere-jurado-uz_ddc9uuf8-unsplash/1024_2000.jpeg"
-    },
-    {
-      "title": "iOS 27.3 esconde una función muy útil que Apple todavía tiene apagada",
-      "excerpt": "Apple prueba muchas más cosas de las que acaba enseñando. Algunas incluso están en la versión de iOS que estamos utilizando, pero apagadas para que nadie…",
+      "title": "El Control de Cámara ha sido un chof y Apple parece haberse dado cuenta",
+      "excerpt": "El iPhone 18e sería el primer iPhone \"asequible\" con Control de Cámara, el botón lateral que Apple estrenó con los iPhone 16 para abrir la cámara y hacer…",
       "source": "Applesfera",
       "category": "Tecnología",
-      "url": "https://www.applesfera.com/ios/ios-27-3-esconde-funcion-muy-util-que-apple-todavia-tiene-apagada",
-      "date": "2026-12-30T18:00:49.000Z",
-      "image": "https://i.blogs.es/b18c18/fotos-27.3/1024_2000.jpeg"
-    },
-    {
-      "title": "Un pueblo de menos de 300 habitantes puede ingresar dos millones de euros gracias a un parque solar, pero hay letra pequeña",
-      "excerpt": "Las energías renovables no solo generan electricidad, sino que también pueden convertirse en una importante fuente de ingresos para los municipios donde se…",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "url": "https://www.xataka.com/energia/pueblo-300-habitantes-puede-ingresar-dos-millones-euros-gracias-a-parque-solar-hay-letra-pequena",
-      "date": "2026-12-30T17:30:49.000Z",
-      "image": "https://i.blogs.es/fc8bd5/anastasia-saldatava-r3_nkvxd9-o-unsplash/1024_2000.jpeg"
+      "url": "https://www.applesfera.com/rumores/control-camara-ha-sido-chof-apple-parece-haberse-dado-cuenta",
+      "date": "2026-12-31T13:00:53.000Z",
+      "image": "https://i.blogs.es/522d7f/control-de-camara/1024_2000.jpeg"
     }
   ]
 }
